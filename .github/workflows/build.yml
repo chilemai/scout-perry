@@ -2,11 +2,11 @@ name: Build reference feed
 
 on:
   schedule:
-    - cron: "0 5 * * 1"   # Mondays 05:00 UTC (12:00 Bangkok), after the Monday Notion scan
+    - cron: "0 5 * * 1"   # Mondays 05:00 UTC (12:00 Vietnam): scan Steam, then rebuild the page
   workflow_dispatch:       # "Run workflow" button for an on-demand refresh
 
 permissions:
-  contents: read
+  contents: write          # the scan saves data.json back to the repo
   pages: write
   id-token: write
   actions: read
@@ -18,12 +18,32 @@ concurrency:
 jobs:
   deploy:
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 75
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
+
+      - name: Weekly scan (Steam -> data.json)
+        continue-on-error: true   # if the scan breaks, the page still builds from the last data
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: python3 scan.py
+
+      - name: Save scan results to the repo
+        continue-on-error: true
+        run: |
+          git config user.name "scout-scan"
+          git config user.email "scout-scan@users.noreply.github.com"
+          git add data.json
+          if [ -f scan_seen.json ]; then git add scan_seen.json; fi
+          if git diff --cached --quiet; then
+            echo "No data changes this run"
+          else
+            git commit -m "Weekly scan $(date -u +%F)"
+            git push
+          fi
 
       - name: Restore clip cache
         uses: actions/cache@v4
@@ -35,7 +55,7 @@ jobs:
       - name: Ensure ffmpeg
         run: command -v ffmpeg || (sudo apt-get update && sudo apt-get install -y ffmpeg)
 
-      - name: Build page from Notion
+      - name: Build page from data
         env:
           NOTION_TOKEN: ${{ secrets.NOTION_TOKEN }}
         run: python3 build.py
