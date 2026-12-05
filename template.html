@@ -1,0 +1,516 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>PvP Reference Feed</title>
+<style>
+:root {
+  --bg: #f6f5f2; --surface: #ffffff; --ink: #1c1c1e; --muted: #6a6a70; --line: #e4e2dc;
+  --accent: #2d5be3; --shadow: 0 1px 2px rgba(0,0,0,.05), 0 4px 16px rgba(0,0,0,.05);
+  --layout: #cf3f73; --mechanic: #2a6bd6; --both: #7a4ed3; --theme: #d2701f;
+  --hot: #e0453f; --big: #23905a; --mid: #a57c00; --small: #7d7d84;
+  --radius: 12px;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #111214; --surface: #1a1b1e; --ink: #ececee; --muted: #9b9ba3; --line: #2b2c31;
+    --accent: #86a2ff; --shadow: 0 1px 2px rgba(0,0,0,.4);
+    --layout: #f06b9a; --mechanic: #6a9cff; --both: #a98bff; --theme: #f09a4f;
+    --hot: #ff6b63; --big: #4cc485; --mid: #e0b43a; --small: #9b9ba3;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #111214; --surface: #1a1b1e; --ink: #ececee; --muted: #9b9ba3; --line: #2b2c31;
+  --accent: #86a2ff; --shadow: 0 1px 2px rgba(0,0,0,.4);
+  --layout: #f06b9a; --mechanic: #6a9cff; --both: #a98bff; --theme: #f09a4f;
+  --hot: #ff6b63; --big: #4cc485; --mid: #e0b43a; --small: #9b9ba3;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0; background: var(--bg); color: var(--ink);
+  font: 15px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+a { color: inherit; }
+.wrap { max-width: 1320px; margin: 0 auto; padding: 0 20px; }
+
+/* header */
+.top { position: sticky; top: 0; z-index: 5; background: color-mix(in srgb, var(--bg) 88%, transparent);
+  backdrop-filter: saturate(1.4) blur(10px); border-bottom: 1px solid var(--line); }
+.title-row { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; padding-top: 18px; flex-wrap: wrap; }
+h1 { font-size: 20px; letter-spacing: -.01em; margin: 0; }
+.sub { margin: 2px 0 10px; color: var(--muted); font-size: 13px; }
+.notion { font-size: 13px; color: var(--muted); text-decoration: none; }
+.notion:hover { color: var(--ink); }
+.tabs { display: flex; gap: 4px; overflow-x: auto; scrollbar-width: none; }
+.tabs button {
+  appearance: none; border: 0; background: none; color: var(--muted); font: inherit; font-weight: 600;
+  padding: 10px 12px; border-bottom: 2px solid transparent; cursor: pointer; white-space: nowrap;
+}
+.tabs button[aria-selected="true"] { color: var(--ink); border-bottom-color: var(--ink); }
+.count { font-weight: 500; color: var(--muted); margin-left: 4px; font-variant-numeric: tabular-nums; }
+
+/* toolbar + chips */
+.toolbar { display: flex; flex-wrap: wrap; gap: 10px 18px; align-items: center; padding: 18px 0 14px; }
+.chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.chip {
+  appearance: none; font: inherit; font-size: 13px; cursor: pointer; border-radius: 999px;
+  padding: 5px 11px; border: 1px solid var(--line); background: var(--surface); color: var(--ink);
+}
+.chip[aria-pressed="true"] { background: var(--ink); color: var(--bg); border-color: var(--ink); }
+.chip .n { color: inherit; opacity: .6; margin-left: 4px; font-variant-numeric: tabular-nums; }
+select.chip { -webkit-appearance: none; padding-right: 28px; max-width: 100%;
+  background-image: linear-gradient(45deg, transparent 50%, currentColor 50%), linear-gradient(135deg, currentColor 50%, transparent 50%);
+  background-position: right 14px center, right 9px center; background-size: 5px 5px; background-repeat: no-repeat; }
+select.chip.on { background-color: var(--ink); color: var(--bg); border-color: var(--ink); }
+select.chip option { color: var(--ink); background: var(--surface); }
+.sep { width: 1px; align-self: stretch; background: var(--line); }
+
+/* feed cards */
+.grid { display: grid; gap: 18px; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); padding-bottom: 48px; }
+.card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden;
+  box-shadow: var(--shadow); display: flex; flex-direction: column; }
+.media { position: relative; aspect-ratio: 16 / 9; background: #0b0b0c; }
+.media video, .media img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.media .ph { position: absolute; inset: 0; display: grid; place-items: center; color: #fff; font-size: 44px; font-weight: 700;
+  background: linear-gradient(135deg, color-mix(in srgb, var(--c, #555) 70%, #000), #111); }
+.badges { position: absolute; left: 10px; top: 10px; right: 10px; display: flex; gap: 6px; flex-wrap: wrap; pointer-events: none; }
+.badge { font-size: 12px; font-weight: 600; padding: 3px 8px; border-radius: 999px; color: #fff;
+  background: rgba(0,0,0,.62); backdrop-filter: blur(6px); }
+.badge.hot { background: var(--hot); }
+.still { position: absolute; right: 10px; bottom: 10px; font-size: 11px; color: #fff; background: rgba(0,0,0,.55);
+  padding: 2px 7px; border-radius: 6px; }
+.body { padding: 14px 16px 16px; display: flex; flex-direction: column; gap: 8px; flex: 1; }
+.body h3 { margin: 0; font-size: 16px; line-height: 1.3; }
+.body h3 a { text-decoration: none; }
+.body h3 a:hover { text-decoration: underline; }
+.star { color: #e3a008; margin-left: 4px; }
+.meta { margin: 0; font-size: 13px; color: var(--muted); }
+.ref { margin: 0; }
+.angle { margin: 0; font-size: 14px; padding: 8px 10px; border-radius: 8px;
+  background: color-mix(in srgb, var(--c, var(--accent)) 9%, transparent);
+  border-left: 3px solid var(--c, var(--accent)); }
+.label { display: block; font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: .04em;
+  color: var(--c, var(--accent)); margin-bottom: 2px; }
+.tags { display: flex; flex-wrap: wrap; gap: 5px; margin: 2px 0 0; padding: 0; list-style: none; }
+.tags li { font-size: 12px; padding: 1px 7px; border-radius: 6px; border: 1px solid var(--line); color: var(--muted); }
+.foot { margin-top: auto; padding-top: 8px; display: flex; justify-content: space-between; gap: 10px; font-size: 13px; color: var(--muted);
+  border-top: 1px solid var(--line); font-variant-numeric: tabular-nums; }
+.foot { flex-wrap: wrap; align-items: center; }
+.links { display: inline-flex; gap: 6px; flex-wrap: wrap; }
+.links a { font-size: 12px; font-weight: 600; color: var(--ink); text-decoration: none; padding: 3px 9px;
+  border: 1px solid var(--line); border-radius: 999px; background: var(--surface); white-space: nowrap; }
+.links a:hover { border-color: var(--ink); }
+.type-dot { display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: var(--c); margin-right: 6px; vertical-align: 1px; }
+.empty { color: var(--muted); padding: 40px 0; text-align: center; }
+
+/* library */
+.lib-tools input[type="search"] {
+  font: inherit; font-size: 14px; color: var(--ink); background: var(--surface);
+  border: 1px solid var(--line); border-radius: 8px; padding: 7px 10px;
+}
+.lib-tools input[type="search"] { flex: 1 1 260px; min-width: 0; }
+.filters { display: grid; grid-template-columns: max-content 1fr; gap: 8px 14px; align-items: center; padding: 0 0 16px; }
+.flabel { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: .04em; color: var(--muted); }
+.chip[aria-pressed="true"] .type-dot { outline: 1.5px solid var(--bg); }
+.chip.zero { opacity: .45; }
+.clear { appearance: none; border: 0; background: none; font: inherit; font-size: 13px; color: var(--accent); cursor: pointer; padding: 0; justify-self: start; grid-column: 2; }
+.clear:hover { text-decoration: underline; }
+.shown { font-size: 13px; color: var(--muted); margin-left: auto; font-variant-numeric: tabular-nums; }
+.table-wrap { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); margin-bottom: 48px; overflow: hidden; }
+table { width: 100%; border-collapse: collapse; font-size: 14px; }
+th { text-align: left; font-size: 12px; text-transform: uppercase; letter-spacing: .04em; color: var(--muted); font-weight: 700;
+  padding: 10px 12px; border-bottom: 1px solid var(--line); white-space: nowrap; }
+th[data-key] { cursor: pointer; user-select: none; }
+th[data-key]:hover { color: var(--ink); }
+th .arrow { opacity: .8; }
+td { padding: 11px 12px; border-bottom: 1px solid var(--line); vertical-align: top; }
+tr:last-child td { border-bottom: 0; }
+td.num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+td .pub { display: block; color: var(--muted); font-size: 12px; margin-top: 2px; }
+td .gname { font-weight: 600; text-decoration: none; }
+td .gname:hover { text-decoration: underline; }
+td .links { margin-top: 4px; gap: 12px; flex-wrap: nowrap; }
+td .links a { border: 0; padding: 0; background: none; border-radius: 0; font-size: 12px; color: var(--accent); }
+td .links a:hover { text-decoration: underline; }
+td:first-child { min-width: 150px; }
+td.nowrap { white-space: nowrap; }
+td.txt { color: var(--ink); min-width: 220px; }
+.tr-hot { color: var(--hot); font-weight: 700; } .tr-big { color: var(--big); font-weight: 600; }
+.tr-mid { color: var(--mid); } .tr-small, .tr-unknown { color: var(--small); }
+td .tags { margin-top: 6px; }
+
+/* how it works */
+.prose { max-width: 760px; padding: 26px 0 64px; }
+.prose h2 { font-size: 20px; letter-spacing: -.01em; margin: 0 0 6px; }
+.prose h3 { font-size: 15px; margin: 30px 0 8px; }
+.prose p, .prose li { color: var(--ink); }
+.prose p { margin: 0 0 10px; }
+.prose ul { margin: 0; padding-left: 20px; }
+.prose li { margin: 4px 0; }
+.prose li::marker { color: var(--muted); }
+.lede { color: var(--muted) !important; font-size: 15px; }
+.note { font-size: 14px; padding: 10px 12px; border-radius: 8px; background: var(--surface); border: 1px solid var(--line); }
+.defs { display: grid; grid-template-columns: max-content 1fr; gap: 10px 18px; margin: 0 0 14px; background: var(--surface);
+  border: 1px solid var(--line); border-radius: var(--radius); padding: 14px 16px; }
+.defs dt { font-weight: 600; white-space: nowrap; }
+.defs dd { margin: 0; color: var(--ink); }
+.defs dd .muted { color: var(--muted); }
+.muted { color: var(--muted); }
+
+@media (max-width: 860px) {
+  .wrap { padding: 0 16px; }
+  .tabs { gap: 0; margin: 0 -8px; }
+  .tabs button { padding: 10px 8px; }
+  .grid { grid-template-columns: 1fr; }
+  .shown { margin-left: 0; width: 100%; }
+  .filters { grid-template-columns: 1fr; gap: 4px; }
+  .filters .chips { margin-bottom: 8px; }
+  .clear { grid-column: 1; }
+  .sep { display: none; }
+  table, thead, tbody, tr, td { display: block; }
+  thead { display: none; }
+  tr { padding: 12px 14px; border-bottom: 1px solid var(--line); }
+  tr:last-child { border-bottom: 0; }
+  td { border: 0; padding: 2px 0; }
+  td.num { text-align: left; display: inline-block; margin-right: 14px; color: var(--muted); font-size: 13px; }
+  td.num::before { content: attr(data-label) " "; }
+  td.txt { min-width: 0; margin-top: 6px; }
+  td.txt::before { content: attr(data-label); display: block; font-size: 11px; font-weight: 700; text-transform: uppercase;
+    letter-spacing: .04em; color: var(--muted); }
+  td.hide-sm { display: none; }
+  .defs { grid-template-columns: 1fr; gap: 2px; }
+  .defs dd { margin-bottom: 10px; }
+  .defs dd:last-child { margin-bottom: 0; }
+}
+@media (prefers-reduced-motion: reduce) { * { scroll-behavior: auto; } }
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <div class="title-row">
+      <h1>PvP Reference Feed</h1>
+      <a class="notion" id="notionLink" href="#" target="_blank" rel="noopener">Edit in Notion ↗</a>
+    </div>
+    <p class="sub" id="sub"></p>
+    <nav class="tabs" role="tablist">
+      <button role="tab" id="tab-feed" aria-selected="true" aria-controls="panel-feed">This week<span class="count" id="feedCount"></span></button>
+      <button role="tab" id="tab-library" aria-selected="false" aria-controls="panel-library">Library<span class="count" id="libCount"></span></button>
+      <button role="tab" id="tab-how" aria-selected="false" aria-controls="panel-how">How it works</button>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <section id="panel-feed" role="tabpanel" aria-labelledby="tab-feed">
+    <div class="toolbar">
+      <div class="chips" id="weekChips" aria-label="Week"></div>
+      <div class="sep" aria-hidden="true"></div>
+      <div class="chips" id="typeChips" aria-label="Type"></div>
+    </div>
+    <div class="grid" id="cards"></div>
+    <p class="empty" id="feedEmpty" hidden>No new additions in this window yet. The Monday scan adds them.</p>
+  </section>
+
+  <section id="panel-library" role="tabpanel" aria-labelledby="tab-library" hidden>
+    <div class="toolbar lib-tools">
+      <input type="search" id="q" placeholder="Search games, publishers, tags, ideas…" aria-label="Search">
+      <button type="button" class="chip" id="fStar" aria-pressed="false"><span class="star" style="margin:0 4px 0 0">★</span>Starred only</button>
+      <span class="shown" id="shown"></span>
+    </div>
+    <div class="filters">
+      <span class="flabel" id="lType">Type</span><div class="chips" id="fType" role="group" aria-labelledby="lType"></div>
+      <span class="flabel" id="lStatus">Status</span><div class="chips" id="fStatus" role="group" aria-labelledby="lStatus"></div>
+      <span class="flabel" id="lTraction">Traction</span><div class="chips" id="fTraction" role="group" aria-labelledby="lTraction"></div>
+      <button type="button" class="clear" id="fClear" hidden>Clear filters</button>
+    </div>
+    <div class="table-wrap">
+      <table>
+        <thead><tr>
+          <th data-key="game">Game</th>
+          <th data-key="type">Type</th>
+          <th data-key="status">Status</th>
+          <th data-key="traction">Traction</th>
+          <th data-key="followers" style="text-align:right">Followers</th>
+          <th data-key="weekly_gain" style="text-align:right">Per week</th>
+          <th>What's new</th>
+          <th>Mobile PvP angle</th>
+        </tr></thead>
+        <tbody id="rows"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="panel-how" role="tabpanel" aria-labelledby="tab-how" hidden>
+    <div class="prose">
+      <h2>How it works</h2>
+      <p class="lede">Steam games worth borrowing from for mobile PvP battle games. Notion is the source of truth; this page is a read-only view of it.</p>
+      <p class="note" id="sourceNote" hidden></p>
+
+      <h3>What qualifies</h3>
+      <dl class="defs">
+        <dt><span class="type-dot" style="--c:var(--layout)"></span>Visual &amp; layout</dt>
+        <dd>A battlefield or screen layout, camera or art direction that could frame a mobile battle game. <span class="muted">E.g. a side-on lane with interactive terrain, a one-screen island, stacked floors, a 3×3 grid, a moving base.</span></dd>
+        <dt><span class="type-dot" style="--c:var(--mechanic)"></span>PvP mechanic</dt>
+        <dd>A rule, resource or interaction that could anchor a mobile PvP game. <span class="muted">E.g. drafting, deploy and lane systems, positioning, counters, tempo and economy, simultaneous turns, chance devices.</span></dd>
+        <dt><span class="type-dot" style="--c:var(--both)"></span>Layout + mechanic</dt>
+        <dd>Has both: a new layout and a PvP mechanic worth borrowing.</dd>
+        <dt><span class="type-dot" style="--c:var(--theme)"></span>Theme &amp; art</dt>
+        <dd>A breakout indie that isn't PvP material itself, but has a setting, premise or art style that could wrap a mobile battle game.</dd>
+      </dl>
+      <ul>
+        <li>Layout and mechanic finds must name something specifically new. Skipped: genre-standard games, pure narrative, atmosphere-only horror, precision real-time input that won't simplify for touch, and sequels that inherit their core unchanged.</li>
+        <li>Theme &amp; art finds need one verified number (≥10K Steam followers, ≥250K units sold, or ≥10K all-time peak players), a breakout in the last ~12 months, and an ad-safe theme.</li>
+        <li>Novelty is judged against the whole library, not against any single game. Numbers that can't be verified are left out.</li>
+      </ul>
+
+      <h3>Where finds come from</h3>
+      <ul>
+        <li>Steam's most-wishlisted lists for 11 battle-relevant tags: Strategy, Auto Battler, Tower Defense, Roguelike Deckbuilder, RTS, Card Battler, Turn-Based Tactics, Base Building, Party Game, Action Roguelike, Board Game.</li>
+        <li>A watchlist of 25 indie publishers (Hooded Horse, Raw Fury, Devolver Digital, Klei, Polden and others): new releases, announcements and demos.</li>
+        <li>Indie-wide Steam lists for Theme &amp; art: trending new releases, top sellers, most wishlisted and upcoming.</li>
+        <li>GameDiscoverCo, SteamDB's upcoming releases, and the monthly Rogueliker and Turn Based Lovers roundups.</li>
+        <li>Each candidate is checked against its Steam data (release, publisher, demo, platforms), follower count and reviews.</li>
+      </ul>
+
+      <h3>Found via</h3>
+      <dl class="defs">
+        <dt>Back-catalogue sweep</dt><dd>Seeding pass on 28 Sep 2026: games released 90+ days before being added.</dd>
+        <dt>Trend sweep</dt><dd>Seeding pass on 28 Sep 2026: unreleased, or released within the last 90 days.</dd>
+        <dt>Weekly scan</dt><dd>Added by the Monday scan.</dd>
+      </dl>
+
+      <h3>Traction</h3>
+      <ul>
+        <li>Steam follower counts are re-read by the scan: weekly for active titles (unreleased, demo, Early Access, Theme &amp; art, or released in the last ~6 months), about monthly for older ones.</li>
+        <li><b>Per week</b> is the follower change between the last two readings, scaled to 7 days. A reading more than 20% below the previous one is treated as a bad read and skipped.</li>
+        <li><span class="tr-hot">Hot</span> ≥1,000 new followers a week · <span class="tr-big">Big</span> ≥10K followers · <span class="tr-mid">Mid</span> ≥2K · <span class="tr-small">Small</span> below 2K · <span class="tr-unknown">Unknown</span> not read yet.</li>
+      </ul>
+
+      <h3>Cadence</h3>
+      <dl class="defs">
+        <dt>Mon 02:00 UTC<br><span class="muted">09:00 Vietnam</span></dt>
+        <dd>Weekly scan: adds up to 10 layout/mechanic and 5 Theme &amp; art finds, updates status changes (demo live, released, date slipped), takes follower readings, and posts a Slack digest.</dd>
+        <dt>Mon 05:00 UTC<br><span class="muted">12:00 Vietnam</span></dt>
+        <dd>This page rebuilds: new trailer loops in This week, refreshed Library.</dd>
+        <dt>Next Fest weeks</dt>
+        <dd>February, June and October: the scan prioritises the fest's top demos. Extra mid-week run on 22 Oct 2026 for the 19–26 Oct fest.</dd>
+      </dl>
+      <p class="muted">The scan never deletes rows or rewrites a row's Reference and Mobile PvP angle. Only people set Starred.</p>
+    </div>
+  </section>
+</main>
+
+<script id="feed-data" type="application/json">__DATA__</script>
+<script>
+(() => {
+  const D = JSON.parse(document.getElementById('feed-data').textContent);
+  const rows = D.rows;
+  rows.forEach(r => { if (r.type === 'Both') r.type = 'Layout + mechanic'; });  // old label
+  const TYPE_COLOR = { 'Visual & layout': 'var(--layout)', 'PvP mechanic': 'var(--mechanic)', 'Layout + mechanic': 'var(--both)', 'Theme & art': 'var(--theme)' };
+  const TRACTION_ORDER = { Hot: 4, Big: 3, Mid: 2, Small: 1, Unknown: 0 };
+  const $ = (id) => document.getElementById(id);
+  const el = (tag, attrs = {}, ...kids) => {
+    const n = document.createElement(tag);
+    for (const [k, v] of Object.entries(attrs)) {
+      if (v == null || v === false) continue;
+      if (k === 'text') n.textContent = v; else if (k === 'style') n.style.cssText = v; else n.setAttribute(k, v);
+    }
+    for (const k of kids.flat()) if (k != null) n.append(k);
+    return n;
+  };
+  const fmt = (n) => n == null ? '—' : n >= 100000 ? Math.round(n / 1000) + 'K' : n >= 1000 ? (n / 1000).toFixed(1).replace(/\.0$/, '') + 'K' : String(n);
+  const gainText = (g) => g == null ? '—' : (g < 0 ? '−' : '+') + fmt(Math.abs(g)) + '/wk';
+  const day = (iso) => new Date(iso + (iso.length === 10 ? 'T00:00:00Z' : '')).toLocaleDateString(undefined, { day: 'numeric', month: 'short', timeZone: 'UTC' });
+
+  // header
+  // The build marks the last FEED_DAYS of scan finds with `week` (and cuts clips for them).
+  // Older scan finds stay reachable through the "Past weeks" picker, grouped here by their Added date.
+  const FEED_SOURCES = ['Weekly scan', 'Trend sweep'];
+  const weekOf = (iso) => { const d = new Date(iso.slice(0, 10) + 'T00:00:00Z'); d.setUTCDate(d.getUTCDate() - (d.getUTCDay() + 6) % 7); return d.toISOString().slice(0, 10); };
+  const recentWeeks = new Set(rows.filter(r => r.week).map(r => r.week));
+  const allFeedRows = rows.filter(r => r.week || (FEED_SOURCES.includes(r.found_via) && r.added));
+  allFeedRows.forEach(r => { if (!r.week) r.week = weekOf(r.added); });
+  const feedRows = allFeedRows.filter(r => recentWeeks.has(r.week));
+  $('notionLink').href = D.notion;
+  $('feedCount').textContent = feedRows.length;
+  $('libCount').textContent = rows.length;
+  const longDate = (iso) => new Date(iso.length === 10 ? iso + 'T00:00:00Z' : iso.replace('Z', ':00Z')).toLocaleDateString(undefined, { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC' });
+  const snapshot = D.source === 'snapshot';
+  $('sub').textContent = `${snapshot ? 'Notion snapshot from ' + longDate(D.asOf) : 'Updated ' + longDate(D.built)} · new additions from the last ${Math.round(D.feedDays / 7)} weeks · ${rows.length} games in the library`;
+  if (snapshot) {
+    $('sourceNote').hidden = false;
+    $('sourceNote').textContent = `This page is currently built from a Notion snapshot taken on ${longDate(D.asOf)}. New scan finds land in Notion first and show up here when the snapshot is refreshed.`;
+  }
+
+  // tabs
+  const tabs = { feed: $('tab-feed'), library: $('tab-library'), how: $('tab-how') };
+  const show = (name) => {
+    if (!tabs[name]) name = 'feed';
+    for (const [k, b] of Object.entries(tabs)) { b.setAttribute('aria-selected', k === name); $('panel-' + k).hidden = k !== name; }
+    try { history.replaceState(null, '', name === 'feed' ? location.pathname : '#' + name); } catch (e) {}
+    if (name === 'feed') observeVideos(); else document.querySelectorAll('#cards video').forEach(v => v.pause());
+  };
+  for (const [k, b] of Object.entries(tabs)) b.onclick = () => show(k);
+
+  // ---------------- feed
+  const weeks = [...recentWeeks].sort().reverse();
+  const pastWeeks = [...new Set(allFeedRows.map(r => r.week))].filter(w => !recentWeeks.has(w)).sort().reverse();
+  let week = weeks[0] || pastWeeks[0], type = '';
+  const dayYear = (iso) => new Date(iso + 'T00:00:00Z').toLocaleDateString(undefined, { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC' });
+  const weekLabel = (w, withYear) => {
+    const inWeek = allFeedRows.filter(r => r.week === w);
+    const d = withYear ? dayYear(w) : day(w);
+    return inWeek.every(r => r.found_via === 'Trend sweep') ? `Starting set · ${d}` : `Week of ${d}`;
+  };
+  const chip = (label, n, pressed, onClick) => {
+    const b = el('button', { class: 'chip', type: 'button', 'aria-pressed': pressed }, label, n != null ? el('span', { class: 'n', text: n }) : null);
+    b.onclick = onClick; return b;
+  };
+  const pastPicker = () => {
+    if (!pastWeeks.length) return null;
+    const onPast = pastWeeks.includes(week);
+    const s = el('select', { class: 'chip' + (onPast ? ' on' : ''), 'aria-label': 'Past weeks' },
+      el('option', { value: '', text: 'Past weeks' }),
+      pastWeeks.map(w => el('option', { value: w, text: `${weekLabel(w, true)} · ${allFeedRows.filter(r => r.week === w).length}` })));
+    s.value = onPast ? week : '';
+    s.onchange = () => { if (s.value) { week = s.value; type = ''; renderFeed(); } };
+    return s;
+  };
+  const renderWeekChips = () => {
+    $('weekChips').replaceChildren(...weeks.map(w => chip(weekLabel(w), feedRows.filter(r => r.week === w).length, w === week, () => { week = w; type = ''; renderFeed(); })), pastPicker() || []);
+  };
+  const renderTypeChips = (inWeek) => {
+    const types = Object.keys(TYPE_COLOR).filter(t => inWeek.some(r => r.type === t));
+    $('typeChips').replaceChildren(
+      chip('All types', inWeek.length, type === '', () => { type = ''; renderFeed(); }),
+      ...types.map(t => chip(el('span', {}, el('span', { class: 'type-dot', style: `--c:${TYPE_COLOR[t]}` }), t), inWeek.filter(r => r.type === t).length, type === t, () => { type = t; renderFeed(); }))
+    );
+  };
+  const links = (r) => el('span', { class: 'links' },
+    r.steam ? el('a', { href: r.steam, target: '_blank', rel: 'noopener', text: 'Steam ↗' }) : null,
+    r.notion ? el('a', { href: r.notion, target: '_blank', rel: 'noopener', text: 'Notion ↗' }) : null);
+  const card = (r) => {
+    const c = TYPE_COLOR[r.type] || 'var(--accent)';
+    let media;
+    if (r.clip) media = el('video', { muted: '', loop: '', playsinline: '', preload: 'none', poster: r.poster, 'aria-label': `${r.game} gameplay loop`, src: r.clip });
+    else if (r.poster) media = el('img', { src: r.poster, alt: '', loading: 'lazy' });
+    else if (r.app_id && !recentWeeks.has(r.week)) {  // past weeks: Steam capsule art, letter tile if it fails
+      const tries = [`https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/${r.app_id}/header.jpg`,
+                     `https://cdn.akamai.steamstatic.com/steam/apps/${r.app_id}/header.jpg`];
+      media = el('img', { src: tries.shift(), alt: '', loading: 'lazy' });
+      media.onerror = () => { if (tries.length) media.src = tries.shift(); else { media.parentElement?.querySelector('.still')?.remove(); media.replaceWith(el('div', { class: 'ph', style: `--c:${c}`, text: (r.game || '?').trim().charAt(0) })); } };
+    }
+    else media = el('div', { class: 'ph', style: `--c:${c}`, text: (r.game || '?').trim().charAt(0) });
+    const badges = el('div', { class: 'badges' },
+      el('span', { class: 'badge', style: `background:${c}`, text: r.type }),
+      r.traction === 'Hot' ? el('span', { class: 'badge hot', text: `Hot ${gainText(r.weekly_gain)}` }) : null);
+    const meta = [(r.publisher || []).join(', '), r.status, r.release].filter(Boolean).join(' · ');
+    return el('article', { class: 'card', style: `--c:${c}` },
+      el('div', { class: 'media' }, media, badges, !r.clip && media.tagName === 'IMG' ? el('span', { class: 'still', text: 'Still' }) : null),
+      el('div', { class: 'body' },
+        el('h3', {}, el('a', { href: r.steam, target: '_blank', rel: 'noopener', text: r.game }), r.starred ? el('span', { class: 'star', title: 'Starred', text: '★' }) : null),
+        el('p', { class: 'meta', text: meta }),
+        r.reference ? el('p', { class: 'ref', text: r.reference }) : null,
+        r.angle ? el('p', { class: 'angle' }, el('span', { class: 'label', text: 'Mobile PvP angle' }), r.angle) : null,
+        (r.tags || []).length ? el('ul', { class: 'tags' }, r.tags.map(t => el('li', { text: t }))) : null,
+        el('div', { class: 'foot' },
+          el('span', { text: r.followers != null ? `${fmt(r.followers)} followers${r.weekly_gain != null ? ' · ' + gainText(r.weekly_gain) : ''}` : 'Followers not read yet' }),
+          links(r))));
+  };
+  const renderFeed = () => {
+    const inWeek = allFeedRows.filter(r => r.week === week);
+    renderWeekChips(); renderTypeChips(inWeek);
+    const list = inWeek.filter(r => !type || r.type === type)
+      .sort((a, b) => (TRACTION_ORDER[b.traction] - TRACTION_ORDER[a.traction]) || ((b.followers || 0) - (a.followers || 0)));
+    $('cards').replaceChildren(...list.map(card));
+    $('feedEmpty').hidden = list.length > 0;
+    observeVideos();
+  };
+
+  // play only what's on screen; respect reduced motion
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const io = 'IntersectionObserver' in window ? new IntersectionObserver((entries) => {
+    for (const e of entries) {
+      const v = e.target;
+      if (e.isIntersecting) { v.preload = 'auto'; if (!reduce) v.play().catch(() => {}); } else v.pause();
+    }
+  }, { threshold: 0.35 }) : null;
+  function observeVideos() {
+    document.querySelectorAll('#cards video').forEach(v => {
+      v.muted = true;
+      if (io) io.observe(v); else if (!reduce) v.play().catch(() => {});
+      if (reduce) { v.onmouseenter = () => v.play().catch(() => {}); v.onmouseleave = () => v.pause(); v.onclick = () => v.paused ? v.play() : v.pause(); }
+    });
+  }
+
+  // ---------------- library
+  // multi-select filters: OR within a group, AND across groups
+  const FILTERS = {
+    type: { box: 'fType', values: Object.keys(TYPE_COLOR), get: r => r.type },
+    status: { box: 'fStatus', values: ['Upcoming', 'Demo', 'Early Access', 'Released'], get: r => r.status },
+    traction: { box: 'fTraction', values: ['Hot', 'Big', 'Mid', 'Small', 'Unknown'], get: r => r.traction || 'Unknown' },
+  };
+  for (const f of Object.values(FILTERS)) { f.values = f.values.filter(v => rows.some(r => f.get(r) === v)); f.on = new Set(); }
+  let starOnly = false;
+  let sortKey = 'game', sortDir = 1;
+  const hay = rows.map(r => [r.game, r.developer, (r.publisher || []).join(' '), r.reference, r.angle, (r.tags || []).join(' '), r.signal, r.type].join(' ').toLowerCase());
+  const val = (r, k) => k === 'traction' ? TRACTION_ORDER[r.traction] ?? -1 : k === 'followers' || k === 'weekly_gain' ? (r[k] ?? -Infinity) : (r[k] || '').toString().toLowerCase();
+  const passes = (r, i, q, skip) => (!q || q.split(/\s+/).every(w => hay[i].includes(w))) && (!starOnly || r.starred)
+    && Object.entries(FILTERS).every(([k, f]) => k === skip || !f.on.size || f.on.has(f.get(r)));
+  const renderFilters = (q) => {
+    for (const [k, f] of Object.entries(FILTERS)) {
+      const base = rows.filter((r, i) => passes(r, i, q, k));
+      $(f.box).replaceChildren(...f.values.map(v => {
+        const n = base.filter(r => f.get(r) === v).length;
+        const label = k === 'type' ? el('span', {}, el('span', { class: 'type-dot', style: `--c:${TYPE_COLOR[v]}` }), v) : v;
+        const b = chip(label, n, f.on.has(v), () => { f.on.has(v) ? f.on.delete(v) : f.on.add(v); renderLib(); });
+        if (!n && !f.on.has(v)) b.classList.add('zero');
+        return b;
+      }));
+    }
+    $('fStar').setAttribute('aria-pressed', starOnly);
+    $('fClear').hidden = !(starOnly || Object.values(FILTERS).some(f => f.on.size));
+  };
+  const renderLib = () => {
+    const q = $('q').value.trim().toLowerCase();
+    renderFilters(q);
+    const list = rows.filter((r, i) => passes(r, i, q))
+      .sort((a, b) => { const x = val(a, sortKey), y = val(b, sortKey); return (x > y ? 1 : x < y ? -1 : 0) * sortDir || a.game.localeCompare(b.game); });
+    $('shown').textContent = `${list.length} of ${rows.length}`;
+    $('rows').replaceChildren(...list.map(r => el('tr', {},
+      el('td', {}, el('a', { class: 'gname', href: r.steam, target: '_blank', rel: 'noopener', text: r.game }), r.starred ? el('span', { class: 'star', text: '★' }) : null,
+        el('span', { class: 'pub', text: (r.publisher || []).join(', ') }), links(r)),
+      el('td', { class: 'hide-sm nowrap' }, el('span', { class: 'type-dot', style: `--c:${TYPE_COLOR[r.type] || 'var(--muted)'}` }), r.type || ''),
+      el('td', { class: 'hide-sm' }, r.status || '', el('span', { class: 'pub', text: r.release || '' })),
+      el('td', { class: 'num', 'data-label': 'Traction', style: 'text-align:left' }, el('span', { class: 'tr-' + (r.traction || 'unknown').toLowerCase(), text: r.traction || '—' })),
+      el('td', { class: 'num', 'data-label': 'Followers', text: fmt(r.followers) }),
+      el('td', { class: 'num', 'data-label': 'Per week', text: gainText(r.weekly_gain) }),
+      el('td', { class: 'txt', 'data-label': "What's new" }, r.reference || '', (r.tags || []).length ? el('ul', { class: 'tags' }, r.tags.map(t => el('li', { text: t }))) : null),
+      el('td', { class: 'txt', 'data-label': 'Mobile PvP angle', text: r.angle || '' }))));
+    document.querySelectorAll('th[data-key]').forEach(th => {
+      th.querySelector('.arrow')?.remove();
+      if (th.dataset.key === sortKey) th.append(el('span', { class: 'arrow', text: sortDir > 0 ? ' ↑' : ' ↓' }));
+    });
+  };
+  document.querySelectorAll('th[data-key]').forEach(th => th.onclick = () => {
+    const k = th.dataset.key;
+    if (sortKey === k) sortDir = -sortDir; else { sortKey = k; sortDir = ['followers', 'weekly_gain', 'traction'].includes(k) ? -1 : 1; }
+    renderLib();
+  });
+  $('q').addEventListener('input', renderLib);
+  $('fStar').onclick = () => { starOnly = !starOnly; renderLib(); };
+  $('fClear').onclick = () => { starOnly = false; Object.values(FILTERS).forEach(f => f.on.clear()); renderLib(); };
+
+  renderFeed(); renderLib();
+  show(location.hash.slice(1));
+})();
+</script>
+</body>
+</html>

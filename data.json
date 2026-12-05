@@ -1,0 +1,4844 @@
+[
+  {
+    "game": "Nimbatus - The Space Drone Constructor",
+    "type": "PvP mechanic",
+    "status": "Released",
+    "release": "2020-05-14",
+    "publisher": [
+      "Stray Fawn Publishing"
+    ],
+    "developer": "Stray Fawn Studio",
+    "reference": "Build drones from 75+ physics parts plus sensor and logic wiring. Competitive arenas pit your autonomous drone against other players' drones.",
+    "angle": "Build-then-watch async PvP: snap together parts and simple logic, then the drones fight on their own.",
+    "tags": [
+      "Programming / logic",
+      "Physics",
+      "Ships PvP"
+    ],
+    "signal": "1,349 peak CCU",
+    "steam": "https://store.steampowered.com/app/383840/",
+    "app_id": 383840,
+    "found_via": "Back-catalogue sweep",
+    "followers": 44859,
+    "followers_checked": "2026-09-28",
+    "prev_followers": null,
+    "prev_checked": null,
+    "starred": false,
+    "added": "2026-09-28",
+    "notion": "https://app.notion.com/p/3e9a0b481db481b39fadecb25d849f18"
+  },
+  {
+    "game": "Totally Accurate Battle Simulator",
+    "type": "PvP mechanic",
+    "status": "Released",
+    "release": "2021-04-01",
+    "publisher": [
+      "Landfall"
+    ],
+    "developer": "Landfall",
+    "reference": "Spend a gold budget placing wobbly-physics units against a visible enemy army, then watch unscripted ragdoll combat with no control after the start.",
+    "angle": "Blind-budget deploy PvP: both players place armies at once and physics decides. Pure composition and placement, no micro.",
+    "tags": [
+      "Physics",
+      "Indirect control",
+      "Ships PvP"
+    ],
+    "signal": "13,674 peak CCU; 120K+ reviews",
+    "steam": "https://store.steampowered.com/app/508440/",
+    "app_id": 508440,
+    "found_via": "Back-catalogue sweep",
+    "followers": 407956,
+    "followers_checked": "2026-09-28",
+    "prev_followers": null,
+    "prev_checked": null,
+    "starred": false,
+    "added": "2026-09-28",
+    "notion": "https://app.notion.com/p/3e9a0b481db481789896c05c54aa7a69"
+  },
+  {
+    "game": "Star Renegades",
+    "type": "PvP mechanic",
+    "status": "Released",
+    "release": "2020-09-08",
+    "publisher": [
+      "Raw Fury"
+    ],
+    "developer": "Massive Damage",
+    "reference": "A shared timeline shows when every action lands. Hitting a foe before it acts staggers it and can cancel its attack.",
+    "angle": "Simultaneous-plan duels: both players queue actions on one timeline and race to interrupt. Fast-weak vs slow-strong is the counter system.",
+    "tags": [
+      "Timeline / initiative"
+    ],
+    "signal": "1,772 peak CCU; 2,654 reviews",
+    "steam": "https://store.steampowered.com/app/651670/",
+    "app_id": 651670,
+    "found_via": "Back-catalogue sweep",
+    "followers": 28877,
+    "followers_checked": "2026-09-28",
+    "prev_followers": null,
+    "prev_checked": null,
+    "starred": false,
+    "added": "2026-09-28",
+    "notion": "https://app.notion.com/p/3e9a0b481db48193bd1ff086d0ec58c5"
+  },
+  {
+    "game": "Bad North",
+    "type": "Layout + mechanic",
+    "status": "Released",
+    "release": "2018-11-16",
+    "publisher": [
+      "Raw Fury"
+    ],
+    "developer": "Plausible Concept",
+    "reference": "A tiny procedural floating island is the whole battlefield. Longboats land from any side; squads move tile to tile; burned houses lose you coin.",
+    "angle": "Players alternate landing boat waves and placing squads on a one-screen island. Pike/sword/archer counters and terrain height decide fights.",
+    "tags": [
+      "Positioning / shove",
+      "On mobile"
+    ],
+    "signal": "1,770 peak CCU",
+    "steam": "https://store.steampowered.com/app/688420/",
+    "app_id": 688420,
+    "found_via": "Back-catalogue sweep",
+    "followers": 47863,
+    "followers_checked": "2026-09-28",
+    "prev_followers": null,
+    "prev_checked": null,
+    "starred": false,
+    "added": "2026-09-28",
+    "notion": "https://app.notion.com/p/3e9a0b481db481b6975fde2c232efc68"
+  },
+  {
+    "game": "Kingdom Two Crowns",
+    "type": "Layout + mechanic",
+    "status": "Released",
+    "release": "2018-12-11",
+    "publisher": [
+      "Raw Fury"
+    ],
+    "developer": "Coatsink / Noio",
+    "reference": "Side-scrolling single-lane kingdom with a one-input coin economy: drop coins to recruit, build and upgrade walls. Night waves hit both flanks.",
+    "angle": "Horizontal lane with the base in the centre and fronts on both sides. Coin-drop is ideal one-thumb input for a territory-push duel.",
+    "tags": [
+      "Side-on battlefield",
+      "Lane push",
+      "Economy / tempo",
+      "Indirect control",
+      "On mobile"
+    ],
+    "signal": "Kingdom series 4M+ copies (2019); 26,314 peak CCU",
+    "steam": "https://store.steampowered.com/app/701160/",
+    "app_id": 701160,
+    "found_via": "Back-catalogue sweep",
+    "followers": 99083,
+    "followers_checked": "2026-09-28",
+    "prev_followers": null,
+    "prev_checked": null,
+    "starred": false,
+    "added": "2026-09-28",
+    "notion": "https://app.notion.com/p/3e9a0b481db4815db62bd289af6894ab"
+  },
+  {
+    "game": "NEBULOUS: Fleet Command",
+    "type": "PvP mechanic",
+    "status": "Early Access",
+    "release": "2022-02-11",
+    "publisher": [
+      "Hooded Horse"
+    ],
+    "developer": "Eridanus Industries",
+    "reference": "Sensor warfare: active radar reveals the emitter, ships run cold to hide, asteroids cast radar shadows and jamming blinds sensors.",
+    "angle": "Battleship-style hidden-information duel: every scan also exposes you, so ping-or-hide timing becomes the mind game.",
+    "tags": [
+      "Hidden info",
+      "Ships PvP"
+    ],
+    "signal": "1,814 peak CCU; 4,079 reviews",
+    "steam": "https://store.steampowered.com/app/887570/",
+    "app_id": 887570,
+    "found_via": "Back-catalogue sweep",
+    "followers": 45591,
+    "followers_checked": "2026-11-30",
+    "prev_followers": 46199,
+    "prev_checked": "2026-11-23",
+    "starred": false,
+    "added": "2026-09-28",
+    "notion": "https://app.notion.com/p/3e9a0b481db48103a74de85d42ab0761"
+  },
+  {
+    "game": "Midnight Ghost Hunt",
+    "type": "PvP mechanic",
+    "status": "Released",
+    "release": "2024-03-21",
+    "publisher": [
+      "Coffee Stain Publishing"
+    ],
+    "developer": "Vaulted Sky Games",
+    "reference": "4v4 prop hunt where the clock flips roles: at midnight the ghosts become supercharged and the hunters must survive a timed counter-assault.",
+    "angle": "Scheduled role reversal: the attacker becomes the defender at a known time, so players bank advantage and position for the flip.",
+    "tags": [
+      "Hidden info",
+      "Ships PvP"
+    ],
+    "signal": "4,801 peak CCU; 5,420 reviews",
+    "steam": "https://store.steampowered.com/app/915810/",
+    "app_id": 915810,
+    "found_via": "Back-catalogue sweep",
+    "followers": 57771,
+    "followers_checked": "2026-09-28",
+    "prev_followers": null,
+    "prev_checked": null,
+    "starred": false,
+    "added": "2026-09-28",
+    "notion": "https://app.notion.com/p/3e9a0b481db481358117c7017643a7a6"
+  },
+  {
+    "game": "Inkulinati",
+    "type": "Layout + mechanic",
+    "status": "Released",
+    "release": "2024-02-22",
+    "publisher": [
+      "Daedalic Entertainment"
+    ],
+    "developer": "Yaza Games",
+    "reference": "A side-on illuminated-manuscript page is the battlefield. Draw beasts with ink, shove units off the page edges, and dodge hazards like Hell's Maws.",
+    "angle": "Turn-based 1v1 on one illustrated page: ink as mana, ring-outs off the margins. Already ships hot-seat PvP.",
+    "tags": [
+      "Side-on battlefield",
+      "Positioning / shove",
+      "Ships PvP"
+    ],
+    "signal": "229 peak CCU",
+    "steam": "https://store.steampowered.com/app/957960/",
+    "app_id": 957960,
+    "found_via": "Back-catalogue sweep",
+    "followers": 21688,
+    "followers_checked": "2026-09-28",
+    "prev_followers": null,
+    "prev_checked": null,
+    "starred": false,
+    "added": "2026-09-28",
+    "notion": "https://app.notion.com/p/3e9a0b481db4819b9eb1da997939ef5e"
+  },
+  {
+    "game": "Legend of Keepers",
+    "type": "PvP mechanic",
+    "status": "Released",
+    "release": "2021-04-29",
+    "publisher": [
+      "Goblinz Publishing"
+    ],
+    "developer": "Goblinz Studio",
+    "reference": "Reverse dungeon crawl: heroes walk a fixed chain of trap, monster and spell rooms you fill. Kill them or break their morale.",
+    "angle": "Async gauntlet PvP: build a room chain and a rival's party runs it. Dual HP/morale win paths create counter-picks.",
+    "tags": [
+      "Attack / defend"
+    ],
+    "signal": "3,434 peak CCU; 3,941 reviews",
+    "steam": "https://store.steampowered.com/app/978520/",
+    "app_id": 978520,
+    "found_via": "Back-catalogue sweep",
+    "followers": 39215,
+    "followers_checked": "2026-09-28",
+    "prev_followers": null,
+    "prev_checked": null,
+    "starred": false,
+    "added": "2026-09-28",
+    "notion": "https://app.notion.com/p/3e9a0b481db48193b1e3c015a6dd95b5"
+  },
+  {
+    "game": "Unrailed!",
+    "type": "PvP mechanic",
+    "status": "Released",
+    "release": "2020-09-23",
+    "publisher": [
+      "Daedalic Entertainment"
+    ],
+    "developer": "Indoor Astronaut",
+    "reference": "The train advances nonstop; players harvest wood and iron and craft rails just ahead of it. One tool per type forces role splits. 2v2 Versus race.",
+    "angle": "Mirrored-lane race: harvest and lay track faster than your rival while your own train keeps coming. Sabotage cards would add interaction.",
+    "tags": [
+      "Moving base",
+      "Economy / tempo",
+      "Ships PvP"
+    ],
+    "signal": "9,651 peak CCU; 13,726 reviews",
+    "steam": "https://store.steampowered.com/app/1016920/",
+    "app_id": 1016920,
+    "found_via": "Back-catalogue sweep",
+    "followers": 61658,
+    "followers_checked": "2026-09-28",
+    "prev_followers": null,
+    "prev_checked": null,
+    "starred": false,
+    "added": "2026-09-28",
+    "notion": "https://app.notion.com/p/3e9a0b481db481cd9109ff5956c5456f"
+  },
+  {
+    "game": "Inscryption",
+    "type": "PvP mechanic",
+    "status": "Released",
+    "release": "2021-10-19",
+    "publisher": [
+      "Devolver Digital"
+    ],
+    "developer": "Daniel Mullins Games",
+    "reference": "Four-column lane card duel. Damage tips a tooth scale instead of HP and you win at a five-point lead; you sacrifice cards to pay costs.",
+    "angle": "The scale-lead tug-of-war gives three-minute lane duels. Sacrifice-for-tempo and column blocking carry cleanly to touch.",
+    "tags": [
+      "Lane push",
+      "Economy / tempo"
+    ],
+    "signal": "1M+ copies (Jan 2022)",
+    "steam": "https://store.steampowered.com/app/1092790/",
+    "app_id": 1092790,
+    "found_via": "Back-catalogue sweep",
+    "followers": 135188,
+    "followers_checked": "2026-09-28",
+    "prev_followers": null,
+    "prev_checked": null,
+    "starred": false,
+    "added": "2026-09-28",
+    "notion": "https://app.notion.com/p/3e9a0b481db481ec98e0d5c2da620d32"
+  },
+  {
+    "game": "The Wandering Village",
+    "type": "Visual & layout",
+    "status": "Released",
+    "release": "2025-07-17",
+    "publisher": [
+      "Stray Fawn Publishing"
+    ],
+    "developer": "Stray Fawn Studio",
+    "reference": "A city built on the back of Onbu, a giant walking creature. Its health, its trust in you and its route through hostile biomes shape your base.",
+    "angle": "Base-on-colossus frame: two walking titans clash while players build and defend settlements on their backs.",
+    "tags": [
+      "Moving base"
+    ],
+    "signal": "5,786 peak CCU",
+    "steam": "https://store.steampowered.com/app/1121640/",
+    "app_id": 1121640,
+    "found_via": "Back-catalogue sweep",
+    "followers": 113608,
+    "followers_checked": "2026-09-28",
+    "prev_followers": null,
+    "prev_checked": null,
+    "starred": false,
+    "added": "2026-09-28",
+    "notion": "https://app.notion.com/p/3e9a0b481db48152880cfc81b9440601"
+  },
+  {
+    "game": "Potion Craft: Alchemist Simulator",
+    "type": "PvP mechanic",
+    "status": "Released",
+    "release": "2022-12-13",
+    "publisher": [
+      "tinyBuild"
+    ],
+    "developer": "niceplay games",
+    "reference": "Each ingredient is a fixed vector that moves a marker across a hidden alchemy map. Chain them to land on effect zones while dodging hazards.",
+    "angle": "Vector-path race: draft ingredients to steer markers to shared targets, bumping or blocking each other's routes.",
+    "tags": [
+      "Drafting"
+    ],
+    "signal": "10,161 peak CCU; on Google Play's 2026 launch list",
+    "steam": "https://store.steampowered.com/app/1210320/",
+    "app_id": 1210320,
+    "found_via": "Back-catalogue sweep",
+    "followers": 128810,
+    "followers_checked": "2026-09-28",
+    "prev_followers": null,
+    "prev_checked": null,
+    "starred": false,
+    "added": "2026-09-28",
+    "notion": "https://app.notion.com/p/3e9a0b481db48173a9eed1369773ef40"
+  },
+  {
+    "game": "Despot's Game",
+    "type": "PvP mechanic",
+    "status": "Released",
+    "release": "2022-09-29",
+    "publisher": [
+      "tinyBuild"
+    ],
+    "developer": "Konfa Games",
+    "reference": "Buy naked humans with food, gear them into classes and watch them auto-fight. An async Tournament pits finished roguelike armies against each other.",
+    "angle": "Run-to-army async PvP: a short roguelike draft builds a squad that fights other players' squads.",
+    "tags": [
+      "Drafting",
+      "Economy / tempo",
+      "Ships PvP"
+    ],
+    "signal": "1,463 peak CCU",
+    "steam": "https://store.steampowered.com/app/1227280/",
+    "app_id": 1227280,
+    "found_via": "Back-catalogue sweep",
+    "followers": 30100,
+    "followers_checked": "2026-09-28",
+    "prev_followers": null,
+    "prev_checked": null,
+    "starred": false,
+    "added": "2026-09-28",
+    "notion": "https://app.notion.com/p/3e9a0b481db481cc9863e24ff767e731"
+  },
+  {
+    "game": "Loop Hero",
+    "type": "Layout + mechanic",
+    "status": "Released",
+    "release": "2021-03-04",
+    "publisher": [
+      "Devolver Digital"
+    ],
+    "developer": "Four Quarters",
+    "reference": "A hero auto-walks a looping road while you place terrain and enemy tiles around it. Tile adjacency combos reshape each lap's fights.",
+    "angle": "Plant threat tiles on the rival's loop while buffing your own: auto-battle races decided by placement, not micro.",
+    "tags": [
+      "Adjacency",
+      "Grid placement",
+      "Indirect control",
+      "On mobile"
+    ],
+    "signal": "1M+ copies; 51,156 peak CCU",
+    "steam": "https://store.steampowered.com/app/1282730/",
+    "app_id": 1282730,
+    "found_via": "Back-catalogue sweep",
+    "followers": 62028,
+    "followers_checked": "2026-09-28",
+    "prev_followers": null,
+    "prev_checked": null,
+    "starred": false,
+    "added": "2026-09-28",
+    "notion": "https://app.notion.com/p/3e9a0b481db4810aab33f888ccfe6372"
+  },
+  {
+    "game": "Warpips",
+    "type": "Layout + mechanic",
+    "status": "Released",
+    "release": "2022-04-21",
+    "publisher": [
+      "Daedalic Entertainment"
+    ],
+    "developer": "Skirmish Mode Games",
+    "reference": "Side-on landscape lane. Units auto-advance, take cover and fight over a shifting frontline; destruction reshapes cover; airstrikes and missiles are support calls.",
+    "angle": "Direct template for a 1v1 lane tug-of-war: pick composition and support-strike timing, no micro, and push the front into the enemy base.",
+    "tags": [
+      "Side-on battlefield",
+      "Lane push",
+      "Physics",
+      "Indirect control"
+    ],
+    "signal": "2,095 peak CCU; 5,215 reviews",
+    "steam": "https://store.steampowered.com/app/1291010/",
+    "app_id": 1291010,
+    "found_via": "Back-catalogue sweep",
+    "followers": 18445,
+    "followers_checked": "2026-09-28",
+    "prev_followers": null,
+    "prev_checked": null,
+    "starred": false,
+    "added": "2026-09-28",
+    "notion": "https://app.notion.com/p/3e9a0b481db481cfa953ff03eee08d64"
+  },
+  {
+    "game": "Cult of the Lamb (Knucklebones)",
+    "type": "PvP mechanic",
+    "status": "Released",
+    "release": "2022-08-11",
+    "publisher": [
+      "Devolver Digital"
+    ],
+    "developer": "Massive Monster",
+    "reference": "The Knucklebones minigame: place rolled dice in three columns. Matching dice multiply, and each die wipes same-value dice in the rival's facing column.",
+    "angle": "A ready-made 60-second dice duel with real counterplay. Add unit or ability dice for a battle layer.",
+    "tags": [
+      "Chance device",
+      "Grid placement"
+    ],
+    "signal": "4.5M+ units (whole game)",
+    "steam": "https://store.steampowered.com/app/1313140/",
+    "app_id": 1313140,
+    "found_via": "Back-catalogue sweep",
+    "followers": 280354,
+    "followers_checked": "2026-09-28",
+    "prev_followers": null,
+    "prev_checked": null,
+    "starred": false,
+    "added": "2026-09-28",
+    "notion": "https://app.notion.com/p/3e9a0b481db48135a332cb897dd90aca"
+  },
+  {
+    "game": "Sons of Valhalla",
+    "type": "Visual & layout",
+    "status": "Released",
+    "release": "2024-04-05",
+    "publisher": [
+      "Hooded Horse"
+    ],
+    "developer": "Pixel Chest",
+    "reference": "2D side-scroller marching left to right through alternating outposts and six-slot forts. Orders only reach troops within hearing range of the hero.",
+    "angle": "Landscape siege lane with build slots in each captured fort. A command-radius banner could replace micro in a side-on push duel.",
+    "tags": [
+      "Side-on battlefield",
+      "Lane push",
+      "Indirect control"
+    ],
+    "signal": "472 peak CCU; 67% of 833 reviews positive",
+    "steam": "https://store.steampowered.com/app/1409830/",
+    "app_id": 1409830,
+    "found_via": "Back-catalogue sweep",
+    "followers": 31768,
+    "followers_checked": "2026-09-28",
+    "prev_followers": null,
+    "prev_checked": null,
+    "starred": false,
+    "added": "2026-09-28",
+    "notion": "https://app.notion.com/p/3e9a0b481db4815caa13f147adc4f32d"
+  },
+  {
+    "game": "Cataclismo",
+    "type": "Layout + mechanic",
+    "status": "Released",
+    "release": "2025-03-20",
+    "publisher": [
+      "Hooded Horse"
+    ],
+    "developer": "Digital Sun",
+    "reference": "Brick-by-brick fortress building with structural integrity: load-bearing columns matter and collapses crush attackers and defenders alike. Build by day, hold at night.",
+    "angle": "Async siege duel: build a wall blueprint, then a rival's army assaults it. Physics collapses make short, shareable replays.",
+    "tags": [
+      "Physics",
+      "Attack / defend"
+    ],
+    "signal": "3,129 peak CCU; 3,829 reviews",
+    "steam": "https://store.steampowered.com/app/1422440/",
+    "app_id": 1422440,
+    "found_via": "Back-catalogue sweep",
+    "followers": 68060,
+    "followers_checked": "2026-09-28",
+    "prev_followers": null,
+    "prev_checked": null,
+    "starred": false,
+    "added": "2026-09-28",
+    "notion": "https://app.notion.com/p/3e9a0b481db4811699f0f25e98be56ed"
+  },
+  {
+    "game": "ROUNDS",
+    "type": "PvP mechanic",
+    "status": "Released",
+    "release": "2021-04-01",
+    "publisher": [
+      "Landfall"
+    ],
+    "developer": "Landfall",
+    "reference": "1v1 duels where the loser of each round picks a permanent power-up card; stacked cards turn weapon and body into escalating builds.",
+    "angle": "Loser-drafts keeps matches close. Pair it with auto-combat to remove real-time aiming.",
+    "tags": [
+      "Drafting",
+      "Ships PvP"
+    ],
+    "signal": "2,269 peak CCU",
+    "steam": "https://store.steampowered.com/app/1557740/",
+    "app_id": 1557740,
+    "found_via": "Back-catalogue sweep",
+    "followers": 24320,
+    "followers_checked": "2026-09-28",
+    "prev_followers": null,
+    "prev_checked": null,
+    "starred": false,
+    "added": "2026-09-28",
+    "notion": "https://app.notion.com/p/3e9a0b481db481e8a5f2e6223b465c5e"
+  },
+  {
+    "game": "Blue Prince",
+    "type": "PvP mechanic",
+    "status": "Released",
+    "release": "2025-04-10",
+    "publisher": [
+      "Raw Fury"
+    ],
+    "developer": "Dogubomb",
+    "reference": "Each door offers three room blueprints to draft onto a 5×9 manor grid. A step budget and room resources constrain each day; the layout resets at dawn.",
+    "angle": "Draft-a-tile battlefield: players alternately draft rooms from shared three-card offers, building the map their armies then fight across.",
+    "tags": [
+      "Drafting",
+      "Grid placement"
+    ],
+    "signal": "2M+ players incl. Game Pass/PS Plus; 19,243 peak CCU",
+    "steam": "https://store.steampowered.com/app/1569580/",
+    "app_id": 1569580,
+    "found_via": "Back-catalogue sweep",
+    "followers": 59163,
+    "followers_checked": "2026-09-28",
+    "prev_followers": null,
+    "prev_checked": null,
+    "starred": false,
+    "added": "2026-09-28",
+    "notion": "https://app.notion.com/p/3e9a0b481db48153bb50e55ddb4c0e20"
+  },
+  {
+    "game": "Dome Keeper",
+    "type": "Layout + mechanic",
+    "status": "Released",
+    "release": "2022-09-27",
+    "publisher": [
+      "Raw Fury"
+    ],
+    "developer": "Bippinbits",
+    "reference": "Vertical split: dig tunnels below for resources, then race back up to defend the dome before each timed wave. Has a Versus mode.",
+    "angle": "Greed-vs-safety tempo duel: time spent mining is time undefended, and a rival's deliveries could fuel your next wave.",
+    "tags": [
+      "Economy / tempo",
+      "Ships PvP"
+    ],
+    "signal": "1M+ players; 6,487 peak CCU; iOS/Android port announced Sep 2026",
+    "steam": "https://store.steampowered.com/app/1637320/",
+    "app_id": 1637320,
+    "found_via": "Back-catalogue sweep",
+    "followers": 77870,
+    "followers_checked": "2026-09-28",
+    "prev_followers": null,
+    "prev_checked": null,
+    "starred": false,
+    "added": "2026-09-28",
+    "notion": "https://app.notion.com/p/3e9a0b481db4818ca317d47d72437eca"
+  },
+  {
+    "game": "Hero's Hour",
+    "type": "PvP mechanic",
+    "status": "Released",
+    "release": "2022-03-01",
+    "publisher": [
+      "Goblinz Publishing"
+    ],
+    "developer": "ThingOnItsOwn",
+    "reference": "Turn-based overworld; battles are real-time autobattles of hundreds of units where you only cast spells and give broad orders.",
+    "angle": "Composition duel where the only live input is a spell hand: draft armies, then time spells during a short mass clash.",
+    "tags": [
+      "Drafting",
+      "Indirect control"
+    ],
+    "signal": "4,170 peak CCU; 4,630 reviews",
+    "steam": "https://store.steampowered.com/app/1656780/",
+    "app_id": 1656780,
+    "found_via": "Back-catalogue sweep",
+    "followers": 51898,
+    "followers_checked": "2026-09-28",
+    "prev_followers": null,
+    "prev_checked": null,
+    "starred": false,
+    "added": "2026-09-28",
+    "notion": "https://app.notion.com/p/3e9a0b481db48148bddcd53afc974887"
+  },
+  {
+    "game": "Aces & Adventures",
+    "type": "PvP mechanic",
+    "status": "Released",
+    "release": "2023-02-23",
+    "publisher": [
+      "Yogscast Games"
+    ],
+    "developer": "Triple.B.Titles",
+    "reference": "Attacks are poker plays, and the defender must match or beat the same combo. Suits double as ability mana.",
+    "angle": "The attack/defend poker exchange is a ready-made counter system; symmetric decks make fair, bluff-heavy PvP.",
+    "tags": [
+      "Chance device",
+      "Hidden info"
+    ],
+    "signal": "2,455 peak CCU",
+    "steam": "https://store.steampowered.com/app/1815570/",
+    "app_id": 1815570,
+    "found_via": "Back-catalogue sweep",
+    "followers": 8891,
+    "followers_checked": "2026-09-28",
+    "prev_followers": null,
+    "prev_checked": null,
+    "starred": false,
+    "added": "2026-09-28",
+    "notion": "https://app.notion.com/p/3e9a0b481db481a2b721e081839bd773"
+  },
+  {
+    "game": "Beastieball",
+    "type": "Layout + mechanic",
+    "status": "Early Access",
+    "release": "2024-11-12",
+    "publisher": [
+      "Klei Publishing"
+    ],
+    "developer": "Wishes Unlimited",
+    "reference": "Turn-based 2v2 volleyball on a four-quadrant court. Back-row receives save stamina, front-row spikes hit harder; score on stamina zero or a dropped ball.",
+    "angle": "Sports-court PvP with creature collection: tiny readable grid, short possessions, and online PvP already in.",
+    "tags": [
+      "Positioning / shove",
+      "Grid placement",
+      "Ships PvP"
+    ],
+    "signal": "564 peak CCU; 97% of 1,493 reviews positive",
+    "steam": "https://store.steampowered.com/app/1864950/",
+    "app_id": 1864950,
+    "found_via": "Back-catalogue sweep",
+    "followers": 9380,
+    "followers_checked": "2026-11-30",
+    "prev_followers": 9460,
+    "prev_checked": "2026-11-23",
+    "starred": false,
+    "added": "2026-09-28",
+    "notion": "https://app.notion.com/p/3e9a0b481db4816ea095d0a96ed447c4"
+  },
+  {
+    "game": "Die in the Dungeon",
+    "type": "PvP mechanic",
+    "status": "Released",
+    "release": "2026-05-01",
+    "publisher": [
+      "Sidekick Publishing",
+      "HypeTrain Digital"
+    ],
+    "developer": "ATICO",
+    "reference": "Your dice are your deck: roll, then place them in a 3×3 diamond grid. Colour sets attack or block, and neighbours modify each die.",
+    "angle": "Simultaneous dice-placement duel: the small adjacency grid gives fast, readable counterplay on one screen.",
+    "tags": [
+      "Chance device",
+      "Adjacency",
+      "Grid placement"
+    ],
+    "signal": "2,848 peak CCU",
+    "steam": "https://store.steampowered.com/app/2026820/",
+    "app_id": 2026820,
+    "found_via": "Back-catalogue sweep",
+    "followers": 17388,
+    "followers_checked": "2026-10-12",
+    "prev_followers": 17384,
+    "prev_checked": "2026-09-28",
+    "starred": false,
+    "added": "2026-09-28",
+    "notion": "https://app.notion.com/p/3e9a0b481db481ffb11bd353ce907e6f"
+  },
+  {
+    "game": "BALL x PIT",
+    "type": "Layout + mechanic",
+    "status": "Released",
+    "release": "2025-10-15",
+    "publisher": [
+      "Devolver Digital"
+    ],
+    "developer": "Kenny Sun and Friends",
+    "reference": "Vertical brick-breaker pit: ricochet balls up into descending enemy rows and fuse two ball types into evolved projectiles.",
+    "angle": "Split-portrait PvP: rows you clear spill enemies into the rival's pit, and ball-fusion drafting is the build layer.",
+    "tags": [
+      "Vertical board",
+      "Physics",
+      "Drafting",
+      "On mobile"
+    ],
+    "signal": "2M+ copies (Aug 2026)",
+    "steam": "https://store.steampowered.com/app/2062430/",
+    "app_id": 2062430,
+    "found_via": "Back-catalogue sweep",
+    "followers": 45955,
+    "followers_checked": "2026-09-28",
+    "prev_followers": null,
+    "prev_checked": null,
+    "starred": false,
+    "added": "2026-09-28",
+    "notion": "https://app.notion.com/p/3e9a0b481db4819aa8dbe007356bd747"
+  },
+  {
+    "game": "Shogun Showdown",
+    "type": "Layout + mechanic",
+    "status": "Released",
+    "release": "2024-09-05",
+    "publisher": [
+      "Goblinz Publishing"
+    ],
+    "developer": "Roboatino",
+    "reference": "A one-dimensional lane of 5–9 tiles with visible enemy intents. Move, turn or queue up to three attacks, and trick enemies into hitting each other.",
+    "angle": "The 1D lane suits portrait. Simultaneous-reveal turns with queued attacks make a readable three-minute duel.",
+    "tags": [
+      "Timeline / initiative",
+      "Positioning / shove",
+      "On mobile"
+    ],
+    "signal": "1,844 peak CCU; 6,201 reviews",
+    "steam": "https://store.steampowered.com/app/2084000/",
+    "app_id": 2084000,
+    "found_via": "Back-catalogue sweep",
+    "followers": 22933,
+    "followers_checked": "2026-09-28",
+    "prev_followers": null,
+    "prev_checked": null,
+    "starred": false,
+    "added": "2026-09-28",
+    "notion": "https://app.notion.com/p/3e9a0b481db4819fa80ef48f3ace0c46"
+  },
+  {
+    "game": "Knights in Tight Spaces",
+    "type": "PvP mechanic",
+    "status": "Released",
+    "release": "2025-03-04",
+    "publisher": [
+      "Raw Fury"
+    ],
+    "developer": "Ground Shatter",
+    "reference": "Cramped grid arenas with three momentum per turn. Shove and redirect enemies so their telegraphed attacks hit allies or hazards.",
+    "angle": "Small-arena positioning duel: telegraphed intents let players bait friendly fire and ring-outs. Short turns suit async play.",
+    "tags": [
+      "Positioning / shove",
+      "Grid placement"
+    ],
+    "signal": "1,150 peak CCU; 821 reviews",
+    "steam": "https://store.steampowered.com/app/2315400/",
+    "app_id": 2315400,
+    "found_via": "Back-catalogue sweep",
+    "followers": 13703,
+    "followers_checked": "2026-09-28",
+    "prev_followers": null,
+    "prev_checked": null,
+    "starred": false,
+    "added": "2026-09-28",
+    "notion": "https://app.notion.com/p/3e9a0b481db48174b8a6f97541736b9e"
+  },
+  {
+    "game": "Dungeon Clawler",
+    "type": "PvP mechanic",
+    "status": "Released",
+    "release": "2026-04-30",
+    "publisher": [
+      "Stray Fawn Publishing"
+    ],
+    "developer": "Stray Fawn Studio",
+    "reference": "Combat items come from claw-machine pulls — weapons attack, armour blocks — and enemies tamper with the machine, e.g. flooding it so metal sinks.",
+    "angle": "Sabotage-the-machine PvP: each player claws from their own cabinet while dropping hazards into the rival's.",
+    "tags": [
+      "Chance device",
+      "Physics",
+      "On mobile"
+    ],
+    "signal": "245K copies incl. 80K on mobile; 2,790 peak CCU",
+    "steam": "https://store.steampowered.com/app/2356780/",
+    "app_id": 2356780,
+    "found_via": "Back-catalogue sweep",
+    "followers": 15799,
+    "followers_checked": "2026-10-12",
+    "prev_followers": 15786,
+    "prev_checked": "2026-09-28",
+    "starred": false,
+    "added": "2026-09-28",
+    "notion": "https://app.notion.com/p/3e9a0b481db481c89c16c1410a7f46c3"
+  },
+  {
+    "game": "Balatro",
+    "type": "PvP mechanic",
+    "status": "Released",
+    "release": "2024-02-20",
+    "publisher": [
+      "Playstack"
+    ],
+    "developer": "LocalThunk",
+    "reference": "Poker hands score chips × mult; jokers stack additive and multiplicative modifiers, so build order beats hand luck.",
+    "angle": "Hand score becomes damage, the joker draft becomes the build, and players race to a target.",
+    "tags": [
+      "Chance device",
+      "Drafting",
+      "On mobile"
+    ],
+    "signal": "5M+ copies; mobile $21.3M lifetime",
+    "steam": "https://store.steampowered.com/app/2379780/",
+    "app_id": 2379780,
+    "found_via": "Back-catalogue sweep",
+    "followers": 117149,
+    "followers_checked": "2026-09-28",
+    "prev_followers": null,
+    "prev_checked": null,
+    "starred": false,
+    "added": "2026-09-28",
+    "notion": "https://app.notion.com/p/3e9a0b481db481eb8349c5621936abea"
+  },
+  {
+    "game": "Dungeons & Degenerate Gamblers",
+    "type": "PvP mechanic",
+    "status": "Released",
+    "release": "2024-08-08",
+    "publisher": [
+      "Yogscast Games"
+    ],
+    "developer": "Purple Moss Collectors",
+    "reference": "Blackjack duel where each side draws from its own custom deck. Bust and you take the rival's total as damage; otherwise you take the difference.",
+    "angle": "Head-to-head blackjack is already PvP-shaped; overload and steal cards add counterplay to 30-second hands.",
+    "tags": [
+      "Chance device",
+      "Drafting"
+    ],
+    "signal": "2,016 peak CCU; $1M+ gross in month one",
+    "steam": "https://store.steampowered.com/app/2400510/",
+    "app_id": 2400510,
+    "found_via": "Back-catalogue sweep",
+    "followers": 15801,
+    "followers_checked": "2026-09-28",
+    "prev_followers": null,
+    "prev_checked": null,
+    "starred": false,
+    "added": "2026-09-28",
+    "notion": "https://app.notion.com/p/3e9a0b481db4810393ffe66b1273410a"
+  },
+  {
+    "game": "Reigns: Three Kingdoms",
+    "type": "PvP mechanic",
+    "status": "Released",
+    "release": "2024-01-11",
+    "publisher": [
+      "Devolver Digital"
+    ],
+    "developer": "Nerial",
+    "reference": "Swipe to recruit; a four-unit hand spins around a central core. Rotate units to shield your core and break the rival's. Online ranked PvP.",
+    "angle": "The rotation-formation duel suits swipe and already ships ranked PvP. Weak reception, so take the mechanic, not the execution.",
+    "tags": [
+      "Positioning / shove",
+      "Ships PvP"
+    ],
+    "signal": "601 peak CCU; 52% positive",
+    "steam": "https://store.steampowered.com/app/2437040/",
+    "app_id": 2437040,
+    "found_via": "Back-catalogue sweep",
+    "followers": 2209,
+    "followers_checked": "2026-09-28",
+    "prev_followers": null,
+    "prev_checked": null,
+    "starred": false,
+    "added": "2026-09-28",
+    "notion": "https://app.notion.com/p/3e9a0b481db481c2a61fc9f1bab97da8"
+  },
+  {
+    "game": "Ballionaire",
+    "type": "Layout + mechanic",
+    "status": "Released",
+    "release": "2024-12-10",
+    "publisher": [
+      "Raw Fury"
+    ],
+    "developer": "newobject",
+    "reference": "Vertical pachinko board built from drafted triggers. Dropped balls chain triggers and spawn more balls for multiplying payouts against rising targets.",
+    "angle": "Portrait-native: each player builds a board, and simultaneous drops convert payouts into damage under a shared timer.",
+    "tags": [
+      "Vertical board",
+      "Chance device",
+      "Physics",
+      "Drafting"
+    ],
+    "signal": "2,661 peak CCU; 2,394 reviews",
+    "steam": "https://store.steampowered.com/app/2667120/",
+    "app_id": 2667120,
+    "found_via": "Back-catalogue sweep",
+    "followers": 9218,
+    "followers_checked": "2026-09-28",
+    "prev_followers": null,
+    "prev_checked": null,
+    "starred": false,
+    "added": "2026-09-28",
+    "notion": "https://app.notion.com/p/3e9a0b481db481d9a8cbc060b44289a3"
+  },
+  {
+    "game": "Sol Cesto",
+    "type": "PvP mechanic",
+    "status": "Released",
+    "release": "2026-04-10",
+    "publisher": [
+      "Goblinz Publishing"
+    ],
+    "developer": "Tambouille",
+    "reference": "Each step you choose one of four rows, then land on a random tile in it — monster, chest or trap. Items rewrite the odds.",
+    "angle": "Partial-control chance device: both players pick rows on a shared board and seed traps into each other's likely lanes.",
+    "tags": [
+      "Chance device"
+    ],
+    "signal": "3,383 peak CCU; 4,594 reviews",
+    "steam": "https://store.steampowered.com/app/2738490/",
+    "app_id": 2738490,
+    "found_via": "Back-catalogue sweep",
+    "followers": 15630,
+    "followers_checked": "2026-09-28",
+    "prev_followers": null,
+    "prev_checked": null,
+    "starred": false,
+    "added": "2026-09-28",
+    "notion": "https://app.notion.com/p/3e9a0b481db4812c9154c19e446d8bf9"
+  },
+  {
+    "game": "The King is Watching",
+    "type": "Layout + mechanic",
+    "status": "Released",
+    "release": "2025-07-21",
+    "publisher": [
+      "tinyBuild"
+    ],
+    "developer": "Hypnohead",
+    "reference": "A grid kingdom where only buildings inside the king's movable gaze produce. You slide the gaze to juggle economy, troops and walls.",
+    "angle": "Attention as the PvP resource: drag your gaze between economy and front line while rival attacks force you to look away.",
+    "tags": [
+      "Grid placement",
+      "Economy / tempo"
+    ],
+    "signal": "500K+ copies; 17,988 peak CCU",
+    "steam": "https://store.steampowered.com/app/2753900/",
+    "app_id": 2753900,
+    "found_via": "Back-catalogue sweep",
+    "followers": 40527,
+    "followers_checked": "2026-09-28",
+    "prev_followers": null,
+    "prev_checked": null,
+    "starred": false,
+    "added": "2026-09-28",
+    "notion": "https://app.notion.com/p/3e9a0b481db4818fb14cfdf350d8f4d3"
+  },
+  {
+    "game": "9 Kings",
+    "type": "Layout + mechanic",
+    "status": "Released",
+    "release": "2026-11-12",
+    "publisher": [
+      "Hooded Horse",
+      "Sidekick Publishing"
+    ],
+    "developer": "Sad Socket",
+    "reference": "A 3×3 plot grid that grows to 5×5. Each year you play building and unit cards onto plots; buildings buff adjacent troops; rival kings' armies auto-battle you.",
+    "angle": "The nine-plot kingdom fits one phone screen, and the existing async mode against eight rival kings is a ready-made PvP ladder.",
+    "tags": [
+      "Grid placement",
+      "Adjacency",
+      "Drafting",
+      "Ships PvP"
+    ],
+    "signal": "1M+ copies; 13,850 peak CCU; left Early Access (1.0) 12 Nov 2026; on Google Play's 2026 launch list",
+    "steam": "https://store.steampowered.com/app/2784470/",
+    "app_id": 2784470,
+    "found_via": "Back-catalogue sweep",
+    "followers": 52431,
+    "followers_checked": "2026-10-26",
+    "prev_followers": 51686,
+    "prev_checked": "2026-10-19",
+    "starred": false,
+    "added": "2026-09-28",
+    "notion": "https://app.notion.com/p/3e9a0b481db481158daad7113ccd876d"
+  },
+  {
+    "game": "He is Coming",
+    "type": "PvP mechanic",
+    "status": "Early Access",
+    "release": "2025-07-17",
+    "publisher": [
+      "Hooded Horse"
+    ],
+    "developer": "Chronocle",
+    "reference": "Inventory slots are a synergy puzzle feeding auto-resolved fights. A new boss every three days forces counter-builds. PvP is best-of-five on identical seeds.",
+    "angle": "A proven loop: same-seed runs, build between stages, clash at stage end. Ghost opponents give an async fallback.",
+    "tags": [
+      "Adjacency",
+      "Drafting",
+      "Ships PvP"
+    ],
+    "signal": "170K+ copies; 3,436 peak CCU",
+    "steam": "https://store.steampowered.com/app/2824490/",
+    "app_id": 2824490,
+    "found_via": "Back-catalogue sweep",
+    "followers": 24619,
+    "followers_checked": "2026-11-30",
+    "prev_followers": 24568,
+    "prev_checked": "2026-11-23",
+    "starred": false,
+    "added": "2026-09-28",
+    "notion": "https://app.notion.com/p/3e9a0b481db481e1b83bee42abb8b9e2"
+  },
+  {
+    "game": "Buckshot Roulette",
+    "type": "PvP mechanic",
+    "status": "Released",
+    "release": "2024-04-04",
+    "publisher": [
+      "Critical Reflex"
+    ],
+    "developer": "Mike Klubnika",
+    "reference": "A shotgun loaded with a shown mix of live and blank shells in hidden order. Items reveal shells, skip turns or double damage; a blank on yourself keeps your turn.",
+    "angle": "A near-complete PvP chance device that already runs up to four players. Build units or lanes around the shell-risk turn.",
+    "tags": [
+      "Chance device",
+      "Hidden info",
+      "Ships PvP"
+    ],
+    "signal": "6M+ copies (later reports up to 8M)",
+    "steam": "https://store.steampowered.com/app/2835570/",
+    "app_id": 2835570,
+    "found_via": "Back-catalogue sweep",
+    "followers": 93538,
+    "followers_checked": "2026-09-28",
+    "prev_followers": null,
+    "prev_checked": null,
+    "starred": false,
+    "added": "2026-09-28",
+    "notion": "https://app.notion.com/p/3e9a0b481db4810592ffd319fe25acfd"
+  },
+  {
+    "game": "Spin Hero",
+    "type": "PvP mechanic",
+    "status": "Released",
+    "release": "2024-10-08",
+    "publisher": [
+      "Goblinz Publishing"
+    ],
+    "developer": "Sphere Studios",
+    "reference": "Combat resolves by spinning slot reels built from collected symbols; symbol synergies set each spin's damage and defence.",
+    "angle": "Simultaneous slot duel: reel-building controls variance, giving readable but skill-expressive rounds.",
+    "tags": [
+      "Chance device",
+      "Drafting"
+    ],
+    "signal": "890 peak CCU; 570 reviews",
+    "steam": "https://store.steampowered.com/app/2917350/",
+    "app_id": 2917350,
+    "found_via": "Back-catalogue sweep",
+    "followers": 2282,
+    "followers_checked": "2026-09-28",
+    "prev_followers": null,
+    "prev_checked": null,
+    "starred": false,
+    "added": "2026-09-28",
+    "notion": "https://app.notion.com/p/3e9a0b481db48136b1d2e50a086affd7"
+  },
+  {
+    "game": "Monsters are Coming!",
+    "type": "Visual & layout",
+    "status": "Released",
+    "release": "2025-11-20",
+    "publisher": [
+      "Raw Fury"
+    ],
+    "developer": "Ludogram",
+    "reference": "An isometric road-bound city that never stops moving. You bolt defensive districts and towers onto the travelling town at shelters.",
+    "angle": "Moving-fortress race: two cities on parallel roads stack towers onto themselves and redirect monster waves at each other.",
+    "tags": [
+      "Moving base"
+    ],
+    "signal": "3,468 peak CCU; 2,646 reviews",
+    "steam": "https://store.steampowered.com/app/2934220/",
+    "app_id": 2934220,
+    "found_via": "Back-catalogue sweep",
+    "followers": 20924,
+    "followers_checked": "2026-09-28",
+    "prev_followers": null,
+    "prev_checked": null,
+    "starred": false,
+    "added": "2026-09-28",
+    "notion": "https://app.notion.com/p/3e9a0b481db481a4b74df663f74589b3"
+  },
+  {
+    "game": "Is This Seat Taken?",
+    "type": "PvP mechanic",
+    "status": "Released",
+    "release": "2025-08-07",
+    "publisher": [
+      "Wholesome Games Presents"
+    ],
+    "developer": "Poti Poti Studio",
+    "reference": "Seat characters on buses, in cinemas and at weddings so each one's preferences and pet peeves are met — a pure adjacency-constraint puzzle.",
+    "angle": "Alternate-seating PvP: place units to satisfy your own side's adjacency rules while spoiling the rival's.",
+    "tags": [
+      "Adjacency",
+      "Grid placement",
+      "On mobile"
+    ],
+    "signal": "1,713 peak CCU; 97% positive; Best Mobile Game, 2026 NY Game Awards",
+    "steam": "https://store.steampowered.com/app/3035120/",
+    "app_id": 3035120,
+    "found_via": "Back-catalogue sweep",
+    "followers": 18757,
+    "followers_checked": "2026-09-28",
+    "prev_followers": null,
+    "prev_checked": null,
+    "starred": false,
+    "added": "2026-09-28",
+    "notion": "https://app.notion.com/p/3e9a0b481db48187a3a1f8f20c5b3593"
+  },
+  {
+    "game": "Knightica",
+    "type": "PvP mechanic",
+    "status": "Released",
+    "release": "2025-08-21",
+    "publisher": [
+      "Goblinz Publishing"
+    ],
+    "developer": "Mad Mango Games",
+    "reference": "Turn-based autobattler where you place and rotate units on an expandable grid to aim their talents, with towers and a shop between fights.",
+    "angle": "Facing adds a second placement axis: rotating one unit counters a formation without any micro.",
+    "tags": [
+      "Grid placement"
+    ],
+    "signal": "1,688 peak CCU; 1,133 reviews",
+    "steam": "https://store.steampowered.com/app/3093400/",
+    "app_id": 3093400,
+    "found_via": "Back-catalogue sweep",
+    "followers": 5041,
+    "followers_checked": "2026-09-28",
+    "prev_followers": null,
+    "prev_checked": null,
+    "starred": false,
+    "added": "2026-09-28",
+    "notion": "https://app.notion.com/p/3e9a0b481db48140ae94cf373c45216a"
+  },
+  {
+    "game": "Fogpiercer",
+    "type": "Layout + mechanic",
+    "status": "Released",
+    "release": "2026-07-17",
+    "publisher": [
+      "Hooded Horse"
+    ],
+    "developer": "Mad Cookies Studio",
+    "reference": "Your train is both deck and battlefield anchor: the locomotive, carriages and driver add cards. Enemies close from several sides; shove them off cliffs or the track.",
+    "angle": "Train-as-base duel: carriage choice is both deck and formation, and raiders target specific cars, so composition doubles as positioning.",
+    "tags": [
+      "Moving base",
+      "Positioning / shove"
+    ],
+    "signal": "793 peak CCU; 84% of 628 reviews positive",
+    "steam": "https://store.steampowered.com/app/3219010/",
+    "app_id": 3219010,
+    "found_via": "Trend sweep",
+    "followers": 9978,
+    "followers_checked": "2026-10-12",
+    "prev_followers": 9971,
+    "prev_checked": "2026-09-28",
+    "starred": false,
+    "added": "2026-09-28",
+    "notion": "https://app.notion.com/p/3e9a0b481db481ee91bced9b168e1a3d"
+  },
+  {
+    "game": "CloverPit",
+    "type": "PvP mechanic",
+    "status": "Released",
+    "release": "2025-09-26",
+    "publisher": [
+      "Future Friends Games"
+    ],
+    "developer": "Panik Arcade",
+    "reference": "A slot machine is your only input: spin to meet escalating debt deadlines while charms rewrite symbol odds and pattern payouts.",
+    "angle": "Spin-race PvP: both players chase a quota, drafting charms and spending spins to jinx the rival's reels.",
+    "tags": [
+      "Chance device",
+      "Economy / tempo",
+      "On mobile"
+    ],
+    "signal": "1M+ copies",
+    "steam": "https://store.steampowered.com/app/3314790/",
+    "app_id": 3314790,
+    "found_via": "Back-catalogue sweep",
+    "followers": 41194,
+    "followers_checked": "2026-09-28",
+    "prev_followers": null,
+    "prev_checked": null,
+    "starred": false,
+    "added": "2026-09-28",
+    "notion": "https://app.notion.com/p/3e9a0b481db481b486aeca589f9a3d99"
+  },
+  {
+    "game": "The Royal Writ",
+    "type": "Layout + mechanic",
+    "status": "Released",
+    "release": "2025-08-07",
+    "publisher": [
+      "Yogscast Games"
+    ],
+    "developer": "Save Sloth Studios",
+    "reference": "A picture-book battlefield where placed cards march toward the enemy base. Any card that reaches the base is permanently removed from your deck.",
+    "angle": "Lane-push PvP with permanent attrition: every breakthrough costs a unit for good, forcing timing and sacrifice decisions.",
+    "tags": [
+      "Lane push"
+    ],
+    "signal": "398 peak CCU",
+    "steam": "https://store.steampowered.com/app/3333700/",
+    "app_id": 3333700,
+    "found_via": "Back-catalogue sweep",
+    "followers": 3379,
+    "followers_checked": "2026-09-28",
+    "prev_followers": null,
+    "prev_checked": null,
+    "starred": false,
+    "added": "2026-09-28",
+    "notion": "https://app.notion.com/p/3e9a0b481db48179a5b8d0ad5256dcd8"
+  },
+  {
+    "game": "Gambonanza",
+    "type": "PvP mechanic",
+    "status": "Released",
+    "release": "2026-05-01",
+    "publisher": [
+      "Sidekick Publishing",
+      "Stray Fawn Publishing"
+    ],
+    "developer": "Blukulélé",
+    "reference": "Chess on shrunken boards where you must capture every enemy piece. The board decays if you take too many moves. Buy rule-bending pieces and tiles.",
+    "angle": "Mini-chess PvP with the decaying board as a shot clock and rule-bending piece drafts between rounds.",
+    "tags": [
+      "Drafting",
+      "Grid placement",
+      "On mobile"
+    ],
+    "signal": "2,143 peak CCU; Metacritic 64",
+    "steam": "https://store.steampowered.com/app/3509230/",
+    "app_id": 3509230,
+    "found_via": "Back-catalogue sweep",
+    "followers": 14363,
+    "followers_checked": "2026-10-12",
+    "prev_followers": 14357,
+    "prev_checked": "2026-09-28",
+    "starred": false,
+    "added": "2026-09-28",
+    "notion": "https://app.notion.com/p/3e9a0b481db481d7a311d63cb6aa001b"
+  },
+  {
+    "game": "Wanderburg",
+    "type": "Layout + mechanic",
+    "status": "Early Access",
+    "release": "2026-09-08",
+    "publisher": [
+      "Sidekick Publishing"
+    ],
+    "developer": "Randwerk",
+    "reference": "Drive a rolling castle across an isometric map. Swallowing villages bolts cannon, arcane and explosive siege modules onto its silhouette.",
+    "angle": "Castle-snake arena: grow a modular fortress by eating neutral targets, then ram and out-gun rival castles. Simplify driving to path choice.",
+    "tags": [
+      "Moving base",
+      "Physics"
+    ],
+    "signal": "10,568 peak CCU; 250K+ pre-launch wishlists; 77% of 887 reviews positive",
+    "steam": "https://store.steampowered.com/app/3624140/",
+    "app_id": 3624140,
+    "found_via": "Trend sweep",
+    "followers": 40654,
+    "followers_checked": "2026-11-30",
+    "prev_followers": 41274,
+    "prev_checked": "2026-11-23",
+    "starred": false,
+    "added": "2026-09-28",
+    "notion": "https://app.notion.com/p/3e9a0b481db4816d8dd6d17077e0ad6a"
+  },
+  {
+    "game": "Slots & Daggers",
+    "type": "PvP mechanic",
+    "status": "Released",
+    "release": "2025-10-24",
+    "publisher": [
+      "Future Friends Games"
+    ],
+    "developer": "Friedemann",
+    "reference": "Slot reels are the combat system: three daggers attack, three shields block, three coins pay. Buy reels and symbols between fights.",
+    "angle": "Reel duel: both spin at once and matched lines trade damage. Reel-building replaces deckbuilding and suits one thumb.",
+    "tags": [
+      "Chance device",
+      "Drafting"
+    ],
+    "signal": "2,235 peak CCU",
+    "steam": "https://store.steampowered.com/app/3631290/",
+    "app_id": 3631290,
+    "found_via": "Back-catalogue sweep",
+    "followers": 12178,
+    "followers_checked": "2026-09-28",
+    "prev_followers": null,
+    "prev_checked": null,
+    "starred": false,
+    "added": "2026-09-28",
+    "notion": "https://app.notion.com/p/3e9a0b481db4818dbc02e5db9687285b"
+  },
+  {
+    "game": "RACCOIN: Coin Pusher Roguelike",
+    "type": "PvP mechanic",
+    "status": "Released",
+    "release": "2026-03-31",
+    "publisher": [
+      "Playstack"
+    ],
+    "developer": "Doraccoon",
+    "reference": "Coin-pusher roguelike: shoot coins at a moving pusher to shove others into the scoring zone and hit a round quota. Special coins explode or duplicate.",
+    "angle": "Shared pusher tray: your shots shove coins toward your own edge and away from the rival's.",
+    "tags": [
+      "Chance device",
+      "Physics"
+    ],
+    "signal": "100K+ copies in 24h; 11,626 peak CCU",
+    "steam": "https://store.steampowered.com/app/3784030/",
+    "app_id": 3784030,
+    "found_via": "Back-catalogue sweep",
+    "followers": 27533,
+    "followers_checked": "2026-09-28",
+    "prev_followers": null,
+    "prev_checked": null,
+    "starred": false,
+    "added": "2026-09-28",
+    "notion": "https://app.notion.com/p/3e9a0b481db481fdaa5ceed83817595b"
+  },
+  {
+    "game": "Dicevaders",
+    "type": "PvP mechanic",
+    "status": "Released",
+    "release": "2026-09-29",
+    "publisher": [
+      "Playstack"
+    ],
+    "developer": "Pengonauts",
+    "reference": "Draft dice from a row and place them as invader units on a grid. Aligned pairs and multiples score; Chrono rerolls and Budge nudges throws.",
+    "angle": "Contested draft row: take the die your rival needs, then align on your own grid. Turn-based and short.",
+    "tags": [
+      "Chance device",
+      "Drafting",
+      "Grid placement"
+    ],
+    "signal": "Released 29 Sep 2026; Very Positive (146 of 151 Steam reviews positive, 5 Oct)",
+    "steam": "https://store.steampowered.com/app/3917700/",
+    "app_id": 3917700,
+    "found_via": "Trend sweep",
+    "followers": 2653,
+    "followers_checked": "2026-10-12",
+    "prev_followers": 1577,
+    "prev_checked": "2026-09-28",
+    "starred": false,
+    "added": "2026-09-28",
+    "notion": "https://app.notion.com/p/3e9a0b481db481498579f6d576bb74da"
+  },
+  {
+    "game": "Attack of the Astrals",
+    "type": "PvP mechanic",
+    "status": "Released",
+    "release": "2026-11-26",
+    "publisher": [
+      "Goblinz Publishing"
+    ],
+    "developer": "Hewer's Workshop",
+    "reference": "Each move swaps your champion with units in its path and auto-fires an area attack at the destination. Three menu-free moves per round.",
+    "angle": "Swipe-to-move-and-attack is pure touch input, and swaps displace enemy units too, turning PvP into a board-shuffling mind game.",
+    "tags": [
+      "Positioning / shove",
+      "Grid placement"
+    ],
+    "signal": "696 Steam followers (30 Nov 2026); released 26 Nov 2026; 53 reviews, 100% positive.",
+    "steam": "https://store.steampowered.com/app/3991790/",
+    "app_id": 3991790,
+    "found_via": "Trend sweep",
+    "followers": 696,
+    "followers_checked": "2026-11-30",
+    "prev_followers": 696,
+    "prev_checked": "2026-11-02",
+    "starred": false,
+    "added": "2026-09-28",
+    "notion": "https://app.notion.com/p/3e9a0b481db481ce88a9fb75cc496fb6"
+  },
+  {
+    "game": "Infinity: HexaDome Tactics",
+    "type": "PvP mechanic",
+    "status": "Released",
+    "release": "2026-09-10",
+    "publisher": [
+      "Blindspot Games"
+    ],
+    "developer": "Blindspot Games",
+    "reference": "1v1 turn-based hex arena with no dice: actions resolve exactly as previewed. Win through zones, sponsor objectives or crowd approval.",
+    "angle": "Deterministic duels with several win conditions; zone control and a crowd meter reward tempo over luck in short ranked matches.",
+    "tags": [
+      "Grid placement",
+      "Ships PvP"
+    ],
+    "signal": "81% of 148 reviews positive",
+    "steam": "https://store.steampowered.com/app/1498550/",
+    "app_id": 1498550,
+    "found_via": "Trend sweep",
+    "followers": 6009,
+    "followers_checked": "2026-10-12",
+    "prev_followers": 6010,
+    "prev_checked": "2026-09-28",
+    "starred": false,
+    "added": "2026-09-28",
+    "notion": "https://app.notion.com/p/3e9a0b481db481d18e26e21f0bff6824"
+  },
+  {
+    "game": "Backseat Champions",
+    "type": "PvP mechanic",
+    "status": "Early Access",
+    "release": "2026-11-13",
+    "publisher": [
+      "f13rce"
+    ],
+    "developer": "f13rce",
+    "reference": "Racing autobattler: AI drivers race while you choose mid-race upgrades, tyres, pit stops and boosts as the weather changes.",
+    "angle": "Race-engineer PvP: players make pit, tyre and boost calls for AI drivers in short races, with async ghost races.",
+    "tags": [
+      "Economy / tempo",
+      "Indirect control"
+    ],
+    "signal": "2,775 Steam followers (23 Nov 2026); Early Access launched 13 Nov 2026",
+    "steam": "https://store.steampowered.com/app/2174510/",
+    "app_id": 2174510,
+    "found_via": "Trend sweep",
+    "followers": 2775,
+    "followers_checked": "2026-11-23",
+    "prev_followers": 1664,
+    "prev_checked": "2026-10-26",
+    "starred": false,
+    "added": "2026-09-28",
+    "notion": "https://app.notion.com/p/3e9a0b481db48182b291c6a292dfa733"
+  },
+  {
+    "game": "Emberward",
+    "type": "Layout + mechanic",
+    "status": "Released",
+    "release": "2026-09-17",
+    "publisher": [
+      "Refic Games"
+    ],
+    "developer": "Refic Games",
+    "reference": "Tetromino maze-building tower defence: place block cards to shape enemy pathing, then towers; runes upgrade the blocks.",
+    "angle": "Tetris-maze TD duel: send waves into each other's mazes, Legion TD style; drafted block pieces are the PvP resource.",
+    "tags": [
+      "Grid placement",
+      "Attack / defend",
+      "Drafting"
+    ],
+    "signal": "97% of 4,213 reviews positive (1.0 after EA since 2024)",
+    "steam": "https://store.steampowered.com/app/2459550/",
+    "app_id": 2459550,
+    "found_via": "Trend sweep",
+    "followers": 15727,
+    "followers_checked": "2026-10-12",
+    "prev_followers": 15548,
+    "prev_checked": "2026-09-28",
+    "starred": false,
+    "added": "2026-09-28",
+    "notion": "https://app.notion.com/p/3e9a0b481db48101888dd512c9474ba2"
+  },
+  {
+    "game": "Dungeon Automata",
+    "type": "PvP mechanic",
+    "status": "Demo",
+    "release": "2027-01-26",
+    "publisher": [
+      "Raw Fury",
+      "Kakehashi Games"
+    ],
+    "developer": "Medium-Rare Games",
+    "reference": "Visual node-programming of a golem party's behaviour — conditions, targeting, actions — then the automated party runs dungeons and bosses.",
+    "angle": "Gambit-style rule cards as the PvP layer: duel logic sets, capped at three to five rule slots per unit for mobile.",
+    "tags": [
+      "Programming / logic"
+    ],
+    "signal": "4,146 Steam followers (23 Nov 2026); demo live; release dated 26 Jan 2027",
+    "steam": "https://store.steampowered.com/app/2731030/",
+    "app_id": 2731030,
+    "found_via": "Trend sweep",
+    "followers": 4146,
+    "followers_checked": "2026-11-23",
+    "prev_followers": 3774,
+    "prev_checked": "2026-10-26",
+    "starred": false,
+    "added": "2026-09-28",
+    "notion": "https://app.notion.com/p/3e9a0b481db481399ffcfd35da4cdd21"
+  },
+  {
+    "game": "Liftlands",
+    "type": "Visual & layout",
+    "status": "Upcoming",
+    "release": "TBA",
+    "publisher": [
+      "Doublecap"
+    ],
+    "developer": "Doublecap",
+    "reference": "Side-scrolling god game: a hand-of-god cursor lifts villagers and objects and reshapes terrain to defend settlements at night.",
+    "angle": "Finger-as-hand deploy on a side-on lane: pick up and drop units directly — native touch interaction.",
+    "tags": [
+      "Side-on battlefield",
+      "Indirect control"
+    ],
+    "signal": "8,306 followers; playtest by request",
+    "steam": "https://store.steampowered.com/app/2893350/",
+    "app_id": 2893350,
+    "found_via": "Trend sweep",
+    "followers": 8306,
+    "followers_checked": "2026-11-30",
+    "prev_followers": 8388,
+    "prev_checked": "2026-11-23",
+    "starred": false,
+    "added": "2026-09-28",
+    "notion": "https://app.notion.com/p/3e9a0b481db4811d8dececd6428f7c26"
+  },
+  {
+    "game": "ReVamp",
+    "type": "Visual & layout",
+    "status": "Upcoming",
+    "release": "2027-03-25",
+    "publisher": [
+      "Digital Sun"
+    ],
+    "developer": "Digital Sun",
+    "reference": "Side-scrolling Dracula castle rebuilt room by room between assaults; room placement forms chokepoints; monster army plus Dracula's own abilities.",
+    "angle": "Side-on castle cross-section — Monster Train floors turned sideways: arrange rooms, then raid rival castles async.",
+    "tags": [
+      "Side-on battlefield",
+      "Attack / defend"
+    ],
+    "signal": "est. 250K wishlists (GameDiscoverCo, 20 Oct 2026); Steam playtest canceled; #2 upcoming Auto Battler by wishlists; from the Cataclismo team; dated 25 Mar 2027",
+    "steam": "https://store.steampowered.com/app/3295000/",
+    "app_id": 3295000,
+    "found_via": "Trend sweep",
+    "followers": 12291,
+    "followers_checked": "2026-11-30",
+    "prev_followers": 12242,
+    "prev_checked": "2026-11-23",
+    "starred": false,
+    "added": "2026-09-28",
+    "notion": "https://app.notion.com/p/3e9a0b481db481c2b6a8f7094dd0cffd"
+  },
+  {
+    "game": "Glory On Pluto",
+    "type": "Layout + mechanic",
+    "status": "Upcoming",
+    "release": "TBA",
+    "publisher": [
+      "Yogscast Games",
+      "GamerSky Games"
+    ],
+    "developer": "LittleBigEars Games",
+    "reference": "A radial engine board: 18 fuel items across three rings × six segments, where ring and segment adjacency drive synergies.",
+    "angle": "A circular loadout replaces the backpack grid; rotating rings between rounds re-aligns synergies — distinctive and thumb-friendly.",
+    "tags": [
+      "Adjacency",
+      "Grid placement"
+    ],
+    "signal": "403 Steam followers (23 Nov 2026); 12 Nov 2026 launch slipped: Steam now 'Coming soon' and the demo is no longer listed",
+    "steam": "https://store.steampowered.com/app/3495250/",
+    "app_id": 3495250,
+    "found_via": "Trend sweep",
+    "followers": 403,
+    "followers_checked": "2026-11-30",
+    "prev_followers": 403,
+    "prev_checked": "2026-11-23",
+    "starred": false,
+    "added": "2026-09-28",
+    "notion": "https://app.notion.com/p/3e9a0b481db481da893ee8074c026402"
+  },
+  {
+    "game": "Guildrun",
+    "type": "PvP mechanic",
+    "status": "Demo",
+    "release": "TBA",
+    "publisher": [
+      "Leyline"
+    ],
+    "developer": "Leyline",
+    "reference": "Hex autobattler where heroes respec across roles — backline healer into tank — via 180 specialisations and 500+ level-up paths. No timers.",
+    "angle": "Role-morph drafting: the same pick branches to counter the opponent's comp, adding a counter layer to board PvP.",
+    "tags": [
+      "Drafting",
+      "Grid placement"
+    ],
+    "signal": "16,751 followers; ~230K wishlists; #1 Steam demo for ~2 months",
+    "steam": "https://store.steampowered.com/app/3669200/",
+    "app_id": 3669200,
+    "found_via": "Trend sweep",
+    "followers": 16751,
+    "followers_checked": "2026-11-30",
+    "prev_followers": 18759,
+    "prev_checked": "2026-11-23",
+    "starred": false,
+    "added": "2026-09-28",
+    "notion": "https://app.notion.com/p/3e9a0b481db48182830fce9f355d12ff"
+  },
+  {
+    "game": "FLASK",
+    "type": "PvP mechanic",
+    "status": "Demo",
+    "release": "2027-01-14",
+    "publisher": [
+      "Ghost Ship Publishing"
+    ],
+    "developer": "Chop Chop Games",
+    "reference": "Program a three-homunculus team by placing ability flasks on each unit's turn timeline; fights play out as scripted, against async player ghosts.",
+    "angle": "Drag-to-slot timeline programming is touch-native, and revealed enemy timelines allow counter-programming on a ranked ladder.",
+    "tags": [
+      "Timeline / initiative",
+      "Programming / logic",
+      "Ships PvP"
+    ],
+    "signal": "1,598 followers (28 Sep 2026); demo live; release date set for 14 Jan 2027",
+    "steam": "https://store.steampowered.com/app/3714280/",
+    "app_id": 3714280,
+    "found_via": "Trend sweep",
+    "followers": 2063,
+    "followers_checked": "2026-11-23",
+    "prev_followers": 1818,
+    "prev_checked": "2026-10-26",
+    "starred": false,
+    "added": "2026-09-28",
+    "notion": "https://app.notion.com/p/3e9a0b481db4813089aff8a0ad82893a"
+  },
+  {
+    "game": "Gridlords",
+    "type": "PvP mechanic",
+    "status": "Early Access",
+    "release": "2026-10-07",
+    "publisher": [
+      "Goblinz Publishing"
+    ],
+    "developer": "Sphere Studios",
+    "reference": "Your castle layout is your army: placing buildings in the fortress grid unlocks units and heroes, then async autobattles against other players' castles.",
+    "angle": "Base-layout-as-deck async PvP: quick castle edits between rounds against ghost castles; shareable layouts drive the meta.",
+    "tags": [
+      "Grid placement",
+      "Attack / defend",
+      "Ships PvP"
+    ],
+    "signal": "1,767 Steam followers (23 Nov 2026); Early Access live, dated 7 Oct 2026 on Steam",
+    "steam": "https://store.steampowered.com/app/3768400/",
+    "app_id": 3768400,
+    "found_via": "Trend sweep",
+    "followers": 1769,
+    "followers_checked": "2026-11-30",
+    "prev_followers": 1767,
+    "prev_checked": "2026-11-23",
+    "starred": false,
+    "added": "2026-09-28",
+    "notion": "https://app.notion.com/p/3e9a0b481db48194a658db2e24ff4dd9"
+  },
+  {
+    "game": "Hull Rupture",
+    "type": "PvP mechanic",
+    "status": "Released",
+    "release": "2026-11-04",
+    "publisher": [
+      "tinyBuild"
+    ],
+    "developer": "Konfa Games",
+    "reference": "Ship modules produce resources and keep the engines running; aliens breach the hull at telegraphed times and places; you build kill zones.",
+    "angle": "Telegraphed-breach PvP: the attacker picks breach points and timing, the defender pre-builds kill zones — bluffing plus economy tempo.",
+    "tags": [
+      "Attack / defend",
+      "Hidden info",
+      "Economy / tempo"
+    ],
+    "signal": "31,819 Steam followers (23 Nov 2026); released 4 Nov 2026; ~25.6K on SteamDB 2 Nov",
+    "steam": "https://store.steampowered.com/app/4358660/",
+    "app_id": 4358660,
+    "found_via": "Trend sweep",
+    "followers": 31819,
+    "followers_checked": "2026-11-23",
+    "prev_followers": 10056,
+    "prev_checked": "2026-10-26",
+    "starred": false,
+    "added": "2026-09-28",
+    "notion": "https://app.notion.com/p/3e9a0b481db481249db8f1fe55059ef4"
+  },
+  {
+    "game": "Fool King",
+    "type": "PvP mechanic",
+    "status": "Demo",
+    "release": "2027-03-02",
+    "publisher": [
+      "Firefly Studios",
+      "WuselFaktory"
+    ],
+    "developer": "Loot Donkey",
+    "reference": "Runs climb through other players' phantom armies, and whoever dethrones the Fool King issues decrees that change the rules for everyone else.",
+    "angle": "Weekly champion's decree: the top player sets a global rule modifier for everyone's async battles — live-ops built into the ruleset.",
+    "tags": [
+      "Ships PvP"
+    ],
+    "signal": "1,537 Steam followers (23 Nov 2026); demo live; Early Access date moved from 16 Nov 2026 to 2 Mar 2027",
+    "steam": "https://store.steampowered.com/app/4380860/",
+    "app_id": 4380860,
+    "found_via": "Trend sweep",
+    "followers": 1537,
+    "followers_checked": "2026-11-23",
+    "prev_followers": 1376,
+    "prev_checked": "2026-10-26",
+    "starred": false,
+    "added": "2026-09-28",
+    "notion": "https://app.notion.com/p/3e9a0b481db481388819e2054cb27014"
+  },
+  {
+    "game": "Slotbound",
+    "type": "PvP mechanic",
+    "status": "Released",
+    "release": "2026-11-12",
+    "publisher": [
+      "Optima Arch"
+    ],
+    "developer": "Optima Arch",
+    "reference": "Spin a 3×3 slot machine to summon random units; sacrifice weak units to evolve others; items and cores bias the odds.",
+    "angle": "Slot-reel summoning as the deploy system: spin, hold, nudge; odds-bending items become counterplay in short defence duels.",
+    "tags": [
+      "Chance device"
+    ],
+    "signal": "10,191 Steam followers (23 Nov 2026; 5,209 on 2 Nov); released 12 Nov 2026; store page discloses AI-generated art",
+    "steam": "https://store.steampowered.com/app/4459590/",
+    "app_id": 4459590,
+    "found_via": "Trend sweep",
+    "followers": 10191,
+    "followers_checked": "2026-11-23",
+    "prev_followers": 5209,
+    "prev_checked": "2026-11-02",
+    "starred": false,
+    "added": "2026-09-28",
+    "notion": "https://app.notion.com/p/3e9a0b481db4817692cfcb8a092153e7"
+  },
+  {
+    "game": "Northgard Battlegrounds",
+    "type": "PvP mechanic",
+    "status": "Early Access",
+    "release": "2026-10-27",
+    "publisher": [
+      "Shiro Unlimited"
+    ],
+    "developer": "Funday Games",
+    "reference": "Settlement placement is the draft: buildings near resources and terrain boost output and warband; re-layout each round; god blessings bought with a second currency.",
+    "angle": "Adjacency-placement puzzle each round feeding async raids and defences; the dual currency creates tempo-vs-power choices.",
+    "tags": [
+      "Adjacency",
+      "Grid placement",
+      "Economy / tempo",
+      "Ships PvP"
+    ],
+    "signal": "7,776 Steam followers (23 Nov 2026); Early Access live, dated 27 Oct 2026 on Steam; open beta ran Jul 2026",
+    "steam": "https://store.steampowered.com/app/4487060/",
+    "app_id": 4487060,
+    "found_via": "Trend sweep",
+    "followers": 7810,
+    "followers_checked": "2026-11-30",
+    "prev_followers": 7776,
+    "prev_checked": "2026-11-23",
+    "starred": false,
+    "added": "2026-09-28",
+    "notion": "https://app.notion.com/p/3e9a0b481db4815f8a6fe596ed7c21fb"
+  },
+  {
+    "game": "Piroker",
+    "type": "PvP mechanic",
+    "status": "Demo",
+    "release": "TBA",
+    "publisher": [
+      "HABBY.FUN"
+    ],
+    "developer": "HABBY.FUN",
+    "reference": "Eight-player autobattler built on Texas Hold'em: everyone sees the same community cards, and relics that alter suits, ranks and scoring split the builds.",
+    "angle": "Shared-board poker PvP from an established mobile publisher: same information, divergent relic builds. Watch as a competitor.",
+    "tags": [
+      "Chance device",
+      "Drafting",
+      "Ships PvP"
+    ],
+    "signal": "322 followers",
+    "steam": "https://store.steampowered.com/app/4517160/",
+    "app_id": 4517160,
+    "found_via": "Trend sweep",
+    "followers": 322,
+    "followers_checked": "2026-11-30",
+    "prev_followers": 383,
+    "prev_checked": "2026-11-23",
+    "starred": false,
+    "added": "2026-09-28",
+    "notion": "https://app.notion.com/p/3e9a0b481db48149a3d2e477ca8ef9ab"
+  },
+  {
+    "game": "Ants Times Infinity",
+    "type": "Layout + mechanic",
+    "status": "Upcoming",
+    "release": "TBA",
+    "publisher": [
+      "Slug Disco"
+    ],
+    "developer": "Slug Disco",
+    "reference": "Two layers: arrange brood chambers and pheromones in the underground nest to produce ants, then steer swarm flow across surface fronts.",
+    "angle": "Split view: build the nest factory below, swipe to route swarm flow above — lane push with production-layout counterplay.",
+    "tags": [
+      "Lane push",
+      "Economy / tempo",
+      "Indirect control"
+    ],
+    "signal": "215 followers",
+    "steam": "https://store.steampowered.com/app/4560010/",
+    "app_id": 4560010,
+    "found_via": "Trend sweep",
+    "followers": 215,
+    "followers_checked": "2026-11-30",
+    "prev_followers": 239,
+    "prev_checked": "2026-11-23",
+    "starred": false,
+    "added": "2026-09-28",
+    "notion": "https://app.notion.com/p/3e9a0b481db4812aa93dfa854befd0a7"
+  },
+  {
+    "game": "Eslabong",
+    "type": "PvP mechanic",
+    "status": "Early Access",
+    "release": "2026-08-24",
+    "publisher": [
+      "shirowita"
+    ],
+    "developer": "shirowita",
+    "reference": "Mercenary club management around arena fights: a simulated transfer market, leagues and cups; auto-battle or captain control; async Challenge Tower.",
+    "angle": "Football-manager meta for autobattlers: seasonal leagues and a player-driven merc market as the PvP economy and retention layer.",
+    "tags": [
+      "Economy / tempo",
+      "Drafting"
+    ],
+    "signal": "96% of 1,273 reviews positive",
+    "steam": "https://store.steampowered.com/app/4560660/",
+    "app_id": 4560660,
+    "found_via": "Trend sweep",
+    "followers": 6230,
+    "followers_checked": "2026-11-30",
+    "prev_followers": 6230,
+    "prev_checked": "2026-11-23",
+    "starred": false,
+    "added": "2026-09-28",
+    "notion": "https://app.notion.com/p/3e9a0b481db481d99914f290a72c9168"
+  },
+  {
+    "game": "Sir, We Have an Orc Problem",
+    "type": "Visual & layout",
+    "status": "Released",
+    "release": "2026-07-28",
+    "publisher": [
+      "Mumpitz Games"
+    ],
+    "developer": "Mumpitz Games",
+    "reference": "Orc hordes flow across the map like liquid; place turrets and tune each firing arc, then reposition between incremental runs.",
+    "angle": "Horde-as-fluid defence: aim arcs at flowing masses, with PvP by sending flows at each other's defences. Tap-to-rotate turrets.",
+    "tags": [
+      "Physics",
+      "Attack / defend",
+      "Indirect control"
+    ],
+    "signal": "~128K units / ~$1.05M gross by 4 Aug (dev figures); 87% of 4,193 reviews positive",
+    "steam": "https://store.steampowered.com/app/4594150/",
+    "app_id": 4594150,
+    "found_via": "Trend sweep",
+    "followers": 11937,
+    "followers_checked": "2026-10-12",
+    "prev_followers": 11690,
+    "prev_checked": "2026-09-28",
+    "starred": false,
+    "added": "2026-09-28",
+    "notion": "https://app.notion.com/p/3e9a0b481db48150a7c6fbcb5a4de3f4"
+  },
+  {
+    "game": "HYPERDROP: A Pachinko Roguelite",
+    "type": "Layout + mechanic",
+    "status": "Demo",
+    "release": "2027",
+    "publisher": [
+      "Devolver Digital"
+    ],
+    "developer": "Dark Dark Goose",
+    "reference": "Build a pachinko board: upgrade pegs to split balls, pull with gravity wells, explode or return to top; mod the balls; choose where to drop for chains.",
+    "angle": "Vertical peg board as battlefield: each player builds half, and drops cascade into the opponent's side. One-tap drop timing.",
+    "tags": [
+      "Vertical board",
+      "Chance device",
+      "Physics"
+    ],
+    "signal": "319 followers; demo live since Aug 2026",
+    "steam": "https://store.steampowered.com/app/4624920/",
+    "app_id": 4624920,
+    "found_via": "Trend sweep",
+    "followers": 338,
+    "followers_checked": "2026-11-30",
+    "prev_followers": 338,
+    "prev_checked": "2026-11-23",
+    "starred": false,
+    "added": "2026-09-28",
+    "notion": "https://app.notion.com/p/3e9a0b481db48197b87aeee1c6cb704c"
+  },
+  {
+    "game": "Master Healer Kale with useless party",
+    "type": "PvP mechanic",
+    "status": "Released",
+    "release": "2026-07-02",
+    "publisher": [
+      "Evrac Studio"
+    ],
+    "developer": "Evrac Studio",
+    "reference": "You play only the healer: an AI tank, archer and mage autobattle while you cast heals, buffs and 18 support spells.",
+    "angle": "Support-only PvP: each player keeps an autobattling trio alive with tap-heals and buffs — skill without precision aiming.",
+    "tags": [
+      "Indirect control"
+    ],
+    "signal": "96% of 1,418 reviews positive",
+    "steam": "https://store.steampowered.com/app/4634490/",
+    "app_id": 4634490,
+    "found_via": "Trend sweep",
+    "followers": 3846,
+    "followers_checked": "2026-10-12",
+    "prev_followers": 3813,
+    "prev_checked": "2026-09-28",
+    "starred": false,
+    "added": "2026-09-28",
+    "notion": "https://app.notion.com/p/3e9a0b481db48184ad1bdf81842098b8"
+  },
+  {
+    "game": "The Crab is Walking",
+    "type": "Layout + mechanic",
+    "status": "Upcoming",
+    "release": "TBA",
+    "publisher": [
+      "tinyBuild"
+    ],
+    "developer": "Hypnohead",
+    "reference": "Roguelite kingdom on a giant walking crab's back: odd-shaped buildings compete for shell space, 100+ units, tower-defence combat.",
+    "angle": "Walking-base battlefield: a polyomino city on a marching creature, with PvP as two creature-cities colliding.",
+    "tags": [
+      "Moving base",
+      "Grid placement"
+    ],
+    "signal": "1,122 followers ~12 days after 16 Sep reveal; from the King is Watching team",
+    "steam": "https://store.steampowered.com/app/5145940/",
+    "app_id": 5145940,
+    "found_via": "Trend sweep",
+    "followers": 1839,
+    "followers_checked": "2026-11-30",
+    "prev_followers": 1839,
+    "prev_checked": "2026-11-23",
+    "starred": false,
+    "added": "2026-09-28",
+    "notion": "https://app.notion.com/p/3e9a0b481db4814f81d7f530b3300ea7"
+  },
+  {
+    "game": "Mewgenics",
+    "type": "Theme & art",
+    "status": "Released",
+    "release": "2026-02-10",
+    "publisher": [
+      "Edmund McMillen",
+      "Tyler Glaiel"
+    ],
+    "developer": "Edmund McMillen, Tyler Glaiel",
+    "reference": "Breeding a cat army across generations — genetics, mutations and inherited traits — in a crude, cute-grotesque cartoon style.",
+    "angle": "Cat-squad army or auto-battler: breed and mutate cats for inherited abilities. Tone the crude humour down for mainstream ads.",
+    "tags": [
+      "Premise",
+      "Art style"
+    ],
+    "signal": "1.7M units in Feb 2026; 115,428 peak CCU",
+    "steam": "https://store.steampowered.com/app/686060/",
+    "app_id": 686060,
+    "found_via": "Back-catalogue sweep",
+    "followers": 105798,
+    "followers_checked": "2026-10-19",
+    "prev_followers": 106173,
+    "prev_checked": "2026-10-12",
+    "starred": false,
+    "added": "2026-09-28",
+    "notion": "https://app.notion.com/p/3e9a0b481db481eca05ce0a4e14ee8a0"
+  },
+  {
+    "game": "Cairn",
+    "type": "Theme & art",
+    "status": "Released",
+    "release": "2026-01-29",
+    "publisher": [
+      "The Game Bakers"
+    ],
+    "developer": "The Game Bakers",
+    "reference": "Free-climbing an unclimbed summit: hand and foot placement on sheer rock, pitons, chalk, rationed supplies, clean cel-shaded comic look.",
+    "angle": "Vertical race-battle up a cliff face: climb, drop rocks and cut ropes on rivals below; the summit as king-of-the-hill objective.",
+    "tags": [
+      "Setting",
+      "Premise",
+      "Physics"
+    ],
+    "signal": "500K+ copies (studio, Mar 2026); 14,996 peak CCU",
+    "steam": "https://store.steampowered.com/app/1588550/",
+    "app_id": 1588550,
+    "found_via": "Back-catalogue sweep",
+    "followers": 81589,
+    "followers_checked": "2026-10-19",
+    "prev_followers": 81589,
+    "prev_checked": "2026-10-12",
+    "starred": false,
+    "added": "2026-09-28",
+    "notion": "https://app.notion.com/p/3e9a0b481db48190b0fff37cefe51d20"
+  },
+  {
+    "game": "MOUSE: P.I. For Hire",
+    "type": "Theme & art",
+    "status": "Released",
+    "release": "2026-04-16",
+    "publisher": [
+      "PlaySide"
+    ],
+    "developer": "Fumi Games",
+    "reference": "1930s rubber-hose cartoon noir: hand-drawn black-and-white animation, a jazz-age mouse detective, Cuphead-style enemies in a first-person shooter.",
+    "angle": "Rubber-hose cartoon arena: 1930s black-and-white animation dressing a hero shooter or squad battler — instantly distinctive in ads.",
+    "tags": [
+      "Art style",
+      "Setting"
+    ],
+    "signal": "1M+ copies all platforms (Jul 2026); ~350K Steam units / $10M+ in April; 13,755 peak CCU",
+    "steam": "https://store.steampowered.com/app/2416450/",
+    "app_id": 2416450,
+    "found_via": "Back-catalogue sweep",
+    "followers": 111627,
+    "followers_checked": "2026-10-19",
+    "prev_followers": 112762,
+    "prev_checked": "2026-10-12",
+    "starred": false,
+    "added": "2026-09-28",
+    "notion": "https://app.notion.com/p/3e9a0b481db481bdb081cc5f09028036"
+  },
+  {
+    "game": "IRON NEST: Heavy Turret Simulator",
+    "type": "Theme & art",
+    "status": "Released",
+    "release": "2026-08-06",
+    "publisher": [
+      "Nick Nieuwoudt",
+      "Dominik Latos"
+    ],
+    "developer": "Nick Nieuwoudt, Dominik Latos",
+    "reference": "Crewing a 5,000-ton dieselpunk turret in alternate-history 1920s Spain: teleprinter orders, ballistic maps, 30+ shell types, a heavy analog cockpit.",
+    "angle": "Dieselpunk artillery duels: each player commands a colossal turret-fortress; choose shells, read the map, out-range the rival's nest.",
+    "tags": [
+      "Setting",
+      "Art style"
+    ],
+    "signal": "650K units in Aug 2026; 17,599 peak CCU; 97% positive",
+    "steam": "https://store.steampowered.com/app/2950790/",
+    "app_id": 2950790,
+    "found_via": "Trend sweep",
+    "followers": 68579,
+    "followers_checked": "2026-10-19",
+    "prev_followers": 72840,
+    "prev_checked": "2026-10-12",
+    "starred": false,
+    "added": "2026-09-28",
+    "notion": "https://app.notion.com/p/3e9a0b481db4814397add097f26b5164"
+  },
+  {
+    "game": "Far Far West",
+    "type": "Theme & art",
+    "status": "Early Access",
+    "release": "2026-04-28",
+    "publisher": [
+      "Fireshine Games"
+    ],
+    "developer": "Evil Raptor",
+    "reference": "Robot cowboys hunting bounties in a haunted Wild West: six-shooters plus fireballs, reanimated skeletons, haunted mines, a giant ghost train.",
+    "angle": "Weird-West robot gunslingers: duels mixing revolvers and spells, with the ghost train as a roaming arena hazard.",
+    "tags": [
+      "Setting",
+      "Art style"
+    ],
+    "signal": "1.3M copies incl. keys (May 2026); 47,256 peak CCU; followers ~94K (SteamDB, approx.)",
+    "steam": "https://store.steampowered.com/app/3124540/",
+    "app_id": 3124540,
+    "found_via": "Back-catalogue sweep",
+    "followers": 99306,
+    "followers_checked": "2026-11-30",
+    "prev_followers": 98410,
+    "prev_checked": "2026-11-02",
+    "starred": false,
+    "added": "2026-09-28",
+    "notion": "https://app.notion.com/p/3e9a0b481db481f89fc2cce2ff75c184"
+  },
+  {
+    "game": "Escape From Duckov",
+    "type": "Theme & art",
+    "status": "Released",
+    "release": "2025-10-16",
+    "publisher": [
+      "bilibili"
+    ],
+    "developer": "Team Soda",
+    "reference": "Tarkov-style extraction survival in a world of armed ducks: cute top-down duck soldiers in gritty military kit, hideout building, heavy loot.",
+    "angle": "Duck-army skins for top-down squad shooters or tower battles; cute animals in gritty kit is a strong, ad-friendly contrast.",
+    "tags": [
+      "Art style",
+      "Setting"
+    ],
+    "signal": "4.3M units by Nov 2025; 301,322 peak CCU; followers ~129K (SteamDB, approx.)",
+    "steam": "https://store.steampowered.com/app/3167020/",
+    "app_id": 3167020,
+    "found_via": "Back-catalogue sweep",
+    "followers": 133824,
+    "followers_checked": "2026-10-19",
+    "prev_followers": 133824,
+    "prev_checked": "2026-10-12",
+    "starred": false,
+    "added": "2026-09-28",
+    "notion": "https://app.notion.com/p/3e9a0b481db481f1af7af56cf3d2bc03"
+  },
+  {
+    "game": "No, I'm not a Human",
+    "type": "Theme & art",
+    "status": "Released",
+    "release": "2025-09-15",
+    "publisher": [
+      "Critical Reflex"
+    ],
+    "developer": "Trioskaz",
+    "reference": "An end-of-times heatwave; strangers knock at night and you inspect tells — eyes, teeth, armpits — to judge human or doppelgänger.",
+    "angle": "Doorstep social deduction: send disguised visitor units to rival houses; defenders inspect tells and decide who gets in.",
+    "tags": [
+      "Premise",
+      "Setting"
+    ],
+    "signal": "1M+ copies (studio, Mar 2026); 8,248 peak CCU",
+    "steam": "https://store.steampowered.com/app/3180070/",
+    "app_id": 3180070,
+    "found_via": "Back-catalogue sweep",
+    "followers": 84892,
+    "followers_checked": "2026-10-19",
+    "prev_followers": 85427,
+    "prev_checked": "2026-10-12",
+    "starred": false,
+    "added": "2026-09-28",
+    "notion": "https://app.notion.com/p/3e9a0b481db48198b13ae0160b1d6e57"
+  },
+  {
+    "game": "Quarantine Zone: The Last Check",
+    "type": "Theme & art",
+    "status": "Released",
+    "release": "2026-01-12",
+    "publisher": [
+      "Devolver Digital"
+    ],
+    "developer": "Brigada Games",
+    "reference": "Commanding a zombie-outbreak checkpoint: inspect survivors for infection signs — coughs, bites, scans — manage supplies and hold the wall.",
+    "angle": "Checkpoint defence: opponents smuggle disguised infected units into your line; scan, quarantine or shoot before they breach.",
+    "tags": [
+      "Setting",
+      "Premise"
+    ],
+    "signal": "1M+ copies in 3 months (Devolver); 31,653 peak CCU",
+    "steam": "https://store.steampowered.com/app/3419520/",
+    "app_id": 3419520,
+    "found_via": "Back-catalogue sweep",
+    "followers": 109767,
+    "followers_checked": "2026-10-19",
+    "prev_followers": 110030,
+    "prev_checked": "2026-10-12",
+    "starred": false,
+    "added": "2026-09-28",
+    "notion": "https://app.notion.com/p/3e9a0b481db48135847ae4dae371cc5d"
+  },
+  {
+    "game": "Everything is Crab",
+    "type": "Theme & art",
+    "status": "Released",
+    "release": "2026-05-08",
+    "publisher": [
+      "Secret Mode"
+    ],
+    "developer": "Odd Dreams Digital",
+    "reference": "Evolve a creature through a living ecosystem, stacking 125+ evolutions; the title riffs on the carcinisation meme.",
+    "angle": "Evolution arena: mutate creatures mid-match with draftable body parts trending toward armoured crab forms; a memeable ad hook.",
+    "tags": [
+      "Premise",
+      "Setting"
+    ],
+    "signal": "500K+ sales (May 2026); 20,208 peak CCU",
+    "steam": "https://store.steampowered.com/app/3526710/",
+    "app_id": 3526710,
+    "found_via": "Back-catalogue sweep",
+    "followers": 30229,
+    "followers_checked": "2026-10-12",
+    "prev_followers": 30128,
+    "prev_checked": "2026-09-28",
+    "starred": false,
+    "added": "2026-09-28",
+    "notion": "https://app.notion.com/p/3e9a0b481db481fd9ebbe9b89af00fa6"
+  },
+  {
+    "game": "Funnel Runners",
+    "type": "Theme & art",
+    "status": "Early Access",
+    "release": "2026-07-16",
+    "publisher": [
+      "Supernova Studios LLC"
+    ],
+    "developer": "Supernova Studios LLC",
+    "reference": "Trapped in a doomed city as a monster tornado approaches: scavenge parts, fix your van, escape escalating disasters and total destruction.",
+    "angle": "The tornado as a shrinking-zone storm: fleeing teams fix vans, grab loot and let flying debris hit rivals.",
+    "tags": [
+      "Premise",
+      "Setting",
+      "Physics"
+    ],
+    "signal": "200–300K units in July 2026; 6,718 peak CCU; followers ~31K (SteamDB, approx.)",
+    "steam": "https://store.steampowered.com/app/3712080/",
+    "app_id": 3712080,
+    "found_via": "Trend sweep",
+    "followers": 33059,
+    "followers_checked": "2026-11-30",
+    "prev_followers": 34097,
+    "prev_checked": "2026-11-23",
+    "starred": false,
+    "added": "2026-09-28",
+    "notion": "https://app.notion.com/p/3e9a0b481db481e5b311ff05fc5902d9"
+  },
+  {
+    "game": "Pathogenic",
+    "type": "Theme & art",
+    "status": "Released",
+    "release": "2026-07-16",
+    "publisher": [
+      "Slug Disco"
+    ],
+    "developer": "Aberrant Labs",
+    "reference": "You are a pathogen inside a human host: a microscopic procedural world, organelle upgrades, battles against immune-system cells.",
+    "angle": "Germ vs germ: rival pathogens race to infect an organ while dodging white-cell hazards; cell-biology art gives clean, colourful unit reads.",
+    "tags": [
+      "Setting",
+      "Premise"
+    ],
+    "signal": "100K copies in week one; 200–300K units in July 2026; 5,893 peak CCU",
+    "steam": "https://store.steampowered.com/app/3808690/",
+    "app_id": 3808690,
+    "found_via": "Trend sweep",
+    "followers": 17047,
+    "followers_checked": "2026-10-19",
+    "prev_followers": 16814,
+    "prev_checked": "2026-10-12",
+    "starred": false,
+    "added": "2026-09-28",
+    "notion": "https://app.notion.com/p/3e9a0b481db48144a4f0df6b496ba3f1"
+  },
+  {
+    "game": "Burglin' Gnomes",
+    "type": "Theme & art",
+    "status": "Released",
+    "release": "2026-06-10",
+    "publisher": [
+      "Fobri"
+    ],
+    "developer": "Fobri",
+    "reference": "Tiny garden gnomes burgle human homes: furniture becomes terrain, stolen household items become crafted gear, and the gnomes break comically.",
+    "angle": "Gnome gangs raid each other's houses: couch-cushion forts, thumbtack traps, kitchenware weapons — a tiny-scale household battlefield.",
+    "tags": [
+      "Setting",
+      "Premise"
+    ],
+    "signal": "409K units in June 2026; 9,861 peak CCU",
+    "steam": "https://store.steampowered.com/app/3844970/",
+    "app_id": 3844970,
+    "found_via": "Back-catalogue sweep",
+    "followers": 64862,
+    "followers_checked": "2026-10-19",
+    "prev_followers": 65373,
+    "prev_checked": "2026-10-12",
+    "starred": false,
+    "added": "2026-09-28",
+    "notion": "https://app.notion.com/p/3e9a0b481db4813b96b2efa91b312826"
+  },
+  {
+    "game": "RV There Yet?",
+    "type": "Theme & art",
+    "status": "Released",
+    "release": "2025-10-21",
+    "publisher": [
+      "Nuggets Entertainment"
+    ],
+    "developer": "Nuggets Entertainment",
+    "reference": "Friends physics-drive a rickety RV home through wilderness canyons — winching, pushing, fixing and crashing; the vehicle is the whole team's base.",
+    "angle": "Moving-base race-battle: each team's RV is its base; upgrade it, winch it and ram rivals off canyon roads.",
+    "tags": [
+      "Premise",
+      "Moving base",
+      "Physics"
+    ],
+    "signal": "5.5M lifetime units (Jan 2026); 100,002 peak CCU",
+    "steam": "https://store.steampowered.com/app/3949040/",
+    "app_id": 3949040,
+    "found_via": "Back-catalogue sweep",
+    "followers": 135701,
+    "followers_checked": "2026-10-19",
+    "prev_followers": 141083,
+    "prev_checked": "2026-10-12",
+    "starred": false,
+    "added": "2026-09-28",
+    "notion": "https://app.notion.com/p/3e9a0b481db48162bb81cecd3f8f160d"
+  },
+  {
+    "game": "How to Fish",
+    "type": "Theme & art",
+    "status": "Released",
+    "release": "2026-08-20",
+    "publisher": [
+      "Dazed Games"
+    ],
+    "developer": "Dazed Games",
+    "reference": "Cartoon castaways crash-land on islands and fish with rods and guns: ragdoll fish, trick-shot bonuses, boss fish, island-hopping gear upgrades.",
+    "angle": "Island-vs-island angler duels: reel ragdoll fish, then fling or shoot them at the rival boat; boss fish as mid-match objectives.",
+    "tags": [
+      "Premise",
+      "Art style",
+      "Physics"
+    ],
+    "signal": "6.3M+ units in August 2026; 1M in 2 days; 373,971 peak CCU",
+    "steam": "https://store.steampowered.com/app/4001890/",
+    "app_id": 4001890,
+    "found_via": "Trend sweep",
+    "followers": 85956,
+    "followers_checked": "2026-10-12",
+    "prev_followers": 59395,
+    "prev_checked": "2026-09-28",
+    "starred": false,
+    "added": "2026-09-28",
+    "notion": "https://app.notion.com/p/3e9a0b481db481679d77f58f9a33d61c"
+  },
+  {
+    "game": "Dear Passengers",
+    "type": "Theme & art",
+    "status": "Upcoming",
+    "release": "2026",
+    "publisher": [
+      "FLEXUS"
+    ],
+    "developer": "FLEXUS",
+    "reference": "Cabin crew of the world's worst airline: the plane falls apart mid-flight, illegal cargo breaks loose, difficult passengers, turbulence chaos.",
+    "angle": "Rival budget airlines: each plane is a moving base; sabotage the enemy cabin with loose cargo, turbulence and unruly passengers.",
+    "tags": [
+      "Setting",
+      "Premise",
+      "Moving base",
+      "Physics"
+    ],
+    "signal": "~2M wishlists; #1 trending unreleased game (GameDiscoverCo, Jul 2026); ~500K wishlists in hours (studio claim)",
+    "steam": "https://store.steampowered.com/app/4534960/",
+    "app_id": 4534960,
+    "found_via": "Trend sweep",
+    "followers": 125270,
+    "followers_checked": "2026-11-30",
+    "prev_followers": 125225,
+    "prev_checked": "2026-11-23",
+    "starred": false,
+    "added": "2026-09-28",
+    "notion": "https://app.notion.com/p/3e9a0b481db4819d8e2ec1326a0968b3"
+  },
+  {
+    "game": "BOMBANANA!",
+    "type": "Theme & art",
+    "status": "Released",
+    "release": "2026-09-02",
+    "publisher": [
+      "TARK"
+    ],
+    "developer": "Lefto Studio",
+    "reference": "Three monkeys — one blind, one deaf, one mute — defuse cartoon bombs together in banana-yellow slapstick.",
+    "angle": "Monkey bomb squads: pass, defuse and lob banana bombs between rival camps; each monkey's missing sense becomes a unit class.",
+    "tags": [
+      "Premise",
+      "Setting"
+    ],
+    "signal": "1M copies in 2 weeks (studio); 22,936 peak CCU; #1 demo at June 2026 Next Fest",
+    "steam": "https://store.steampowered.com/app/4656000/",
+    "app_id": 4656000,
+    "found_via": "Trend sweep",
+    "followers": 43457,
+    "followers_checked": "2026-10-12",
+    "prev_followers": 33352,
+    "prev_checked": "2026-09-28",
+    "starred": false,
+    "added": "2026-09-28",
+    "notion": "https://app.notion.com/p/3e9a0b481db481f29464cabdb7669572"
+  },
+  {
+    "game": "Meccha Chameleon",
+    "type": "Theme & art",
+    "status": "Released",
+    "release": "2026-06-09",
+    "publisher": [
+      "lemorion_1224"
+    ],
+    "developer": "lemorion_1224",
+    "reference": "Blank white mannequin bodies you spray-paint to match the stage, hiding in plain sight with poses while hunters scan the scene.",
+    "angle": "Paint-your-hero camouflage: units recolour to terrain, and blank-canvas avatars double as cosmetics and a spot-the-hider ad hook.",
+    "tags": [
+      "Premise",
+      "Art style",
+      "Ships PvP"
+    ],
+    "signal": "14.5M+ copies (Aug 2026); 340,534 peak CCU; 2-person team",
+    "steam": "https://store.steampowered.com/app/4704690/",
+    "app_id": 4704690,
+    "found_via": "Back-catalogue sweep",
+    "followers": 204653,
+    "followers_checked": "2026-10-19",
+    "prev_followers": 209497,
+    "prev_checked": "2026-10-12",
+    "starred": false,
+    "added": "2026-09-28",
+    "notion": "https://app.notion.com/p/3e9a0b481db481f7b721cc59d8b5ecfe"
+  },
+  {
+    "game": "Final Sentence",
+    "type": "PvP mechanic",
+    "status": "Released",
+    "release": "2026-04-09",
+    "publisher": [
+      "Polden Publishing"
+    ],
+    "developer": "Button Mash",
+    "reference": "40-player typing battle royale: typos can fire a one-bullet revolver, so every mistake adds elimination risk. Battle royale, knockdown and 1v1 duel modes.",
+    "angle": "Tap-sequence race where each error spins an elimination roulette, forcing speed-versus-accuracy calls. Swap the revolver for a cartoon trapdoor to stay ad-safe.",
+    "tags": [
+      "Chance device",
+      "Ships PvP"
+    ],
+    "signal": "13.7K Steam followers; 1,162 reviews, 85% positive; demo played by 435K (GameDiscoverCo, Jan 2026); 335 peak CCU (SteamDB)",
+    "steam": "https://store.steampowered.com/app/2413950/",
+    "app_id": 2413950,
+    "found_via": "Back-catalogue sweep",
+    "followers": 13668,
+    "followers_checked": "2026-09-29",
+    "prev_followers": null,
+    "prev_checked": null,
+    "starred": false,
+    "added": "2026-09-29",
+    "notion": "https://app.notion.com/p/3eaa0b481db4815d89c4e5c616504041"
+  },
+  {
+    "game": "Restaurats",
+    "type": "Theme & art",
+    "status": "Released",
+    "release": "2025-11-07",
+    "publisher": [
+      "Polden Publishing"
+    ],
+    "developer": "toR Studio",
+    "reference": "Rat chefs run a medieval fantasy tavern: cook, hurl dishes at orc, vampire and skeleton guests, and brawl rowdy customers with baguettes across roguelite runs.",
+    "angle": "Rival rat kitchens race to serve monster guests and lob food at each other's tavern. Overcooked-style PvP in a fantasy inn.",
+    "tags": [
+      "Premise",
+      "Setting"
+    ],
+    "signal": "13.9K Steam followers; 2,186 reviews, 87% positive; 3,880 peak CCU (SteamDB); 41K units in first 6 days (Polden, Nov 2025)",
+    "steam": "https://store.steampowered.com/app/2870920/",
+    "app_id": 2870920,
+    "found_via": "Back-catalogue sweep",
+    "followers": 13898,
+    "followers_checked": "2026-10-12",
+    "prev_followers": 13877,
+    "prev_checked": "2026-09-29",
+    "starred": false,
+    "added": "2026-09-29",
+    "notion": "https://app.notion.com/p/3eaa0b481db4817f9f2ac0f7926e7f26"
+  },
+  {
+    "game": "Totally Secure Airport",
+    "type": "Theme & art",
+    "status": "Upcoming",
+    "release": "TBA",
+    "publisher": [
+      "Polden Publishing"
+    ],
+    "developer": "Longpines Games",
+    "reference": "Co-op airport security: run the scanner, search odd luggage for contraband, check documents and decide who boards before the deadline. Slapstick tone.",
+    "angle": "Rival checkpoints: clear your boarding queue first while slipping contraband and troublemakers into the opponent's line. Lane battler skinned as airport security.",
+    "tags": [
+      "Premise",
+      "Setting"
+    ],
+    "signal": "14.2K Steam followers (29 Sep 2026); ~486K wishlists (Polden's own figure)",
+    "steam": "https://store.steampowered.com/app/4348760/",
+    "app_id": 4348760,
+    "found_via": "Trend sweep",
+    "followers": 14209,
+    "followers_checked": "2026-11-30",
+    "prev_followers": 14397,
+    "prev_checked": "2026-11-23",
+    "starred": false,
+    "added": "2026-09-29",
+    "notion": "https://app.notion.com/p/3eaa0b481db4818b8923c660e794fb6f"
+  },
+  {
+    "game": "Airborne Empire",
+    "type": "Visual & layout",
+    "status": "Released",
+    "release": "2026-04-17",
+    "publisher": [
+      "Stray Fawn Publishing",
+      "The Wandering Band LLC"
+    ],
+    "developer": "The Wandering Band LLC",
+    "reference": "City-builder on a flying city: every building shifts lift and balance, and the city itself mounts freeze and tesla cannons against sky pirates.",
+    "angle": "Two flying fortresses duel mid-air; a heavy cannon tilts your city, so build order trades firepower against lift.",
+    "tags": [
+      "Moving base",
+      "Grid placement",
+      "Physics",
+      "Attack / defend"
+    ],
+    "signal": "25,033 followers (5 Oct 2026); 87% of 948 reviews positive; 696 peak CCU",
+    "steam": "https://store.steampowered.com/app/2438680/",
+    "app_id": 2438680,
+    "found_via": "Weekly scan",
+    "followers": 25031,
+    "followers_checked": "2026-10-12",
+    "prev_followers": 25033,
+    "prev_checked": "2026-10-05",
+    "starred": false,
+    "added": "2026-10-05",
+    "notion": "https://app.notion.com/p/3f0a0b481db48119b439ee2aae07d982"
+  },
+  {
+    "game": "Over the Hill",
+    "type": "Theme & art",
+    "status": "Released",
+    "release": "2026-10-14",
+    "publisher": [
+      "Funselektor Labs Inc."
+    ],
+    "developer": "Funselektor Labs Inc., Strelka Games",
+    "reference": "Golden-age offroading: drive iconic 1960s-80s 4x4s solo or co-op through rugged trails and scenic wilderness.",
+    "angle": "Rival vintage 4x4 convoys climb opposite slopes of one ridge; lane battler where terrain stalls or flips trucks.",
+    "tags": [
+      "Setting",
+      "Physics"
+    ],
+    "signal": "Released 14 Oct 2026; 13,452 all-time peak CCU (steamcharts); 194 reviews, 93% positive; 60,326 followers pre-launch (5 Oct)",
+    "steam": "https://store.steampowered.com/app/2929250/",
+    "app_id": 2929250,
+    "found_via": "Weekly scan",
+    "followers": 62640,
+    "followers_checked": "2026-10-19",
+    "prev_followers": 62640,
+    "prev_checked": "2026-10-12",
+    "starred": false,
+    "added": "2026-10-05",
+    "notion": "https://app.notion.com/p/3f0a0b481db481909c39d6df7f287d4d"
+  },
+  {
+    "game": "Dress the Duel",
+    "type": "PvP mechanic",
+    "status": "Upcoming",
+    "release": "2026",
+    "publisher": [
+      "UgokuWare"
+    ],
+    "developer": "UgokuWare",
+    "reference": "Deckbuilder duels where cards are clothes: wear up to four layered pieces for synergies, then shed layers for defensive or tactical effects.",
+    "angle": "1v1 fashion duel: outfit layers act as stacked armour and buffs, and shedding one triggers a counter. Readable, highly skinnable PvP.",
+    "tags": [
+      "Attack / defend",
+      "Economy / tempo"
+    ],
+    "signal": "567 followers (5 Oct 2026)",
+    "steam": "https://store.steampowered.com/app/3227040/",
+    "app_id": 3227040,
+    "found_via": "Weekly scan",
+    "followers": 567,
+    "followers_checked": "2026-11-30",
+    "prev_followers": 596,
+    "prev_checked": "2026-11-23",
+    "starred": false,
+    "added": "2026-10-05",
+    "notion": "https://app.notion.com/p/3f0a0b481db481378256d0095bc3a431"
+  },
+  {
+    "game": "Castle V Castle",
+    "type": "Layout + mechanic",
+    "status": "Demo",
+    "release": "TBA",
+    "publisher": [
+      "Future Friends Games",
+      "Outersloth"
+    ],
+    "developer": "Nopopo",
+    "reference": "Two vertical castles side by side; each card raises your tower toward 25m or batters the rival's. Win by height or demolition.",
+    "angle": "Portrait 1v1 tower race: spend resources on build or smash cards, two win routes, plus a daily shared-seed ladder for async PvP.",
+    "tags": [
+      "Vertical board",
+      "Attack / defend",
+      "Economy / tempo"
+    ],
+    "signal": "674 followers (5 Oct 2026); public demo; co-published by Outersloth",
+    "steam": "https://store.steampowered.com/app/3398880/",
+    "app_id": 3398880,
+    "found_via": "Weekly scan",
+    "followers": 674,
+    "followers_checked": "2026-11-30",
+    "prev_followers": 687,
+    "prev_checked": "2026-11-23",
+    "starred": false,
+    "added": "2026-10-05",
+    "notion": "https://app.notion.com/p/3f0a0b481db4811fb2f7e0ad5e86de64"
+  },
+  {
+    "game": "Frostliner",
+    "type": "Visual & layout",
+    "status": "Upcoming",
+    "release": "TBA",
+    "publisher": [
+      "Nathan Gane"
+    ],
+    "developer": "Nathan Gane",
+    "reference": "Train-city strategy: add carriages and facilities to a moving train, with bonuses for what sits next to what, while expeditions scavenge fuel.",
+    "angle": "Each player's base is a train: order carriages for adjacency combos, then race and shoot at a rival train on a parallel track.",
+    "tags": [
+      "Moving base",
+      "Adjacency",
+      "Grid placement"
+    ],
+    "signal": "4,167 followers (5 Oct 2026)",
+    "steam": "https://store.steampowered.com/app/3681260/",
+    "app_id": 3681260,
+    "found_via": "Weekly scan",
+    "followers": 4231,
+    "followers_checked": "2026-11-30",
+    "prev_followers": 4220,
+    "prev_checked": "2026-11-23",
+    "starred": false,
+    "added": "2026-10-05",
+    "notion": "https://app.notion.com/p/3f0a0b481db481e48f6ed05f6f790747"
+  },
+  {
+    "game": "Wall World Strategy",
+    "type": "Visual & layout",
+    "status": "Released",
+    "release": "2026-11-11",
+    "publisher": [
+      "Alawar"
+    ],
+    "developer": "Alawar",
+    "reference": "Colony sim built up the face of a giant vertical wall: housing, production and defences stack in one cross-section against climbing creature swarms.",
+    "angle": "Portrait cliff-face base: stack rooms and turrets up the wall while the rival's swarm climbs from below; vertical tower-defense PvP.",
+    "tags": [
+      "Vertical board",
+      "Grid placement",
+      "Attack / defend"
+    ],
+    "signal": "9,811 Steam followers (23 Nov 2026; 3,706 on 26 Oct); released 11 Nov 2026",
+    "steam": "https://store.steampowered.com/app/4218360/",
+    "app_id": 4218360,
+    "found_via": "Weekly scan",
+    "followers": 9811,
+    "followers_checked": "2026-11-23",
+    "prev_followers": 3706,
+    "prev_checked": "2026-10-26",
+    "starred": false,
+    "added": "2026-10-05",
+    "notion": "https://app.notion.com/p/3f0a0b481db481c382f8e094f32b328c"
+  },
+  {
+    "game": "Double Dealers",
+    "type": "PvP mechanic",
+    "status": "Early Access",
+    "release": "2026-10-13",
+    "publisher": [
+      "Miklagard Studios"
+    ],
+    "developer": "Miklagard Studios",
+    "reference": "3-6 player bluff auction: a rotating seller alone knows an item's true value; real-time bidding, random Clauses, then a hold-or-sell market phase.",
+    "angle": "Pre-battle draft as a hidden-info auction: one player knows a unit's true stats, the others bid and bluff before the fight.",
+    "tags": [
+      "Hidden info",
+      "Economy / tempo",
+      "Drafting",
+      "Ships PvP"
+    ],
+    "signal": "3,082 followers (5 Oct 2026); #10 Party Game by Steam wishlists; launches 13 Oct 2026",
+    "steam": "https://store.steampowered.com/app/4218620/",
+    "app_id": 4218620,
+    "found_via": "Weekly scan",
+    "followers": 3377,
+    "followers_checked": "2026-11-30",
+    "prev_followers": 4121,
+    "prev_checked": "2026-11-23",
+    "starred": false,
+    "added": "2026-10-05",
+    "notion": "https://app.notion.com/p/3f0a0b481db48132bb41c914eda9908a"
+  },
+  {
+    "game": "Hostile Architect",
+    "type": "Visual & layout",
+    "status": "Upcoming",
+    "release": "TBA",
+    "publisher": [
+      "SludgeBit"
+    ],
+    "developer": "SludgeBit",
+    "reference": "Reverse platformer: build a side-scrolling level from 30+ traps (conveyors, springboards, saws, lava) on a budget; hero waves try to run it.",
+    "angle": "Async raid: each player builds a side-on trap gauntlet and opponents' heroes run it. Clash-style attack/defend on a platformer strip.",
+    "tags": [
+      "Side-on battlefield",
+      "Attack / defend",
+      "Indirect control",
+      "Physics"
+    ],
+    "signal": "1,699 followers (5 Oct 2026)",
+    "steam": "https://store.steampowered.com/app/4768160/",
+    "app_id": 4768160,
+    "found_via": "Weekly scan",
+    "followers": 3266,
+    "followers_checked": "2026-11-23",
+    "prev_followers": 2610,
+    "prev_checked": "2026-10-26",
+    "starred": false,
+    "added": "2026-10-05",
+    "notion": "https://app.notion.com/p/3f0a0b481db4812a9f2fdcf51dae01c6"
+  },
+  {
+    "game": "Mach Speed Intercept",
+    "type": "Layout + mechanic",
+    "status": "Upcoming",
+    "release": "TBA",
+    "publisher": [
+      "Gus Vogel"
+    ],
+    "developer": "Gus Vogel",
+    "reference": "Turn-based top-down dogfights: drag an arrow to plot each jet's path, missiles and flares included; you win by predicting the enemy's flight path.",
+    "angle": "Drag-to-plot 1v1 duel: both players draw paths blind, then moves resolve together; a pure prediction mind-game that fits one-thumb touch controls.",
+    "tags": [
+      "Programming / logic",
+      "Hidden info",
+      "Positioning / shove",
+      "Ships PvP"
+    ],
+    "signal": "1,658 Steam followers (11 Oct 2026); #13 most-wishlisted Turn-Based Tactics + PvP; solo dev, Early Access coming soon. A studio's adaptation of this toy performed well (per Minh).",
+    "steam": "https://store.steampowered.com/app/3438610/",
+    "app_id": 3438610,
+    "found_via": "Manual",
+    "followers": 1682,
+    "followers_checked": "2026-11-30",
+    "prev_followers": 1680,
+    "prev_checked": "2026-11-23",
+    "starred": false,
+    "added": "2026-10-11",
+    "notion": "https://app.notion.com/p/3f6a0b481db481f3832ce3c51f06352c"
+  },
+  {
+    "game": "Stick It to the Stickman",
+    "type": "Theme & art",
+    "status": "Released",
+    "release": "2026-09-23",
+    "publisher": [
+      "Devolver Digital"
+    ],
+    "developer": "Free Lives",
+    "reference": "Stick-figure physics brawler satire: climb the corporate ladder by beating up bosses and rival execs through warehouses, offices and a founder's bunker.",
+    "angle": "Office-tower brawl: rival new hires fight floor by floor up the corporate ladder; promotions as unit upgrades.",
+    "tags": [
+      "Premise",
+      "Art style",
+      "Physics"
+    ],
+    "signal": "26,058 followers; 95% of 9,048 reviews; 2,507 peak CCU",
+    "steam": "https://store.steampowered.com/app/2085540/",
+    "app_id": 2085540,
+    "found_via": "Weekly scan",
+    "followers": 26058,
+    "followers_checked": "2026-10-19",
+    "prev_followers": 26058,
+    "prev_checked": "2026-10-12",
+    "starred": false,
+    "added": "2026-10-12",
+    "notion": "https://app.notion.com/p/3f7a0b481db481adb339c8c598baafa4"
+  },
+  {
+    "game": "Australia Did It",
+    "type": "Layout + mechanic",
+    "status": "Released",
+    "release": "2026-11-17",
+    "publisher": [
+      "Mystic Forge"
+    ],
+    "developer": "Rami Ismail, Aesthetician Labs",
+    "reference": "Escort a cargo train across a dried seabed: deploy and merge crew into 1,500+ unit variants in turn-based defence of the moving train.",
+    "angle": "Two trains race on parallel tracks; merge-deploy defenders on your cars and raid the rival train at stations.",
+    "tags": [
+      "Moving base",
+      "Attack / defend",
+      "Drafting"
+    ],
+    "signal": "1,773 Steam followers (23 Nov 2026); released 17 Nov 2026; from co-creator of Nuclear Throne",
+    "steam": "https://store.steampowered.com/app/2396130/",
+    "app_id": 2396130,
+    "found_via": "Weekly scan",
+    "followers": 1773,
+    "followers_checked": "2026-11-23",
+    "prev_followers": 1235,
+    "prev_checked": "2026-10-26",
+    "starred": false,
+    "added": "2026-10-12",
+    "notion": "https://app.notion.com/p/3f7a0b481db4814caad7f3da23597c6c"
+  },
+  {
+    "game": "Dispatch",
+    "type": "Theme & art",
+    "status": "Released",
+    "release": "2025-10-22",
+    "publisher": [
+      "AdHoc Studio"
+    ],
+    "developer": "AdHoc Studio",
+    "reference": "Superhero workplace comedy: you run a dispatch desk, sending a roster of flawed ex-villain heroes to city emergencies on a strategy map.",
+    "angle": "Rival dispatch centres race to send hero squads to the same city emergencies; matchup roster cards, steal calls.",
+    "tags": [
+      "Premise",
+      "Setting"
+    ],
+    "signal": "3M+ copies sold (Dec 2025); 236,518 followers; 97% of 184,551 reviews",
+    "steam": "https://store.steampowered.com/app/2592160/",
+    "app_id": 2592160,
+    "found_via": "Weekly scan",
+    "followers": 236518,
+    "followers_checked": "2026-10-12",
+    "prev_followers": null,
+    "prev_checked": null,
+    "starred": false,
+    "added": "2026-10-12",
+    "notion": "https://app.notion.com/p/3f7a0b481db481ed9bdafa4443fa0481"
+  },
+  {
+    "game": "Mecha Simultactics",
+    "type": "PvP mechanic",
+    "status": "Demo",
+    "release": "TBA",
+    "publisher": [
+      "CLOBBER",
+      "GamerSky Games"
+    ],
+    "developer": "CLOBBER, RJ Arcade",
+    "reference": "Grid mech brawler for up to 8 online: everyone secretly locks a move each round, then all moves resolve simultaneously and replay animated.",
+    "angle": "Simultaneous-commit 1v1 or 4-player FFA: pick move, reveal, resolve; read-the-opponent mind games in 20-second rounds.",
+    "tags": [
+      "Timeline / initiative",
+      "Hidden info",
+      "Positioning / shove",
+      "Ships PvP"
+    ],
+    "signal": "3,865 followers; public demo; online PvP up to 8 players",
+    "steam": "https://store.steampowered.com/app/2738660/",
+    "app_id": 2738660,
+    "found_via": "Weekly scan",
+    "followers": 3865,
+    "followers_checked": "2026-11-30",
+    "prev_followers": 3926,
+    "prev_checked": "2026-11-23",
+    "starred": false,
+    "added": "2026-10-12",
+    "notion": "https://app.notion.com/p/3f7a0b481db481f0a536f1c747e55517"
+  },
+  {
+    "game": "Ridiculous Space Battles",
+    "type": "PvP mechanic",
+    "status": "Early Access",
+    "release": "2026-11-16",
+    "publisher": [
+      "Positech Games"
+    ],
+    "developer": "Positech Games",
+    "reference": "Grid fleet autobattler: fixed squadron slots, strongest ship per column leads, so the front line shifts as ships die; set range/target orders pre-fight.",
+    "angle": "Async fleet duels: place squadrons on a 5-column grid, set doctrines, watch columns collapse; counter-build the rival's lead ships.",
+    "tags": [
+      "Grid placement",
+      "Indirect control",
+      "Attack / defend",
+      "Ships PvP"
+    ],
+    "signal": "1,788 Steam followers (23 Nov 2026); Early Access launched 16 Nov 2026; online PvP listed",
+    "steam": "https://store.steampowered.com/app/3607230/",
+    "app_id": 3607230,
+    "found_via": "Weekly scan",
+    "followers": 1788,
+    "followers_checked": "2026-11-23",
+    "prev_followers": 865,
+    "prev_checked": "2026-10-26",
+    "starred": false,
+    "added": "2026-10-12",
+    "notion": "https://app.notion.com/p/3f7a0b481db481a3b6e4d1a7e91bd190"
+  },
+  {
+    "game": "Table Tactics: physics-driven tabletop battles",
+    "type": "Layout + mechanic",
+    "status": "Upcoming",
+    "release": "TBA",
+    "publisher": [
+      "Unbound Creations"
+    ],
+    "developer": "Unbound Creations",
+    "reference": "Turn-based diorama tabletop: knock enemy miniatures over with marbles, arrows and catapults; figure shape and weight decide what topples or falls off.",
+    "angle": "Flick-and-topple duel on a shared table: draft minis, take turns flicking projectiles; last army standing wins. Touch-native.",
+    "tags": [
+      "Physics",
+      "Positioning / shove",
+      "Drafting",
+      "Ships PvP"
+    ],
+    "signal": "1,020 Steam followers (30 Nov 2026); public demo no longer listed on Steam; local split-screen PvP",
+    "steam": "https://store.steampowered.com/app/3730680/",
+    "app_id": 3730680,
+    "found_via": "Weekly scan",
+    "followers": 1020,
+    "followers_checked": "2026-11-30",
+    "prev_followers": 1014,
+    "prev_checked": "2026-11-02",
+    "starred": false,
+    "added": "2026-10-12",
+    "notion": "https://app.notion.com/p/3f7a0b481db481abafd0f50583e7c5fd"
+  },
+  {
+    "game": "Machine Party",
+    "type": "Theme & art",
+    "status": "Released",
+    "release": "2026-07-30",
+    "publisher": [
+      "Oro Interactive"
+    ],
+    "developer": "Mike Klubnika, GDeavid",
+    "reference": "2-4 player party games as test subjects in a grimy industrial lab where losing a mini-game is lethal; sabotage your friends to survive.",
+    "angle": "Squid Game-style elimination show: 4 players, sinister machine host, lethal rounds; skin a battle-royale party brawler as a lab.",
+    "tags": [
+      "Premise",
+      "Setting"
+    ],
+    "signal": "30,035 followers; 87% of 5,137 reviews",
+    "steam": "https://store.steampowered.com/app/4108000/",
+    "app_id": 4108000,
+    "found_via": "Weekly scan",
+    "followers": 30035,
+    "followers_checked": "2026-10-12",
+    "prev_followers": null,
+    "prev_checked": null,
+    "starred": false,
+    "added": "2026-10-12",
+    "notion": "https://app.notion.com/p/3f7a0b481db481cb82f2ca7c41b935c1"
+  },
+  {
+    "game": "Tears of Metal",
+    "type": "Theme & art",
+    "status": "Early Access",
+    "release": "2026-07-22",
+    "publisher": [
+      "Paper Cult"
+    ],
+    "developer": "Paper Cult",
+    "reference": "Medieval island defended by a Scottish highland battalion: you lead clansmen in musou-style hack-and-slash against invaders mining a sacred stone.",
+    "angle": "Rival highland clans clash over standing stones; lane battler skinned with kilts, claymores and bagpipe war-cries.",
+    "tags": [
+      "Setting"
+    ],
+    "signal": "51,475 followers (12 Oct 2026); 86% of 2,672 reviews positive; 6,239 all-time peak CCU (steamcharts); Early Access since 22 Jul 2026",
+    "steam": "https://store.steampowered.com/app/1913120/",
+    "app_id": 1913120,
+    "found_via": "Weekly scan",
+    "followers": 51688,
+    "followers_checked": "2026-11-30",
+    "prev_followers": 52243,
+    "prev_checked": "2026-11-23",
+    "starred": false,
+    "added": "2026-10-12",
+    "notion": "https://app.notion.com/p/3f7a0b481db4812a8b54c2428a2827ab"
+  },
+  {
+    "game": "Invokyr",
+    "type": "Theme & art",
+    "status": "Early Access",
+    "release": "2026-10-08",
+    "publisher": [
+      "Ludogram",
+      "Shochiku"
+    ],
+    "developer": "Ludogram",
+    "reference": "Players are trapped inside a cursed 1970s board game run by a whimsical Gamemaster; dice rolls summon monsters, traps and curses across toy-box biomes.",
+    "angle": "Rival players are pieces on a cursed game board; each dice roll summons a monster or trap into the opponent's square.",
+    "tags": [
+      "Premise",
+      "Setting",
+      "Chance device"
+    ],
+    "signal": "~250K copies sold, ~$2M gross, ~10K peak CCU (GameDiscoverCo est., 23 Oct 2026); 9,922 all-time peak CCU (steamcharts); Very Positive reviews; Early Access since 8 Oct 2026",
+    "steam": "https://store.steampowered.com/app/3883570/",
+    "app_id": 3883570,
+    "found_via": "Weekly scan",
+    "followers": 17017,
+    "followers_checked": "2026-11-30",
+    "prev_followers": 16637,
+    "prev_checked": "2026-11-23",
+    "starred": false,
+    "added": "2026-10-12",
+    "notion": "https://app.notion.com/p/3f7a0b481db4816cb294ed92bf287211"
+  },
+  {
+    "game": "PinKeep",
+    "type": "Layout + mechanic",
+    "status": "Demo",
+    "release": "TBA",
+    "publisher": [
+      "Okomotive"
+    ],
+    "developer": "Okomotive",
+    "reference": "Pinball table as kingdom: cards place villages, outposts, bumpers and extra flippers on the field; the ball harvests resources and smashes knights swarming your keep.",
+    "angle": "Two keeps at opposite ends of one table; flip the ball to farm your half and smash the rival keep, placing bumpers between flips.",
+    "tags": [
+      "Physics",
+      "Economy / tempo",
+      "Attack / defend",
+      "Indirect control"
+    ],
+    "signal": "1,057 followers (12 Oct 2026); public demo; ranks in 4 Steam tag-pair wishlist lists (Tower Defense/Roguelike Deckbuilder × Building/Physics)",
+    "steam": "https://store.steampowered.com/app/4143700/",
+    "app_id": 4143700,
+    "found_via": "Weekly scan",
+    "followers": 1055,
+    "followers_checked": "2026-11-30",
+    "prev_followers": 1076,
+    "prev_checked": "2026-11-23",
+    "starred": false,
+    "added": "2026-10-12",
+    "notion": "https://app.notion.com/p/3f7a0b481db481ddb441f78b6ca976d1"
+  },
+  {
+    "game": "Tower Tanks",
+    "type": "Visual & layout",
+    "status": "Upcoming",
+    "release": "2027",
+    "publisher": [
+      "War Mouth Games"
+    ],
+    "developer": "War Mouth Games",
+    "reference": "Side-on, screen-high war tanks built room by room; crew run engines, guns, repairs and firefighting while dueling enemy tanks of similar size.",
+    "angle": "Build a tower-tank cell by cell, then two tanks roll at each other side-on; place guns and armour to target the rival's rooms.",
+    "tags": [
+      "Moving base",
+      "Vertical board",
+      "Side-on battlefield",
+      "Physics"
+    ],
+    "signal": "530 followers (12 Oct 2026); ranks in 5 Steam tag-pair wishlist lists (Action Roguelike, Party Game × Building/Destruction/Physics); PvP is a planned stretch goal",
+    "steam": "https://store.steampowered.com/app/4597950/",
+    "app_id": 4597950,
+    "found_via": "Weekly scan",
+    "followers": 529,
+    "followers_checked": "2026-11-30",
+    "prev_followers": 645,
+    "prev_checked": "2026-11-23",
+    "starred": false,
+    "added": "2026-10-12",
+    "notion": "https://app.notion.com/p/3f7a0b481db48190875dda928e4be8c7"
+  },
+  {
+    "game": "Poker Warlords",
+    "type": "PvP mechanic",
+    "status": "Upcoming",
+    "release": "2027",
+    "publisher": [
+      "SkeleJelly Games"
+    ],
+    "developer": "SkeleJelly Games",
+    "reference": "Poker where every dealt card spawns an army; bet, raise or fold, then pick front and back lines to autobattle for the pot.",
+    "angle": "Hold'em-style duel: bluff and bet with hidden unit cards, then a 20-second autobattle settles the pot; combos power up armies.",
+    "tags": [
+      "Chance device",
+      "Hidden info",
+      "Economy / tempo",
+      "Ships PvP"
+    ],
+    "signal": "443 Steam followers (30 Nov 2026); demo no longer listed on Steam; Steam date 2027; online PvP and leaderboards listed",
+    "steam": "https://store.steampowered.com/app/1961710/",
+    "app_id": 1961710,
+    "found_via": "Weekly scan",
+    "followers": 443,
+    "followers_checked": "2026-11-30",
+    "prev_followers": 459,
+    "prev_checked": "2026-11-23",
+    "starred": false,
+    "added": "2026-10-12",
+    "notion": "https://app.notion.com/p/3f7a0b481db481a6ac1af8a64e66f5ab"
+  },
+  {
+    "game": "Biryado",
+    "type": "PvP mechanic",
+    "status": "Demo",
+    "release": "2027",
+    "publisher": [
+      "Les Gros Shlags"
+    ],
+    "developer": "Les Gros Shlags",
+    "reference": "Billiards deckbuilder: balls gain combinable abilities (grow while rolling, phase through, copy others) and artefacts add black holes or shockwaves to shifting tables.",
+    "angle": "Turn-based ability-pool duel: draft ball powers between racks, aim-and-release shots are touch-native, and every pot damages the rival.",
+    "tags": [
+      "Physics",
+      "Drafting"
+    ],
+    "signal": "300 followers (12 Oct 2026); public demo; ranks in Roguelike Deckbuilder+Physics wishlist list",
+    "steam": "https://store.steampowered.com/app/4211340/",
+    "app_id": 4211340,
+    "found_via": "Weekly scan",
+    "followers": 382,
+    "followers_checked": "2026-11-30",
+    "prev_followers": 377,
+    "prev_checked": "2026-11-23",
+    "starred": false,
+    "added": "2026-10-12",
+    "notion": "https://app.notion.com/p/3f7a0b481db481379b23ec05ade38120"
+  },
+  {
+    "game": "Chess 2",
+    "type": "PvP mechanic",
+    "status": "Upcoming",
+    "release": "2026",
+    "publisher": [
+      "Proper Puppy"
+    ],
+    "developer": "Proper Puppy",
+    "reference": "Chess plus 4X economy: capture territory, build farms to spawn new pieces, and field specials like a move-copying Dragon, a Nuke and a Portal.",
+    "angle": "Five-minute chess-economy duel: squares you hold pay income, spend it to deploy pieces mid-match, special pieces as rare unlocks.",
+    "tags": [
+      "Economy / tempo",
+      "Grid placement",
+      "Ships PvP"
+    ],
+    "signal": "318 followers (12 Oct 2026); online PvP; ranks in 4 wishlist lists (Board Game and Turn-Based Tactics x PvP/Building)",
+    "steam": "https://store.steampowered.com/app/4662350/",
+    "app_id": 4662350,
+    "found_via": "Weekly scan",
+    "followers": 486,
+    "followers_checked": "2026-11-30",
+    "prev_followers": 475,
+    "prev_checked": "2026-11-23",
+    "starred": false,
+    "added": "2026-10-12",
+    "notion": "https://app.notion.com/p/3f7a0b481db48132a56af90f49e984a5"
+  },
+  {
+    "game": "Auto Immune",
+    "type": "PvP mechanic",
+    "status": "Demo",
+    "release": "2026-12-07",
+    "publisher": [
+      "Distant Signal Games"
+    ],
+    "developer": "Distant Signal Games",
+    "reference": "Physics auto-battler: buy, merge and rotate immune cells on a field while viruses multiply every turn and open new attack lanes.",
+    "angle": "Async duel: each player's virus waves multiply against the other's merged cell defence; exponential pressure versus merge economy.",
+    "tags": [
+      "Physics",
+      "Economy / tempo",
+      "Attack / defend",
+      "Ships PvP"
+    ],
+    "signal": "1,225 Steam followers (23 Nov 2026); demo live; Early Access dated 7 Dec 2026; async ranked replays plus P2P with friends",
+    "steam": "https://store.steampowered.com/app/2139330/",
+    "app_id": 2139330,
+    "found_via": "Weekly scan",
+    "followers": 1192,
+    "followers_checked": "2026-11-30",
+    "prev_followers": 1225,
+    "prev_checked": "2026-11-23",
+    "starred": false,
+    "added": "2026-10-19",
+    "notion": "https://app.notion.com/p/3fea0b481db481aaac9afd21bfc897ad"
+  },
+  {
+    "game": "Time Takers",
+    "type": "PvP mechanic",
+    "status": "Upcoming",
+    "release": "TBA",
+    "publisher": [
+      "NC"
+    ],
+    "developer": "Mistil Games",
+    "reference": "3v3v3v3 shooter where Time Energy is health and currency at once: spend it on upgrades, pass it to teammates, steal it from enemies.",
+    "angle": "Squad battler where your HP is your wallet: buying power makes you fragile, kills refill it; tension on every upgrade.",
+    "tags": [
+      "Economy / tempo",
+      "Ships PvP"
+    ],
+    "signal": "18,525 Steam followers; free-to-play; playtest sign-ups open",
+    "steam": "https://store.steampowered.com/app/3596040/",
+    "app_id": 3596040,
+    "found_via": "Weekly scan",
+    "followers": 18525,
+    "followers_checked": "2026-11-30",
+    "prev_followers": 18848,
+    "prev_checked": "2026-11-23",
+    "starred": false,
+    "added": "2026-10-19",
+    "notion": "https://app.notion.com/p/3fea0b481db48133bf54ff3ec389f663"
+  },
+  {
+    "game": "Painted Kingdoms: Tower Defense & Firefighting",
+    "type": "PvP mechanic",
+    "status": "Demo",
+    "release": "TBA",
+    "publisher": [
+      "Hectiq"
+    ],
+    "developer": "Hectiq",
+    "reference": "Paper-kingdom defence against spreading fire and enemies; each unit switches between water to douse flames and force to strike; lakes and forests shape spread.",
+    "angle": "Players ignite each other's paper kingdoms; defenders choose per unit to douse fire or strike attackers, a constant dual-role tempo call.",
+    "tags": [
+      "Attack / defend",
+      "Economy / tempo",
+      "Art style"
+    ],
+    "signal": "826 Steam followers; demo live",
+    "steam": "https://store.steampowered.com/app/3596730/",
+    "app_id": 3596730,
+    "found_via": "Weekly scan",
+    "followers": 826,
+    "followers_checked": "2026-11-30",
+    "prev_followers": 840,
+    "prev_checked": "2026-11-23",
+    "starred": false,
+    "added": "2026-10-19",
+    "notion": "https://app.notion.com/p/3fea0b481db4812a9ac2d38728d156df"
+  },
+  {
+    "game": "Survival Log",
+    "type": "Theme & art",
+    "status": "Released",
+    "release": "2026-08-12",
+    "publisher": [
+      "Lilith Games"
+    ],
+    "developer": "Midnight Workshop",
+    "reference": "Zombie-outbreak premise: you get a 10-hour warning to hoard supplies and fortify your home, then hold it against the horde.",
+    "angle": "Prep-then-siege PvP: rivals scavenge a city before the outbreak timer, then defend fortified homes while raiding each other's stockpiles.",
+    "tags": [
+      "Premise",
+      "Setting",
+      "Attack / defend"
+    ],
+    "signal": "~300K units (GameDiscoverCo, Oct 2026); 13,042 peak CCU; 12,594 followers; 3,501 reviews, 82% positive",
+    "steam": "https://store.steampowered.com/app/4164790/",
+    "app_id": 4164790,
+    "found_via": "Weekly scan",
+    "followers": 12594,
+    "followers_checked": "2026-10-19",
+    "prev_followers": null,
+    "prev_checked": null,
+    "starred": false,
+    "added": "2026-10-19",
+    "notion": "https://app.notion.com/p/3fea0b481db48158aaf1ca41f22935f7"
+  },
+  {
+    "game": "The Tower Must Fall",
+    "type": "Visual & layout",
+    "status": "Released",
+    "release": "2026-11-16",
+    "publisher": [
+      "Caketown Interactive"
+    ],
+    "developer": "Tidepool Games",
+    "reference": "2D tower defence where you stack modular pieces into one unstable vertical tower that weathers sieges, then crumbles and is rebuilt.",
+    "angle": "Two players stack rival towers piece by piece and bombard each other; unstable stacking trades height and firepower for collapse risk.",
+    "tags": [
+      "Vertical board",
+      "Attack / defend"
+    ],
+    "signal": "621 Steam followers (23 Nov 2026); released 16 Nov 2026",
+    "steam": "https://store.steampowered.com/app/4483900/",
+    "app_id": 4483900,
+    "found_via": "Weekly scan",
+    "followers": 621,
+    "followers_checked": "2026-11-23",
+    "prev_followers": 499,
+    "prev_checked": "2026-10-26",
+    "starred": false,
+    "added": "2026-10-19",
+    "notion": "https://app.notion.com/p/3fea0b481db4812a8d9df54e01f2ac25"
+  },
+  {
+    "game": "R.O.G.U.E. Waves",
+    "type": "PvP mechanic",
+    "status": "Demo",
+    "release": "TBA",
+    "publisher": [
+      "Pomelo Games"
+    ],
+    "developer": "Pomelo Games",
+    "reference": "Surf contests where you spend energy bidding for the best wave; whatever energy remains powers trick combos to outscore a rival.",
+    "angle": "1v1 surf duel: both bid from one energy bar for contested waves, then spend leftovers on tricks; bidding mind-games every round.",
+    "tags": [
+      "Economy / tempo",
+      "Setting"
+    ],
+    "signal": "63 Steam followers; demo live since Aug 2026",
+    "steam": "https://store.steampowered.com/app/4719960/",
+    "app_id": 4719960,
+    "found_via": "Weekly scan",
+    "followers": 63,
+    "followers_checked": "2026-11-30",
+    "prev_followers": 68,
+    "prev_checked": "2026-11-23",
+    "starred": false,
+    "added": "2026-10-19",
+    "notion": "https://app.notion.com/p/3fea0b481db4812a922cf254a6458372"
+  },
+  {
+    "game": "Swarmbreaker",
+    "type": "PvP mechanic",
+    "status": "Released",
+    "release": "2026-11-18",
+    "publisher": [
+      "Paracorn"
+    ],
+    "developer": "Paracorn",
+    "reference": "Top-down defence against physics-simulated bug swarms that collide, pile up and flow like fluid; walls and squads reshape where the swarm can go.",
+    "angle": "Players pour fluid-like swarms at each other and place walls to dam, funnel and redirect the flood toward the opponent.",
+    "tags": [
+      "Physics",
+      "Indirect control",
+      "Attack / defend"
+    ],
+    "signal": "611 Steam followers (23 Nov 2026); released 18 Nov 2026",
+    "steam": "https://store.steampowered.com/app/4948940/",
+    "app_id": 4948940,
+    "found_via": "Weekly scan",
+    "followers": 611,
+    "followers_checked": "2026-11-23",
+    "prev_followers": 319,
+    "prev_checked": "2026-10-26",
+    "starred": false,
+    "added": "2026-10-19",
+    "notion": "https://app.notion.com/p/3fea0b481db481b9a3f6d67e683fa293"
+  },
+  {
+    "game": "MOLTYN",
+    "type": "PvP mechanic",
+    "status": "Demo",
+    "release": "2027",
+    "publisher": [
+      "Hingston Digital"
+    ],
+    "developer": "Hingston Digital",
+    "reference": "Every pixel is simulated: elemental powers melt, flood, freeze and collapse terrain through material reactions; split-screen PvP and kaiju fights included.",
+    "angle": "Artillery duel on simulated-pixel terrain: lava, water and ice react to bury or undermine the rival's base; elemental combos replace weapons.",
+    "tags": [
+      "Physics",
+      "Ships PvP"
+    ],
+    "signal": "1,686 Steam followers; public demo listed again (16 Nov); Steam date moved from '2026' to '2027'",
+    "steam": "https://store.steampowered.com/app/4992430/",
+    "app_id": 4992430,
+    "found_via": "Weekly scan",
+    "followers": 2407,
+    "followers_checked": "2026-11-23",
+    "prev_followers": 2203,
+    "prev_checked": "2026-10-26",
+    "starred": false,
+    "added": "2026-10-19",
+    "notion": "https://app.notion.com/p/3fea0b481db48133bac5dd2f26ceb0b0"
+  },
+  {
+    "game": "Paraside: Duality Unbound",
+    "type": "Layout + mechanic",
+    "status": "Demo",
+    "release": "TBA",
+    "publisher": [
+      "WhisperGames"
+    ],
+    "developer": "Mistold Games",
+    "reference": "Grid tactics on two linked planes of the same map; Duality Swap moves units and terrain between layers, so actions on one plane affect the other.",
+    "angle": "Two stacked mini-boards per match; swap a unit or tile to the other plane to dodge or ambush the rival.",
+    "tags": [
+      "Grid placement",
+      "Positioning / shove",
+      "Hidden info"
+    ],
+    "signal": "1,626 Steam followers (2026-10-22); Next Fest Oct 2026 demo, Turn Based Lovers top-20 pick.",
+    "steam": "https://store.steampowered.com/app/2881620/",
+    "app_id": 2881620,
+    "found_via": "Weekly scan",
+    "followers": 1630,
+    "followers_checked": "2026-11-30",
+    "prev_followers": 1630,
+    "prev_checked": "2026-11-02",
+    "starred": false,
+    "added": "2026-10-22",
+    "notion": "https://app.notion.com/p/401a0b481db481f7a38fc1f6decaa25b"
+  },
+  {
+    "game": "CitaDrill",
+    "type": "Visual & layout",
+    "status": "Demo",
+    "release": "2026-12-03",
+    "publisher": [
+      "CobraTekku Games"
+    ],
+    "developer": "Studio Moka",
+    "reference": "Your city sits on a giant drill boring down through an infested planet; build upward on the rig while it descends through biomes fighting monster waves.",
+    "angle": "Portrait race: two drill-cities dig side by side, spend ore on turrets or sabotage; first to the core wins.",
+    "tags": [
+      "Moving base",
+      "Vertical board",
+      "Attack / defend",
+      "Economy / tempo"
+    ],
+    "signal": "1,041 Steam followers (23 Nov 2026); demo live; release dated 3 Dec 2026; Rogueliker Next Fest pick",
+    "steam": "https://store.steampowered.com/app/3465440/",
+    "app_id": 3465440,
+    "found_via": "Weekly scan",
+    "followers": 1041,
+    "followers_checked": "2026-11-23",
+    "prev_followers": 961,
+    "prev_checked": "2026-10-26",
+    "starred": false,
+    "added": "2026-10-22",
+    "notion": "https://app.notion.com/p/401a0b481db481e2937dc43a3d235090"
+  },
+  {
+    "game": "Annalynn MD",
+    "type": "Layout + mechanic",
+    "status": "Demo",
+    "release": "2027",
+    "publisher": [
+      "Cruise Elroy"
+    ],
+    "developer": "Cruise Elroy",
+    "reference": "Dr. Mario-style falling-block puzzler on a looping circular test-tube playfield; between rounds you pick rule-bending effects that help you or hinder rivals.",
+    "angle": "Portrait versus puzzler on a ring board; clears send effects into the rival's tube, roguelite modifiers drafted between rounds.",
+    "tags": [
+      "Vertical board",
+      "Drafting",
+      "Attack / defend",
+      "Ships PvP"
+    ],
+    "signal": "234 Steam followers (2026-10-22); Next Fest Oct 2026 demo (versus not in demo); Steam lists PvP and split-screen PvP.",
+    "steam": "https://store.steampowered.com/app/3732670/",
+    "app_id": 3732670,
+    "found_via": "Weekly scan",
+    "followers": 296,
+    "followers_checked": "2026-11-30",
+    "prev_followers": 299,
+    "prev_checked": "2026-11-23",
+    "starred": false,
+    "added": "2026-10-22",
+    "notion": "https://app.notion.com/p/401a0b481db4818e9fceeb0ce4dd69cc"
+  },
+  {
+    "game": "Sail On",
+    "type": "PvP mechanic",
+    "status": "Upcoming",
+    "release": "2027-03",
+    "publisher": [
+      "Indiego"
+    ],
+    "developer": "Indiego",
+    "reference": "Snap modular cannonball parts (base, essence, boons) into custom shots, aimed by steering the ship; dead captains return as ghost ships others fight.",
+    "angle": "Async naval duels vs. other players' ghost ships; build your ammo loadout between fights, aim by positioning the hull.",
+    "tags": [
+      "Positioning / shove",
+      "Ships PvP",
+      "Drafting"
+    ],
+    "signal": "21 Steam followers (23 Nov 2026, not rotated); Steam date now March 2027 (Early Access); no demo. Very early.",
+    "steam": "https://store.steampowered.com/app/4664860/",
+    "app_id": 4664860,
+    "found_via": "Weekly scan",
+    "followers": 22,
+    "followers_checked": "2026-11-30",
+    "prev_followers": 20,
+    "prev_checked": "2026-10-26",
+    "starred": false,
+    "added": "2026-10-22",
+    "notion": "https://app.notion.com/p/401a0b481db481bd8ac5fb57ba67a5ad"
+  },
+  {
+    "game": "Everfront",
+    "type": "PvP mechanic",
+    "status": "Demo",
+    "release": "2027-01-14",
+    "publisher": [
+      "Wilhelm Tranheden"
+    ],
+    "developer": "Wilhelm Tranheden",
+    "reference": "Your nation's border keeps growing; click tiles to push it, terrain sets expansion speed and spreading forces over many tiles carries a penalty.",
+    "angle": "Territory tug-of-war: two borders grow toward each other, tap tiles to focus pushes; overextending weakens your front.",
+    "tags": [
+      "Lane push",
+      "Economy / tempo",
+      "Attack / defend"
+    ],
+    "signal": "1,318 Steam followers (2026-10-22); Next Fest Oct 2026 demo, Rogueliker fest pick.",
+    "steam": "https://store.steampowered.com/app/4681770/",
+    "app_id": 4681770,
+    "found_via": "Weekly scan",
+    "followers": 1640,
+    "followers_checked": "2026-11-23",
+    "prev_followers": 1526,
+    "prev_checked": "2026-10-26",
+    "starred": false,
+    "added": "2026-10-22",
+    "notion": "https://app.notion.com/p/401a0b481db481c78895cbbecfa6bda4"
+  },
+  {
+    "game": "Kingfall",
+    "type": "PvP mechanic",
+    "status": "Demo",
+    "release": "TBA",
+    "publisher": [
+      "Legendary Pixels"
+    ],
+    "developer": "Legendary Pixels",
+    "reference": "Roguelike deckbuilder where each unit card moves on the board like a chess piece with its own pattern; build the army deck between battles.",
+    "angle": "Card-chess duel: draw and deploy chess-moving units onto a small board, first to break the rival king wins.",
+    "tags": [
+      "Grid placement",
+      "Positioning / shove",
+      "Drafting"
+    ],
+    "signal": "98 Steam followers (2026-10-22); public demo listed again on Steam (30 Nov 2026); Rogueliker Next Fest Oct 2026 pick.",
+    "steam": "https://store.steampowered.com/app/4697280/",
+    "app_id": 4697280,
+    "found_via": "Weekly scan",
+    "followers": 142,
+    "followers_checked": "2026-11-23",
+    "prev_followers": 114,
+    "prev_checked": "2026-10-26",
+    "starred": false,
+    "added": "2026-10-22",
+    "notion": "https://app.notion.com/p/401a0b481db481ceb043ef9c4a38d8a4"
+  },
+  {
+    "game": "En Garde Gambit",
+    "type": "PvP mechanic",
+    "status": "Demo",
+    "release": "2026-11",
+    "publisher": [
+      "critwise"
+    ],
+    "developer": "critwise",
+    "reference": "Grid tactics where you and enemies secretly plan moves, then everything resolves simultaneously; you predict where foes will step. Online PvP and co-op modes.",
+    "angle": "Simultaneous-turn 1v1 duel: both players lock moves on a small grid, then reveal; mind-game reads replace twitch skill.",
+    "tags": [
+      "Timeline / initiative",
+      "Hidden info",
+      "Grid placement",
+      "Positioning / shove",
+      "Ships PvP"
+    ],
+    "signal": "36 Steam followers (2026-10-22); Next Fest Oct 2026 demo, Rogueliker fest pick. Very early.",
+    "steam": "https://store.steampowered.com/app/4881420/",
+    "app_id": 4881420,
+    "found_via": "Weekly scan",
+    "followers": 38,
+    "followers_checked": "2026-11-30",
+    "prev_followers": 38,
+    "prev_checked": "2026-11-23",
+    "starred": false,
+    "added": "2026-10-22",
+    "notion": "https://app.notion.com/p/401a0b481db481c5b2e3d1f79325594e"
+  },
+  {
+    "game": "Midnight Rogues",
+    "type": "PvP mechanic",
+    "status": "Released",
+    "release": "2026-11-03",
+    "publisher": [
+      "Aduran Studio"
+    ],
+    "developer": "Aduran Studio",
+    "reference": "Auto-battler where a countdown sweeps across your card board, firing each card in placement order; you can slow or reverse the timer to chain effects.",
+    "angle": "Each player arranges a timed card track; tracks fire in sync, so sequencing and timer tricks decide the async duel.",
+    "tags": [
+      "Timeline / initiative",
+      "Grid placement",
+      "Adjacency",
+      "Programming / logic"
+    ],
+    "signal": "43 Steam followers (23 Nov 2026); released 3 Nov 2026; Next Fest Oct 2026 demo, Rogueliker fest pick. Very small.",
+    "steam": "https://store.steampowered.com/app/5119140/",
+    "app_id": 5119140,
+    "found_via": "Weekly scan",
+    "followers": 43,
+    "followers_checked": "2026-11-23",
+    "prev_followers": 26,
+    "prev_checked": "2026-10-26",
+    "starred": false,
+    "added": "2026-10-22",
+    "notion": "https://app.notion.com/p/401a0b481db4819fa95cddcb616f8263"
+  },
+  {
+    "game": "March of Giants",
+    "type": "PvP mechanic",
+    "status": "Upcoming",
+    "release": "TBA",
+    "publisher": [
+      "Ubisoft"
+    ],
+    "developer": "March of Giants Team",
+    "reference": "4v4 lane battler where you command a Giant plus hundreds of rallied soldiers, and drop Battleworks (trenches, bunkers) that shift front lines.",
+    "angle": "Lane-push PvP where you steer an army, not a hero: route soldier waves between lanes and place structures to bend the front.",
+    "tags": [
+      "Lane push",
+      "Economy / tempo",
+      "Ships PvP"
+    ],
+    "signal": "11,444 Steam followers; free-to-play, playtests by request",
+    "steam": "https://store.steampowered.com/app/1924600/",
+    "app_id": 1924600,
+    "found_via": "Weekly scan",
+    "followers": 12557,
+    "followers_checked": "2026-11-23",
+    "prev_followers": 11444,
+    "prev_checked": "2026-10-26",
+    "starred": false,
+    "added": "2026-10-26",
+    "notion": "https://app.notion.com/p/405a0b481db48125b7ccd208d9990dbb"
+  },
+  {
+    "game": "Drill Keeper",
+    "type": "Layout + mechanic",
+    "status": "Upcoming",
+    "release": "2027",
+    "publisher": [
+      "Hooded Horse"
+    ],
+    "developer": "ShoulderByte GmbH",
+    "reference": "Deckbuilder siege defense on a fully destructible planet: every tile you dig pays gold but opens a shorter path for aliens to your drill.",
+    "angle": "Async PvP: dig your own maze for income, then send swarms through the rival's dig site; greed versus safe paths.",
+    "tags": [
+      "Economy / tempo",
+      "Attack / defend",
+      "Grid placement"
+    ],
+    "signal": "8,254 Steam followers (23 Nov 2026); Steam date now Q3 2027; #1 on Roguelike Deckbuilder popular-wishlist list",
+    "steam": "https://store.steampowered.com/app/2409320/",
+    "app_id": 2409320,
+    "found_via": "Weekly scan",
+    "followers": 8254,
+    "followers_checked": "2026-11-23",
+    "prev_followers": 8199,
+    "prev_checked": "2026-10-26",
+    "starred": false,
+    "added": "2026-10-26",
+    "notion": "https://app.notion.com/p/405a0b481db48163a145f86902c49e3f"
+  },
+  {
+    "game": "Pool of Madness",
+    "type": "Layout + mechanic",
+    "status": "Early Access",
+    "release": "2026-11-18",
+    "publisher": [],
+    "developer": "Bit Golem (self-published)",
+    "reference": "Roguelite where the battlefield is a pool table: trick shots and ricochets summon and hit Lovecraftian monsters; cue upgrades build your loadout.",
+    "angle": "Turn-based billiards duel: each pocketed ball spawns a unit on the rival's half; aim-and-flick suits touch perfectly.",
+    "tags": [
+      "Physics"
+    ],
+    "signal": "3,407 Steam followers (23 Nov 2026); Early Access launched 18 Nov 2026; on Strategy, TBT and Action Roguelike +Physics wishlist lists",
+    "steam": "https://store.steampowered.com/app/2873750/",
+    "app_id": 2873750,
+    "found_via": "Weekly scan",
+    "followers": 3407,
+    "followers_checked": "2026-11-23",
+    "prev_followers": 2627,
+    "prev_checked": "2026-10-26",
+    "starred": false,
+    "added": "2026-10-26",
+    "notion": "https://app.notion.com/p/405a0b481db481f3b9cee3d090c1432c"
+  },
+  {
+    "game": "Frostrail",
+    "type": "Theme & art",
+    "status": "Upcoming",
+    "release": "2026",
+    "publisher": [
+      "Shiro Unlimited"
+    ],
+    "developer": "FakeFish",
+    "reference": "Co-op survival FPS aboard an armored steam train crossing a frozen, Void-corrupted wasteland of revenants; you scavenge to upgrade the train.",
+    "angle": "Armored trains as moving bases: rival crews bolt turrets onto carriages, race the frozen line and raid each other's trains.",
+    "tags": [
+      "Setting",
+      "Moving base"
+    ],
+    "signal": "44,031 Steam followers (23 Nov 2026); Steam date now Q4 2026 (Early Access planned); #6 most-played Next Fest Oct 2026 demo; 650K+ wishlists (GameDiscoverCo est.)",
+    "steam": "https://store.steampowered.com/app/3517740/",
+    "app_id": 3517740,
+    "found_via": "Weekly scan",
+    "followers": 44031,
+    "followers_checked": "2026-11-23",
+    "prev_followers": 40612,
+    "prev_checked": "2026-10-26",
+    "starred": false,
+    "added": "2026-10-26",
+    "notion": "https://app.notion.com/p/405a0b481db4813ca8a9ca4acf2c2adc"
+  },
+  {
+    "game": "P.O.N.",
+    "type": "Theme & art",
+    "status": "Upcoming",
+    "release": "TBA",
+    "publisher": [],
+    "developer": "Team VAC (publisher: Spaghetti Cat)",
+    "reference": "Co-op horror premise flip: you play low-level criminal thugs pulling a dark-web 'big score' while a superhero hunts you.",
+    "angle": "Henchmen vs hero: goon squads guard loot vaults while the rival plays the overpowered caped hunter; asymmetric raid battles.",
+    "tags": [
+      "Premise"
+    ],
+    "signal": "29,463 Steam followers; #6 on Indie popular-wishlist list",
+    "steam": "https://store.steampowered.com/app/3864580/",
+    "app_id": 3864580,
+    "found_via": "Weekly scan",
+    "followers": 30205,
+    "followers_checked": "2026-11-23",
+    "prev_followers": 29463,
+    "prev_checked": "2026-10-26",
+    "starred": false,
+    "added": "2026-10-26",
+    "notion": "https://app.notion.com/p/405a0b481db48197bbeac89111bc59a4"
+  },
+  {
+    "game": "KingFish",
+    "type": "Layout + mechanic",
+    "status": "Upcoming",
+    "release": "TBA",
+    "publisher": [],
+    "developer": "Firevolt (self-published)",
+    "reference": "Asymmetric 2-player co-op: one player IS a giant island-fish running the city from overhead; the other is a king fighting on its back.",
+    "angle": "2v2 duels: one player steers and builds the fish-fortress, the partner fights on deck; fish-bases ram and board each other.",
+    "tags": [
+      "Moving base",
+      "Attack / defend",
+      "Indirect control"
+    ],
+    "signal": "13,271 Steam followers; on Strategy, Base Building and Building popular-wishlist lists",
+    "steam": "https://store.steampowered.com/app/3942260/",
+    "app_id": 3942260,
+    "found_via": "Weekly scan",
+    "followers": 13471,
+    "followers_checked": "2026-11-23",
+    "prev_followers": 13271,
+    "prev_checked": "2026-10-26",
+    "starred": false,
+    "added": "2026-10-26",
+    "notion": "https://app.notion.com/p/405a0b481db481319098e97a6c437dba"
+  },
+  {
+    "game": "Chant Wizard",
+    "type": "PvP mechanic",
+    "status": "Released",
+    "release": "2026-10-15",
+    "publisher": [],
+    "developer": "Spiritx2 Studio (self-published)",
+    "reference": "Real-time 1v1/2v2 spell-card duel with no turns: you cast by chanting each spell aloud, and opponents can interrupt mid-chant.",
+    "angle": "Swap voice for rune-tracing: cast time equals trace length, so quick cheap spells interrupt slow big ones.",
+    "tags": [
+      "Timeline / initiative",
+      "Ships PvP"
+    ],
+    "signal": "611 Steam followers; on Card Battler+PvP and Party+PvP wishlist lists",
+    "steam": "https://store.steampowered.com/app/3955960/",
+    "app_id": 3955960,
+    "found_via": "Weekly scan",
+    "followers": 611,
+    "followers_checked": "2026-10-26",
+    "prev_followers": null,
+    "prev_checked": null,
+    "starred": false,
+    "added": "2026-10-26",
+    "notion": "https://app.notion.com/p/405a0b481db4817cbb2efa6c1c02edfd"
+  },
+  {
+    "game": "Probably Stolen - Cyberpunk Shopkeeper Sim",
+    "type": "Theme & art",
+    "status": "Released",
+    "release": "2026-10-28",
+    "publisher": [
+      "tinyBuild"
+    ],
+    "developer": "Questing Goose Studio",
+    "reference": "Pixel-art cyberpunk fence on a corrupt space station: buy and smuggle goods of doubtful origin, play factions, outrun rising rent.",
+    "angle": "Black-market battler: rival fences bid for hot loot, then hire faction muscle to raid each other's shops.",
+    "tags": [
+      "Premise",
+      "Setting",
+      "Art style"
+    ],
+    "signal": "Released 28 Oct 2026 (full launch); 13,758 Steam followers pre-launch; top Next Fest Oct 2026 demo, peak 39,696 CCU; #2 fest demo by unique players (GameDiscoverCo)",
+    "steam": "https://store.steampowered.com/app/4348910/",
+    "app_id": 4348910,
+    "found_via": "Weekly scan",
+    "followers": 13758,
+    "followers_checked": "2026-10-26",
+    "prev_followers": null,
+    "prev_checked": null,
+    "starred": false,
+    "added": "2026-10-26",
+    "notion": "https://app.notion.com/p/405a0b481db481198beed56c52e3eabe"
+  },
+  {
+    "game": "GRAIN ROT",
+    "type": "Theme & art",
+    "status": "Released",
+    "release": "2026-08-07",
+    "publisher": [],
+    "developer": "Beck & Branch Games (publisher: Neem Interactive)",
+    "reference": "Co-op extraction horror: you are living sparks possessing fragile wooden vessels, smashing furniture for loot in a burning underworld.",
+    "angle": "Spark spirits hop between wooden puppet bodies; when one breaks, possess another unit. Possession as the army mechanic.",
+    "tags": [
+      "Premise",
+      "Setting"
+    ],
+    "signal": "20,520 Steam followers; 2,236 reviews, 89% positive",
+    "steam": "https://store.steampowered.com/app/4450620/",
+    "app_id": 4450620,
+    "found_via": "Weekly scan",
+    "followers": 20520,
+    "followers_checked": "2026-10-26",
+    "prev_followers": null,
+    "prev_checked": null,
+    "starred": false,
+    "added": "2026-10-26",
+    "notion": "https://app.notion.com/p/405a0b481db4819a8f18c32d0116e75d"
+  },
+  {
+    "game": "We March as One",
+    "type": "PvP mechanic",
+    "status": "Released",
+    "release": "2026-11-13",
+    "publisher": [],
+    "developer": "dux (self-published)",
+    "reference": "Incremental auto battler where you paint troops onto the battlefield with the cursor; tens of thousands of individually simulated units clash.",
+    "angle": "Touch-native deployment: finger-paint formations against a rival's painted army, then watch the clash; brush budget works as mana.",
+    "tags": [
+      "Indirect control",
+      "Positioning / shove"
+    ],
+    "signal": "460 Steam followers; released 13 Nov 2026; on Tower Defense+Physics and RTS+Physics wishlist lists",
+    "steam": "https://store.steampowered.com/app/5189160/",
+    "app_id": 5189160,
+    "found_via": "Weekly scan",
+    "followers": 460,
+    "followers_checked": "2026-10-26",
+    "prev_followers": null,
+    "prev_checked": null,
+    "starred": false,
+    "added": "2026-10-26",
+    "notion": "https://app.notion.com/p/405a0b481db48173aa60f01bc299cdd0"
+  },
+  {
+    "game": "Water TD",
+    "type": "Layout + mechanic",
+    "status": "Released",
+    "release": "2026-11-13",
+    "publisher": [],
+    "developer": "Managagrau (self-published)",
+    "reference": "Tower defense where the enemy is a simulated flood: water flows downhill, pools, finds gaps and erodes the riverbanks under your turrets.",
+    "angle": "Rival dams: redirect a shared flood downhill toward the opponent's base with walls, fans and ice; terrain erodes mid-fight.",
+    "tags": [
+      "Physics",
+      "Attack / defend",
+      "Indirect control"
+    ],
+    "signal": "257 Steam followers; released 13 Nov 2026; on Tower Defense+Physics popular-wishlist list",
+    "steam": "https://store.steampowered.com/app/5295330/",
+    "app_id": 5295330,
+    "found_via": "Weekly scan",
+    "followers": 257,
+    "followers_checked": "2026-10-26",
+    "prev_followers": null,
+    "prev_checked": null,
+    "starred": false,
+    "added": "2026-10-26",
+    "notion": "https://app.notion.com/p/405a0b481db48111abd3ed0345736eea"
+  },
+  {
+    "game": "DREADMOOR",
+    "type": "Theme & art",
+    "status": "Early Access",
+    "release": "2026-11-09",
+    "publisher": [],
+    "developer": "Dream Dock (pub. Digital Vortex Entertainment)",
+    "reference": "Dark first-person fishing in a drowned, rotting post-catastrophe moor; Lovecraftian catches, survival-horror tone.",
+    "angle": "Rival trawlers duel over a drowned moor; hook eldritch catches and unleash them on the enemy boat.",
+    "tags": [
+      "Setting",
+      "Premise"
+    ],
+    "signal": "22,837 followers; #5 by new wishlists during Oct 2026 Next Fest (GameDiscoverCo); #27 most-played fest demo; entered Early Access 9 Nov 2026",
+    "steam": "https://store.steampowered.com/app/3629430/",
+    "app_id": 3629430,
+    "found_via": "Weekly scan",
+    "followers": 22837,
+    "followers_checked": "2026-11-30",
+    "prev_followers": 22837,
+    "prev_checked": "2026-11-02",
+    "starred": false,
+    "added": "2026-11-02",
+    "notion": "https://app.notion.com/p/40ca0b481db4810598ecdf6c50918e8f"
+  },
+  {
+    "game": "Vena",
+    "type": "Layout + mechanic",
+    "status": "Released",
+    "release": "2026-11-09",
+    "publisher": [],
+    "developer": "loerting (self-published)",
+    "reference": "Radial hex board: six veins feed a central Nexus with rising demand; dice-roll shop where holding a triplet unlocks a fourth die.",
+    "angle": "Mirror nexus duel: each player grows six veins toward their core, buys tiles by dice, and cuts the rival's veins.",
+    "tags": [
+      "Grid placement",
+      "Adjacency",
+      "Chance device",
+      "Economy / tempo"
+    ],
+    "signal": "655 followers (2 Nov 2026); released 9 Nov 2026; Rogueliker Next Fest pick",
+    "steam": "https://store.steampowered.com/app/4165740/",
+    "app_id": 4165740,
+    "found_via": "Weekly scan",
+    "followers": 655,
+    "followers_checked": "2026-11-02",
+    "prev_followers": null,
+    "prev_checked": null,
+    "starred": false,
+    "added": "2026-11-02",
+    "notion": "https://app.notion.com/p/40ca0b481db481ec8fb8cd5b730a09d6"
+  },
+  {
+    "game": "Skymote",
+    "type": "Visual & layout",
+    "status": "Demo",
+    "release": "2027",
+    "publisher": [],
+    "developer": "Curlyhead Studio (self-published)",
+    "reference": "Tower-defence deckbuilder on a drifting sky-island fragment; reclaiming lost fragments physically expands buildable ground mid-run; cards arrive on a timer.",
+    "angle": "Two drifting islands race to reclaim shared fragments; more ground means more tower slots against the rival's waves.",
+    "tags": [
+      "Grid placement",
+      "Attack / defend",
+      "Economy / tempo"
+    ],
+    "signal": "23 followers; public demo since Sep 2026; Rogueliker Next Fest pick. Very early.",
+    "steam": "https://store.steampowered.com/app/4628120/",
+    "app_id": 4628120,
+    "found_via": "Weekly scan",
+    "followers": 23,
+    "followers_checked": "2026-11-30",
+    "prev_followers": 23,
+    "prev_checked": "2026-11-02",
+    "starred": false,
+    "added": "2026-11-02",
+    "notion": "https://app.notion.com/p/40ca0b481db48152b30be88942658f3a"
+  },
+  {
+    "game": "JOHN GLEEP",
+    "type": "Visual & layout",
+    "status": "Released",
+    "release": "2026-11-11",
+    "publisher": [],
+    "developer": "monthbug (pub. offbrand games)",
+    "reference": "Dual-screen loop: pilot a UFO abducting gamblers on top screen; they then drop as pachinko balls into your casino board below.",
+    "angle": "Portrait split: top half collects units, bottom half drops them onto the rival's peg board to score or block.",
+    "tags": [
+      "Vertical board",
+      "Chance device",
+      "Physics"
+    ],
+    "signal": "803 followers (2 Nov 2026); released 11 Nov 2026; Rogueliker November 2026 pick",
+    "steam": "https://store.steampowered.com/app/4739500/",
+    "app_id": 4739500,
+    "found_via": "Weekly scan",
+    "followers": 803,
+    "followers_checked": "2026-11-02",
+    "prev_followers": null,
+    "prev_checked": null,
+    "starred": false,
+    "added": "2026-11-02",
+    "notion": "https://app.notion.com/p/40ca0b481db481cb9c9bdb37d22a03aa"
+  },
+  {
+    "game": "Ebbtide",
+    "type": "Visual & layout",
+    "status": "Upcoming",
+    "release": "TBA",
+    "publisher": [],
+    "developer": "ProjectAlive (solo dev, self-published)",
+    "reference": "Live map of 15 LA districts decaying Hold→Crisis→Lost; zoom into any street for a real-time fight, no loading, results feed back.",
+    "angle": "Two commanders contest a district map; tap a district to drop into its lane fight, and the winner flips that district.",
+    "tags": [
+      "Attack / defend",
+      "Economy / tempo",
+      "Setting"
+    ],
+    "signal": "+206K wishlists in a week, #1 trending unreleased game (GameDiscoverCo, 27 Oct 2026); 100K+ wishlists 3 days after reveal; 6,199 followers",
+    "steam": "https://store.steampowered.com/app/4915700/",
+    "app_id": 4915700,
+    "found_via": "Weekly scan",
+    "followers": 33386,
+    "followers_checked": "2026-11-30",
+    "prev_followers": 6199,
+    "prev_checked": "2026-11-02",
+    "starred": false,
+    "added": "2026-11-02",
+    "notion": "https://app.notion.com/p/40ca0b481db481d6a9d9c782be5c5ef8"
+  },
+  {
+    "game": "Moon Sweepers",
+    "type": "Theme & art",
+    "status": "Released",
+    "release": "2026-10-23",
+    "publisher": [],
+    "developer": "DragDrop Games (self-published)",
+    "reference": "Up to 16 players clean the entire Moon starting with one toothbrush; sell lunar dust to unlock brooms, machines and cleaning vehicles.",
+    "angle": "Rival crews race to strip lunar dust; dust funds upgrades from toothbrush to moon-rover, biggest haul takes the sector.",
+    "tags": [
+      "Setting",
+      "Premise",
+      "Economy / tempo"
+    ],
+    "signal": "77,045 peak CCU (SteamDB, 31 Oct 2026); 12,008 followers; 78% of 4,376 reviews positive; released 23 Oct 2026",
+    "steam": "https://store.steampowered.com/app/5335510/",
+    "app_id": 5335510,
+    "found_via": "Weekly scan",
+    "followers": 12008,
+    "followers_checked": "2026-11-02",
+    "prev_followers": null,
+    "prev_checked": null,
+    "starred": false,
+    "added": "2026-11-02",
+    "notion": "https://app.notion.com/p/40ca0b481db48159b2dad1d3cf8230f1"
+  },
+  {
+    "game": "Disposable Corps: Tactical Trench Warfare",
+    "type": "PvP mechanic",
+    "status": "Demo",
+    "release": "TBA",
+    "publisher": [],
+    "developer": "Armoured Dudes 甲士 (publisher: Light Up Games)",
+    "reference": "5v5 WWI trench battles: teams dig trenches and barricades pre-battle and mid-match; artillery reshapes ground; expendable squads take orders as frontline shifts.",
+    "angle": "Async attack/defend: defender sketches trench lines on a grid, attacker sends disposable waves and artillery; terrain digging is the strategy layer.",
+    "tags": [
+      "Attack / defend",
+      "Physics",
+      "Ships PvP"
+    ],
+    "signal": "3,002 Steam followers (9 Nov 2026); no reviews yet; public demo + playtest; ranked in 8 Steam tag-pair wishlist lists (TD/TBT/base building x PvP/destruction/physics).",
+    "steam": "https://store.steampowered.com/app/3579070/",
+    "app_id": 3579070,
+    "found_via": "Weekly scan",
+    "followers": 3002,
+    "followers_checked": "2026-11-30",
+    "prev_followers": 3002,
+    "prev_checked": "2026-11-09",
+    "starred": false,
+    "added": "2026-11-09",
+    "notion": "https://app.notion.com/p/413a0b481db4811d8108fbaeb1bccc20"
+  },
+  {
+    "game": "Card Make Arena",
+    "type": "PvP mechanic",
+    "status": "Upcoming",
+    "release": "TBA",
+    "publisher": [
+      "PLAYISM"
+    ],
+    "developer": "Lizardry",
+    "reference": "Players author every card (effects, triggers, stats); auto-costing prices power, deck cost cap, and lower-cost deck gets a pre-match bonus. Ranked PvP.",
+    "angle": "UGC unit builder: players compose units from effect modules under a cost budget; cheaper armies get a catch-up bonus; draft from community units.",
+    "tags": [
+      "Economy / tempo",
+      "Drafting",
+      "Ships PvP"
+    ],
+    "signal": "260 Steam followers (9 Nov 2026); no reviews; Early Access planned (6+ months); ranked, friend and community-card draft modes.",
+    "steam": "https://store.steampowered.com/app/3776020/",
+    "app_id": 3776020,
+    "found_via": "Weekly scan",
+    "followers": 260,
+    "followers_checked": "2026-11-30",
+    "prev_followers": 260,
+    "prev_checked": "2026-11-09",
+    "starred": false,
+    "added": "2026-11-09",
+    "notion": "https://app.notion.com/p/413a0b481db481bdb887ce487181e016"
+  },
+  {
+    "game": "ExpressLane",
+    "type": "Visual & layout",
+    "status": "Upcoming",
+    "release": "TBA",
+    "publisher": [],
+    "developer": "ExpressLane Interactive",
+    "reference": "Your fortified floating sky-island is a persistent base you bring into each live PvP match, raiding rival islands and defending yours (first-person).",
+    "angle": "Island-vs-island sky arena: short raid-or-defend rounds where your customised floating base enters the battlefield with you.",
+    "tags": [
+      "Moving base",
+      "Attack / defend",
+      "Ships PvP"
+    ],
+    "signal": "1,310 Steam followers (16 Nov 2026); on Base Building+PvP popular-wishlist list",
+    "steam": "https://store.steampowered.com/app/2071630/",
+    "app_id": 2071630,
+    "found_via": "Weekly scan",
+    "followers": 1310,
+    "followers_checked": "2026-11-30",
+    "prev_followers": 1310,
+    "prev_checked": "2026-11-16",
+    "starred": false,
+    "added": "2026-11-16",
+    "notion": "https://app.notion.com/p/41aa0b481db481af9a5beff5d62e2173"
+  },
+  {
+    "game": "Don't Kill Them All",
+    "type": "PvP mechanic",
+    "status": "Demo",
+    "release": "2026",
+    "publisher": [],
+    "developer": "Fika Productions",
+    "reference": "Orcs can't be killed: hits build their rage and over-attacking costs resources; if every orc rages, the raid's loot is lost.",
+    "angle": "Push-your-luck tempo duel: a rage meter caps aggression, so knowing when to stop attacking wins the round.",
+    "tags": [
+      "Economy / tempo"
+    ],
+    "signal": "3,670 Steam followers (16 Nov 2026); public demo; Steam date Q4 2026; on Turn-Based Tactics+Building wishlist list",
+    "steam": "https://store.steampowered.com/app/2322260/",
+    "app_id": 2322260,
+    "found_via": "Weekly scan",
+    "followers": 3670,
+    "followers_checked": "2026-11-30",
+    "prev_followers": 3670,
+    "prev_checked": "2026-11-16",
+    "starred": false,
+    "added": "2026-11-16",
+    "notion": "https://app.notion.com/p/41aa0b481db4812c8205dc2fd500e0c6"
+  },
+  {
+    "game": "Sandustry",
+    "type": "Theme & art",
+    "status": "Early Access",
+    "release": "2026-08-13",
+    "publisher": [
+      "Hooded Horse"
+    ],
+    "developer": "Lantto Games",
+    "reference": "Falling-sand pixel world where every grain, snowflake and seed is simulated and the alien planet is fully destructible.",
+    "angle": "Destructible pixel-sand battlefield: dig, flood or collapse the terrain under the rival base in a side-on duel.",
+    "tags": [
+      "Art style",
+      "Setting",
+      "Physics"
+    ],
+    "signal": "19,464 Steam followers; ~5.4K Steam reviews; 9,627 peak CCU (Aug 2026)",
+    "steam": "https://store.steampowered.com/app/2764460/",
+    "app_id": 2764460,
+    "found_via": "Weekly scan",
+    "followers": 19464,
+    "followers_checked": "2026-11-30",
+    "prev_followers": 19464,
+    "prev_checked": "2026-11-16",
+    "starred": false,
+    "added": "2026-11-16",
+    "notion": "https://app.notion.com/p/41aa0b481db481708583c94c9653096a"
+  },
+  {
+    "game": "Mycopunk",
+    "type": "Theme & art",
+    "status": "Released",
+    "release": "2026-10-20",
+    "publisher": [
+      "Devolver Digital"
+    ],
+    "developer": "Pigeons at Play",
+    "reference": "Squad of scrappy robot exterminators purging a planet-wide fungal alien infestation; 4-player co-op looter shooter, 1.0 launched Oct 2026.",
+    "angle": "Rival robot pest-control crews race to purge infested zones; lane battler with fungal swarms as neutral pressure.",
+    "tags": [
+      "Setting",
+      "Premise"
+    ],
+    "signal": "27,343 Steam followers; 4,650 reviews, 88.5% positive; 3,746 peak CCU in Oct 2026",
+    "steam": "https://store.steampowered.com/app/3247750/",
+    "app_id": 3247750,
+    "found_via": "Weekly scan",
+    "followers": 27343,
+    "followers_checked": "2026-11-16",
+    "prev_followers": null,
+    "prev_checked": null,
+    "starred": false,
+    "added": "2026-11-16",
+    "notion": "https://app.notion.com/p/41aa0b481db4814e9b4cef418df1a1cc"
+  },
+  {
+    "game": "Lines of Battle",
+    "type": "PvP mechanic",
+    "status": "Upcoming",
+    "release": "TBA",
+    "publisher": [
+      "GamerSky Games"
+    ],
+    "developer": "Sophie Games",
+    "reference": "Napoleonic WeGo battles: both sides issue orders simultaneously, then infantry, cavalry and artillery resolve in real time; 1v1 and 4v4.",
+    "angle": "Plan-then-resolve 1v1 line battles built on flanking and unit counters; Steam already lists a touch-only option.",
+    "tags": [
+      "Timeline / initiative",
+      "Positioning / shove",
+      "Ships PvP"
+    ],
+    "signal": "4,797 Steam followers (16 Nov 2026); free 2D web version; on Turn-Based Tactics+PvP and Board Game+PvP wishlist lists",
+    "steam": "https://store.steampowered.com/app/3699910/",
+    "app_id": 3699910,
+    "found_via": "Weekly scan",
+    "followers": 5278,
+    "followers_checked": "2026-11-30",
+    "prev_followers": 4797,
+    "prev_checked": "2026-11-16",
+    "starred": false,
+    "added": "2026-11-16",
+    "notion": "https://app.notion.com/p/41aa0b481db4819a9139d1a20e8f1c32"
+  },
+  {
+    "game": "DREADNOUGHT TARTARUS",
+    "type": "Visual & layout",
+    "status": "Upcoming",
+    "release": "TBA",
+    "publisher": [],
+    "developer": "benkimchi",
+    "reference": "The whole game is one colossal, city-sized battleship pushing through war zones; you fit hull modules, main guns and carrier fighters while it fights semi-automatically.",
+    "angle": "Two player-fitted dreadnoughts advance toward each other; the pre-battle loadout plus touch-aimed main guns decide the clash.",
+    "tags": [
+      "Moving base",
+      "Indirect control"
+    ],
+    "signal": "8,283 Steam followers (16 Nov 2026); on Tower Defense and RTS popular-wishlist lists",
+    "steam": "https://store.steampowered.com/app/4175180/",
+    "app_id": 4175180,
+    "found_via": "Weekly scan",
+    "followers": 8283,
+    "followers_checked": "2026-11-30",
+    "prev_followers": 8283,
+    "prev_checked": "2026-11-16",
+    "starred": false,
+    "added": "2026-11-16",
+    "notion": "https://app.notion.com/p/41aa0b481db481609910f5eb24f04f22"
+  },
+  {
+    "game": "Cards & Cannons",
+    "type": "PvP mechanic",
+    "status": "Upcoming",
+    "release": "TBA",
+    "publisher": [
+      "Sidekick Publishing"
+    ],
+    "developer": "Flamehead Games",
+    "reference": "Tower-defense deckbuilder where you also place the enemy spawners, routing waves into choke points and traps you designed yourself.",
+    "angle": "Placing spawners becomes your attack: drop spawners onto the rival's board while defending your own lanes.",
+    "tags": [
+      "Attack / defend",
+      "Lane push",
+      "Grid placement"
+    ],
+    "signal": "466 Steam followers (16 Nov 2026); Sidekick Publishing watchlist",
+    "steam": "https://store.steampowered.com/app/4536920/",
+    "app_id": 4536920,
+    "found_via": "Weekly scan",
+    "followers": 466,
+    "followers_checked": "2026-11-30",
+    "prev_followers": 466,
+    "prev_checked": "2026-11-16",
+    "starred": false,
+    "added": "2026-11-16",
+    "notion": "https://app.notion.com/p/41aa0b481db4817d93f4ec8dc8f8dbc8"
+  },
+  {
+    "game": "Dungeonbound",
+    "type": "PvP mechanic",
+    "status": "Released",
+    "release": "2026-11-16",
+    "publisher": [],
+    "developer": "louidev",
+    "reference": "Backpack-grid auto-battler where every attack sweeps a lap around your board, firing each item it passes, so placement order matters as much as items.",
+    "angle": "Async build battles: arrange items so the sweep path fires your combos first; rival players' snapshots become your opponents.",
+    "tags": [
+      "Grid placement",
+      "Adjacency",
+      "Timeline / initiative",
+      "Ships PvP"
+    ],
+    "signal": "4,591 Steam followers (16 Nov 2026); released 16 Nov 2026; async PvP against player-build snapshots",
+    "steam": "https://store.steampowered.com/app/5200620/",
+    "app_id": 5200620,
+    "found_via": "Weekly scan",
+    "followers": 4591,
+    "followers_checked": "2026-11-16",
+    "prev_followers": null,
+    "prev_checked": null,
+    "starred": false,
+    "added": "2026-11-16",
+    "notion": "https://app.notion.com/p/41aa0b481db4810c9294dcec47ee1beb"
+  },
+  {
+    "game": "Queen's Domain",
+    "type": "Theme & art",
+    "status": "Released",
+    "release": "2026-10-30",
+    "publisher": [
+      "Future Friends Games"
+    ],
+    "developer": "Freshly Baked Games LLC",
+    "reference": "Breakout retro-fantasy action RPG in King's Field style: early-3D first-person dark fantasy, brutal combat, and a Holy Sword you fly across gaps.",
+    "angle": "PS1-era low-poly dark-fantasy skin for a duel battler: holy-sword knights clash in brutal, fast-lethal arenas.",
+    "tags": [
+      "Art style",
+      "Setting"
+    ],
+    "signal": "250K copies in under 3 weeks (publisher, via GameDiscoverCo); 300K+ pre-launch wishlists; 10K+ peak CCU reported; 38,770 Steam followers (23 Nov 2026)",
+    "steam": "https://store.steampowered.com/app/1799840/",
+    "app_id": 1799840,
+    "found_via": "Weekly scan",
+    "followers": 38770,
+    "followers_checked": "2026-11-23",
+    "prev_followers": null,
+    "prev_checked": null,
+    "starred": false,
+    "added": "2026-11-23",
+    "notion": "https://app.notion.com/p/421a0b481db481a48d8be080a4990178"
+  },
+  {
+    "game": "Enginefall",
+    "type": "Visual & layout",
+    "status": "Upcoming",
+    "release": "2027",
+    "publisher": [],
+    "developer": "Red Rover Interactive (self-published)",
+    "reference": "Multiplayer survival played entirely on moving trains: players build makeshift bases on their trains and fight rival player trains and giant Titan trains.",
+    "angle": "Two trains run side by side; build and crew wagons, then board or shell the rival train before the line ends.",
+    "tags": [
+      "Moving base",
+      "Attack / defend",
+      "Ships PvP"
+    ],
+    "signal": "34,365 Steam followers (23 Nov 2026); in Base Building most-wishlisted list",
+    "steam": "https://store.steampowered.com/app/2437390/",
+    "app_id": 2437390,
+    "found_via": "Weekly scan",
+    "followers": 34365,
+    "followers_checked": "2026-11-23",
+    "prev_followers": null,
+    "prev_checked": null,
+    "starred": false,
+    "added": "2026-11-23",
+    "notion": "https://app.notion.com/p/421a0b481db481b8a6a6ed69bee27644"
+  },
+  {
+    "game": "Arkheron",
+    "type": "Layout + mechanic",
+    "status": "Early Access",
+    "release": "2026-11-27",
+    "publisher": [],
+    "developer": "Bonfire Studios (self-published)",
+    "reference": "Isometric team PvP inside a tower: teams climb floor by floor, and Relics looted mid-fight rewrite each player's build during the ascent.",
+    "angle": "Trios climb a tower in five-minute matches; relic drafting between floors is the build, and the last team on top wins.",
+    "tags": [
+      "Vertical board",
+      "Drafting",
+      "Ships PvP"
+    ],
+    "signal": "25,622 Steam followers (23 Nov 2026); Early Access launched 27 Nov 2026; 142 reviews, 83% positive (30 Nov 2026); SteamDB upcoming list: 22.6K follows, +463 in 7 days",
+    "steam": "https://store.steampowered.com/app/3333850/",
+    "app_id": 3333850,
+    "found_via": "Weekly scan",
+    "followers": 25622,
+    "followers_checked": "2026-11-23",
+    "prev_followers": null,
+    "prev_checked": null,
+    "starred": false,
+    "added": "2026-11-23",
+    "notion": "https://app.notion.com/p/421a0b481db481d08947eb1e77ef9bf3"
+  },
+  {
+    "game": "Battleplan",
+    "type": "PvP mechanic",
+    "status": "Released",
+    "release": "2026-10-12",
+    "publisher": [],
+    "developer": "Foolish Mortals Games Inc. (pub: Slitherine Ltd.)",
+    "reference": "You draw multi-step battle plans as arrows on a real-geography map; divisions then execute them over a month of simulated fighting.",
+    "angle": "Both players draw arrow plans simultaneously, then watch them resolve: a mobile duel of plan-drawing and reading the counter-plan.",
+    "tags": [
+      "Programming / logic",
+      "Indirect control",
+      "Timeline / initiative"
+    ],
+    "signal": "10,581 Steam followers (23 Nov 2026); released 12 Oct 2026",
+    "steam": "https://store.steampowered.com/app/3743140/",
+    "app_id": 3743140,
+    "found_via": "Weekly scan",
+    "followers": 10581,
+    "followers_checked": "2026-11-23",
+    "prev_followers": null,
+    "prev_checked": null,
+    "starred": false,
+    "added": "2026-11-23",
+    "notion": "https://app.notion.com/p/421a0b481db481219339c76c2aa2e6d0"
+  },
+  {
+    "game": "Sovereign Tower",
+    "type": "Theme & art",
+    "status": "Released",
+    "release": "2026-08-06",
+    "publisher": [],
+    "developer": "WILD WITS GAMES (pub: Curve Games)",
+    "reference": "Round Table management RPG: rule a magical tower, recruit quirky knights, balance their egos on quests, and rewind time to rewrite fate.",
+    "angle": "Rival rulers seat knights at their Round Table and send them into tower-floor duels; knight egos shape who fights well together.",
+    "tags": [
+      "Premise",
+      "Setting"
+    ],
+    "signal": "18,728 Steam followers (23 Nov 2026); released 6 Aug 2026",
+    "steam": "https://store.steampowered.com/app/4113940/",
+    "app_id": 4113940,
+    "found_via": "Weekly scan",
+    "followers": 18728,
+    "followers_checked": "2026-11-23",
+    "prev_followers": null,
+    "prev_checked": null,
+    "starred": false,
+    "added": "2026-11-23",
+    "notion": "https://app.notion.com/p/421a0b481db481d0abeacad5f800c5c6"
+  },
+  {
+    "game": "Monarchs at Play",
+    "type": "PvP mechanic",
+    "status": "Demo",
+    "release": "2027",
+    "publisher": [],
+    "developer": "MixedMoonGames (self-published)",
+    "reference": "A full 4X match compressed into about an hour: place buildings to chain adjacency bonuses, then trade with or conquer rivals for Glory.",
+    "angle": "Ten-minute 4X duel: each player chains adjacency buildings on a shared map, then trades or attacks for the Glory lead.",
+    "tags": [
+      "Adjacency",
+      "Grid placement",
+      "Economy / tempo",
+      "Ships PvP"
+    ],
+    "signal": "647 Steam followers (23 Nov 2026); public Steam demo; planned Q1 2027; solo or multiplayer",
+    "steam": "https://store.steampowered.com/app/4179890/",
+    "app_id": 4179890,
+    "found_via": "Weekly scan",
+    "followers": 647,
+    "followers_checked": "2026-11-23",
+    "prev_followers": null,
+    "prev_checked": null,
+    "starred": false,
+    "added": "2026-11-23",
+    "notion": "https://app.notion.com/p/421a0b481db481e6b521ebbf064e7df6"
+  },
+  {
+    "game": "Might & Mushroom",
+    "type": "PvP mechanic",
+    "status": "Demo",
+    "release": "TBA",
+    "publisher": [],
+    "developer": "GooloolooGames (pub: Erabit)",
+    "reference": "Deckbuilding auto battler where you draft your own shop pool, so what can appear for purchase is part of your build; optional PvP.",
+    "angle": "Async PvP auto battler where each player curates the shop they roll from; reading a rival's pool becomes counter-drafting.",
+    "tags": [
+      "Drafting",
+      "Economy / tempo",
+      "Ships PvP"
+    ],
+    "signal": "474 Steam followers (23 Nov 2026); public Steam demo",
+    "steam": "https://store.steampowered.com/app/4231860/",
+    "app_id": 4231860,
+    "found_via": "Weekly scan",
+    "followers": 474,
+    "followers_checked": "2026-11-23",
+    "prev_followers": null,
+    "prev_checked": null,
+    "starred": false,
+    "added": "2026-11-23",
+    "notion": "https://app.notion.com/p/421a0b481db48193958ae9032d3e5d9c"
+  },
+  {
+    "game": "Castle Away",
+    "type": "Layout + mechanic",
+    "status": "Demo",
+    "release": "2027",
+    "publisher": [
+      "WhisperGames"
+    ],
+    "developer": "René Slump, Sim Kaart, Matthijs Koster (pub: Renegade Games, WhisperGames)",
+    "reference": "Build and upgrade a floating castle on a grid of rooms; adjacency synergies between rooms power each run's fights against demon bosses.",
+    "angle": "Each player grows a floating castle grid; adjacency combos fire automatically at the rival castle in short duels.",
+    "tags": [
+      "Grid placement",
+      "Adjacency",
+      "Attack / defend"
+    ],
+    "signal": "595 Steam followers (23 Nov 2026); public Steam demo",
+    "steam": "https://store.steampowered.com/app/4362480/",
+    "app_id": 4362480,
+    "found_via": "Weekly scan",
+    "followers": 595,
+    "followers_checked": "2026-11-23",
+    "prev_followers": null,
+    "prev_checked": null,
+    "starred": false,
+    "added": "2026-11-23",
+    "notion": "https://app.notion.com/p/421a0b481db48131b918d98d78c491be"
+  },
+  {
+    "game": "Ironfront Express",
+    "type": "Layout + mechanic",
+    "status": "Demo",
+    "release": "2027-01-14",
+    "publisher": [],
+    "developer": "Chemical Burn (pub: MONSTER THEATER)",
+    "reference": "Roguelite lane defense where your base is an armed rail train you extend car by car against machine waves on the track.",
+    "angle": "Rival trains run parallel lanes; players add and arm cars between waves, and the first train stripped of cars loses.",
+    "tags": [
+      "Lane push",
+      "Moving base",
+      "Attack / defend"
+    ],
+    "signal": "1,053 Steam followers (23 Nov 2026); public Steam demo",
+    "steam": "https://store.steampowered.com/app/4548190/",
+    "app_id": 4548190,
+    "found_via": "Weekly scan",
+    "followers": 1053,
+    "followers_checked": "2026-11-23",
+    "prev_followers": null,
+    "prev_checked": null,
+    "starred": false,
+    "added": "2026-11-23",
+    "notion": "https://app.notion.com/p/421a0b481db481778fe6e49742ac0769"
+  },
+  {
+    "game": "Titan Hunters",
+    "type": "Visual & layout",
+    "status": "Upcoming",
+    "release": "TBA",
+    "publisher": [
+      "Polden Publishing"
+    ],
+    "developer": "Playhero, solarsit.games",
+    "reference": "Co-op physics defence from castle walls: cannons and ballistas blast giant Titans apart piece by piece while players repair and upgrade the walls.",
+    "angle": "Each player's wall faces a giant Titan steered by the rival; shoot off limbs to slow it before it reaches your gate.",
+    "tags": [
+      "Attack / defend",
+      "Physics"
+    ],
+    "signal": "2,909 Steam followers (23 Nov 2026)",
+    "steam": "https://store.steampowered.com/app/4564150/",
+    "app_id": 4564150,
+    "found_via": "Weekly scan",
+    "followers": 2909,
+    "followers_checked": "2026-11-23",
+    "prev_followers": null,
+    "prev_checked": null,
+    "starred": false,
+    "added": "2026-11-23",
+    "notion": "https://app.notion.com/p/421a0b481db4811db9bae7223aff3859"
+  },
+  {
+    "game": "BELTFED",
+    "type": "PvP mechanic",
+    "status": "Upcoming",
+    "release": "2027",
+    "publisher": [
+      "Hooded Horse"
+    ],
+    "developer": "Hello World Studios",
+    "reference": "Roguelike factory defense: conveyor production lines manufacture the ammo that feeds your turrets, so defence strength equals logistics throughput against bug swarms.",
+    "angle": "Players route short belts on a small grid to feed turrets; supply versus guns is the tempo call against rival-sent waves.",
+    "tags": [
+      "Economy / tempo",
+      "Grid placement",
+      "Attack / defend"
+    ],
+    "signal": "13,701 Steam followers (23 Nov 2026); in Strategy, Tower Defense and Base Building most-wishlisted lists",
+    "steam": "https://store.steampowered.com/app/4879420/",
+    "app_id": 4879420,
+    "found_via": "Weekly scan",
+    "followers": 13701,
+    "followers_checked": "2026-11-23",
+    "prev_followers": null,
+    "prev_checked": null,
+    "starred": false,
+    "added": "2026-11-23",
+    "notion": "https://app.notion.com/p/421a0b481db481d19773cdace5cb967c"
+  },
+  {
+    "game": "Kingdoms Assemble",
+    "type": "Layout + mechanic",
+    "status": "Demo",
+    "release": "2027",
+    "publisher": [],
+    "developer": "FrontierCraft (self-published)",
+    "reference": "Buy and arrange land tiles into a kingdom; in async PvP both kingdoms merge into one battlefield and auto-fight, so your layout is your army.",
+    "angle": "Async PvP city-vs-city: build a compact tile kingdom, then watch it merge with a rival's into one auto-battle arena.",
+    "tags": [
+      "Grid placement",
+      "Adjacency",
+      "Attack / defend",
+      "Ships PvP"
+    ],
+    "signal": "913 Steam followers (30 Nov 2026); public demo; planned Q1 2027.",
+    "steam": "https://store.steampowered.com/app/4831140/",
+    "app_id": 4831140,
+    "found_via": "Weekly scan",
+    "followers": 913,
+    "followers_checked": "2026-11-30",
+    "prev_followers": null,
+    "prev_checked": null,
+    "starred": false,
+    "added": "2026-11-30",
+    "notion": "https://app.notion.com/p/428a0b481db481b5840bd9d3a5505d27"
+  },
+  {
+    "game": "Choo Choo Defenders",
+    "type": "Visual & layout",
+    "status": "Demo",
+    "release": "2027",
+    "publisher": [],
+    "developer": "Tiny Find (publisher: IndieArk)",
+    "reference": "Rail tower defense where you lay the track yourself through monster land, then a weaponised train drafted from a card deck runs it.",
+    "angle": "Players draw rail routes across a shared map, then armed trains race and clash; route-drawing is a touch-native deploy.",
+    "tags": [
+      "Moving base",
+      "Drafting"
+    ],
+    "signal": "506 Steam followers (30 Nov 2026); demo since 2026-05-19; planned Q2 2027.",
+    "steam": "https://store.steampowered.com/app/4065790/",
+    "app_id": 4065790,
+    "found_via": "Weekly scan",
+    "followers": 506,
+    "followers_checked": "2026-11-30",
+    "prev_followers": null,
+    "prev_checked": null,
+    "starred": false,
+    "added": "2026-11-30",
+    "notion": "https://app.notion.com/p/428a0b481db481e28a96eda9116bd975"
+  },
+  {
+    "game": "Weapons Arena",
+    "type": "PvP mechanic",
+    "status": "Demo",
+    "release": "TBA",
+    "publisher": [],
+    "developer": "MinixGameStudio (publisher: Edigger)",
+    "reference": "Turn-based top-down shooter where every shot also moves the shooter by recoil; you chain shots to dodge and reposition.",
+    "angle": "Simultaneous-turn duel: each shot pushes your hero, so aiming doubles as movement; readable one-tap turns for mobile PvP arenas.",
+    "tags": [
+      "Positioning / shove",
+      "Physics"
+    ],
+    "signal": "392 Steam followers (30 Nov 2026); public demo.",
+    "steam": "https://store.steampowered.com/app/3169910/",
+    "app_id": 3169910,
+    "found_via": "Weekly scan",
+    "followers": 392,
+    "followers_checked": "2026-11-30",
+    "prev_followers": null,
+    "prev_checked": null,
+    "starred": false,
+    "added": "2026-11-30",
+    "notion": "https://app.notion.com/p/428a0b481db481fa9ce8c4e9b6a11a4d"
+  },
+  {
+    "game": "Rogue Carrier",
+    "type": "Layout + mechanic",
+    "status": "Upcoming",
+    "release": "TBA",
+    "publisher": [
+      "Hooded Horse"
+    ],
+    "developer": "Wild Fields",
+    "reference": "Colony builder on a seagoing ship: limited deck space, adjacency bonuses, and weight balance, where a lopsided build capsizes more easily under monster attacks.",
+    "angle": "Ship-vs-ship battler: pack buildings and guns onto your deck; heavy one-sided builds hit hard but risk capsizing under fire.",
+    "tags": [
+      "Moving base",
+      "Grid placement",
+      "Adjacency",
+      "Physics",
+      "Attack / defend"
+    ],
+    "signal": "6,946 Steam followers (30 Nov 2026); single-player.",
+    "steam": "https://store.steampowered.com/app/3714000/",
+    "app_id": 3714000,
+    "found_via": "Weekly scan",
+    "followers": 6946,
+    "followers_checked": "2026-11-30",
+    "prev_followers": null,
+    "prev_checked": null,
+    "starred": false,
+    "added": "2026-11-30",
+    "notion": "https://app.notion.com/p/428a0b481db4812d8e84e0b3f8ccf3a0"
+  },
+  {
+    "game": "Mirrorbane",
+    "type": "PvP mechanic",
+    "status": "Demo",
+    "release": "2026-11-26",
+    "publisher": [],
+    "developer": "Dekovir Ltd (self-published)",
+    "reference": "Up to five heroes' cards merge into one shared deck; formation rotates every round, and PvP opens with a real-time auction for heroes.",
+    "angle": "Live hero auction as the PvP draft, then a short card battle where rotating formation positions decide who gets hit.",
+    "tags": [
+      "Drafting",
+      "Positioning / shove",
+      "Economy / tempo",
+      "Ships PvP"
+    ],
+    "signal": "842 Steam followers (30 Nov 2026); demo live; Early Access planned 26 Nov 2026, not yet available.",
+    "steam": "https://store.steampowered.com/app/4679490/",
+    "app_id": 4679490,
+    "found_via": "Weekly scan",
+    "followers": 842,
+    "followers_checked": "2026-11-30",
+    "prev_followers": null,
+    "prev_checked": null,
+    "starred": false,
+    "added": "2026-11-30",
+    "notion": "https://app.notion.com/p/428a0b481db4811c80dac47043f201a5"
+  },
+  {
+    "game": "RPG Chess",
+    "type": "PvP mechanic",
+    "status": "Early Access",
+    "release": "2026-10-27",
+    "publisher": [],
+    "developer": "Oskar Aleksander Melbye (self-published)",
+    "reference": "Chess where every capture becomes a 1v1 duel: both queue two commands, damage persists all game, and elemental matchups decide contested squares.",
+    "angle": "Board-control PvP where contested tiles resolve as quick simultaneous mini-duels; wounded pieces carry damage, adding a second decision layer.",
+    "tags": [
+      "Grid placement",
+      "Timeline / initiative",
+      "Ships PvP"
+    ],
+    "signal": "352 Steam followers (30 Nov 2026); 19 reviews, 94% positive.",
+    "steam": "https://store.steampowered.com/app/3383450/",
+    "app_id": 3383450,
+    "found_via": "Weekly scan",
+    "followers": 352,
+    "followers_checked": "2026-11-30",
+    "prev_followers": null,
+    "prev_checked": null,
+    "starred": false,
+    "added": "2026-11-30",
+    "notion": "https://app.notion.com/p/428a0b481db481e1b398d96f33d07e9d"
+  },
+  {
+    "game": "The Last General",
+    "type": "PvP mechanic",
+    "status": "Upcoming",
+    "release": "2027",
+    "publisher": [],
+    "developer": "Wakety (self-published)",
+    "reference": "Large-scale modern war RTS commanded by hand-drawing frontlines and arrows on the map, which the AI executes; direct unit control is optional.",
+    "angle": "Touch-native war PvP: players sketch fronts and attack arrows, troops auto-execute, and a short resolution phase plays out.",
+    "tags": [
+      "Indirect control",
+      "Attack / defend",
+      "Ships PvP"
+    ],
+    "signal": "15,482 Steam followers (30 Nov 2026); free-to-play; PvP and co-op.",
+    "steam": "https://store.steampowered.com/app/2566700/",
+    "app_id": 2566700,
+    "found_via": "Weekly scan",
+    "followers": 15482,
+    "followers_checked": "2026-11-30",
+    "prev_followers": null,
+    "prev_checked": null,
+    "starred": false,
+    "added": "2026-11-30",
+    "notion": "https://app.notion.com/p/428a0b481db4819aa1a4faa83060e641"
+  }
+]
