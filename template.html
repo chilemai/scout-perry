@@ -9,7 +9,7 @@
 :root {
   --bg: #f6f5f2; --surface: #ffffff; --ink: #1c1c1e; --muted: #6a6a70; --line: #e4e2dc;
   --accent: #2d5be3; --shadow: 0 1px 2px rgba(0,0,0,.05), 0 4px 16px rgba(0,0,0,.05);
-  --layout: #cf3f73; --mechanic: #2a6bd6; --both: #7a4ed3; --theme: #d2701f;
+  --layout: #cf3f73; --mechanic: #2a6bd6; --both: #7a4ed3; --theme: #d2701f; --review: #0f7f86;
   --hot: #e0453f; --big: #23905a; --mid: #a57c00; --small: #7d7d84;
   --radius: 12px;
   color-scheme: light;
@@ -18,7 +18,7 @@
   :root:not([data-theme="light"]) {
     --bg: #111214; --surface: #1a1b1e; --ink: #ececee; --muted: #9b9ba3; --line: #2b2c31;
     --accent: #86a2ff; --shadow: 0 1px 2px rgba(0,0,0,.4);
-    --layout: #f06b9a; --mechanic: #6a9cff; --both: #a98bff; --theme: #f09a4f;
+    --layout: #f06b9a; --mechanic: #6a9cff; --both: #a98bff; --theme: #f09a4f; --review: #4fc3c9;
     --hot: #ff6b63; --big: #4cc485; --mid: #e0b43a; --small: #9b9ba3;
     color-scheme: dark;
   }
@@ -26,7 +26,7 @@
 :root[data-theme="dark"] {
   --bg: #111214; --surface: #1a1b1e; --ink: #ececee; --muted: #9b9ba3; --line: #2b2c31;
   --accent: #86a2ff; --shadow: 0 1px 2px rgba(0,0,0,.4);
-  --layout: #f06b9a; --mechanic: #6a9cff; --both: #a98bff; --theme: #f09a4f;
+  --layout: #f06b9a; --mechanic: #6a9cff; --both: #a98bff; --theme: #f09a4f; --review: #4fc3c9;
   --hot: #ff6b63; --big: #4cc485; --mid: #e0b43a; --small: #9b9ba3;
   color-scheme: dark;
 }
@@ -196,7 +196,7 @@ td .tags { margin-top: 6px; }
   <div class="wrap">
     <div class="title-row">
       <h1>PvP Reference Feed</h1>
-      <a class="notion" id="notionLink" href="#" target="_blank" rel="noopener">Edit in Notion ↗</a>
+      <a class="notion" id="notionLink" href="#" target="_blank" rel="noopener">Edit data ↗</a>
     </div>
     <p class="sub" id="sub"></p>
     <nav class="tabs" role="tablist">
@@ -250,7 +250,7 @@ td .tags { margin-top: 6px; }
   <section id="panel-how" role="tabpanel" aria-labelledby="tab-how" hidden>
     <div class="prose">
       <h2>How it works</h2>
-      <p class="lede">Steam games worth borrowing from for mobile PvP battle games. Notion is the source of truth; this page is a read-only view of it.</p>
+      <p class="lede">Steam games worth borrowing from for mobile PvP battle games. The <code>data.json</code> file in this page’s GitHub repo is the source of truth; the Monday scan writes to it and this page is a read-only view of it.</p>
       <p class="note" id="sourceNote" hidden></p>
 
       <h3>What qualifies</h3>
@@ -263,27 +263,28 @@ td .tags { margin-top: 6px; }
         <dd>Has both: a new layout and a PvP mechanic worth borrowing.</dd>
         <dt><span class="type-dot" style="--c:var(--theme)"></span>Theme &amp; art</dt>
         <dd>A breakout indie that isn't PvP material itself, but has a setting, premise or art style that could wrap a mobile battle game.</dd>
+        <dt><span class="type-dot" style="--c:var(--review)"></span>To review</dt>
+        <dd>Added by the scan with no AI review: it passed the list and number checks only. Its text is the game’s own Steam description. A person still has to judge it and set the type. <span class="muted">Only appears when the scan runs without an AI key.</span></dd>
       </dl>
       <ul>
         <li>Layout and mechanic finds must name something specifically new. Skipped: genre-standard games, pure narrative, atmosphere-only horror, precision real-time input that won't simplify for touch, and sequels that inherit their core unchanged.</li>
-        <li>Theme &amp; art finds need one verified number (≥10K Steam followers, ≥250K units sold, or ≥10K all-time peak players), a breakout in the last ~12 months, and an ad-safe theme.</li>
+        <li>Theme &amp; art finds need ≥10K Steam followers, a breakout in the last ~12 months, and an ad-safe theme. <span class="muted">The scan can only read followers; units sold and peak players are not checked.</span></li>
         <li>Novelty is judged against the whole library, not against any single game. Numbers that can't be verified are left out.</li>
       </ul>
 
       <h3>Where finds come from</h3>
       <ul>
         <li>Steam's most-wishlisted lists for 11 battle-relevant tags: Strategy, Auto Battler, Tower Defense, Roguelike Deckbuilder, RTS, Card Battler, Turn-Based Tactics, Base Building, Party Game, Action Roguelike, Board Game.</li>
-        <li>A watchlist of 25 indie publishers (Hooded Horse, Raw Fury, Devolver Digital, Klei, Polden and others): new releases, announcements and demos.</li>
+        <li>A watchlist of indie publishers (Hooded Horse, Raw Fury, Devolver Digital, Klei, Polden; more can be added in <code>scan.py</code>): their newest games on Steam.</li>
         <li>Indie-wide Steam lists for Theme &amp; art: trending new releases, top sellers, most wishlisted and upcoming.</li>
-        <li>GameDiscoverCo, SteamDB's upcoming releases, and the monthly Rogueliker and Turn Based Lovers roundups.</li>
-        <li>Each candidate is checked against its Steam data (release, publisher, demo, platforms), follower count and reviews.</li>
+        <li>Each candidate is checked against its Steam data (release, publisher, demo), follower count and reviews. With an AI key set, Claude then applies the rules above and writes the reference and angle.</li>
       </ul>
 
       <h3>Found via</h3>
       <dl class="defs">
         <dt>Back-catalogue sweep</dt><dd>Seeding pass on 28 Sep 2026: games released 90+ days before being added.</dd>
         <dt>Trend sweep</dt><dd>Seeding pass on 28 Sep 2026: unreleased, or released within the last 90 days.</dd>
-        <dt>Weekly scan</dt><dd>Added by the Monday scan.</dd>
+        <dt>Weekly scan</dt><dd>Added by the Monday scan. Up to 30 Nov 2026 these came from the original feed’s scan; later ones come from this repo’s <code>scan.py</code>.</dd>
       </dl>
 
       <h3>Traction</h3>
@@ -295,12 +296,8 @@ td .tags { margin-top: 6px; }
 
       <h3>Cadence</h3>
       <dl class="defs">
-        <dt>Mon 02:00 UTC<br><span class="muted">09:00 Vietnam</span></dt>
-        <dd>Weekly scan: adds up to 10 layout/mechanic and 5 Theme &amp; art finds, updates status changes (demo live, released, date slipped), takes follower readings, and posts a Slack digest.</dd>
         <dt>Mon 05:00 UTC<br><span class="muted">12:00 Vietnam</span></dt>
-        <dd>This page rebuilds: new trailer loops in This week, refreshed Library.</dd>
-        <dt>Next Fest weeks</dt>
-        <dd>February, June and October: the scan prioritises the fest's top demos. Extra mid-week run on 22 Oct 2026 for the 19–26 Oct fest.</dd>
+        <dd>Weekly scan: adds up to 10 layout/mechanic and 5 Theme &amp; art finds, updates status changes (demo live, released, date slipped) and takes follower readings. Then this page rebuilds: new trailer loops in This week, refreshed Library.</dd>
       </dl>
       <p class="muted">The scan never deletes rows or rewrites a row's Reference and Mobile PvP angle. Only people set Starred.</p>
     </div>
@@ -313,7 +310,7 @@ td .tags { margin-top: 6px; }
   const D = JSON.parse(document.getElementById('feed-data').textContent);
   const rows = D.rows;
   rows.forEach(r => { if (r.type === 'Both') r.type = 'Layout + mechanic'; });  // old label
-  const TYPE_COLOR = { 'Visual & layout': 'var(--layout)', 'PvP mechanic': 'var(--mechanic)', 'Layout + mechanic': 'var(--both)', 'Theme & art': 'var(--theme)' };
+  const TYPE_COLOR = { 'Visual & layout': 'var(--layout)', 'PvP mechanic': 'var(--mechanic)', 'Layout + mechanic': 'var(--both)', 'Theme & art': 'var(--theme)', 'To review': 'var(--review)' };
   const TRACTION_ORDER = { Hot: 4, Big: 3, Mid: 2, Small: 1, Unknown: 0 };
   const $ = (id) => document.getElementById(id);
   const el = (tag, attrs = {}, ...kids) => {
@@ -338,16 +335,16 @@ td .tags { margin-top: 6px; }
   const allFeedRows = rows.filter(r => r.week || (FEED_SOURCES.includes(r.found_via) && r.added));
   allFeedRows.forEach(r => { if (!r.week) r.week = weekOf(r.added); });
   const feedRows = allFeedRows.filter(r => recentWeeks.has(r.week));
-  $('notionLink').href = D.notion;
+  const snapshot = D.source === 'snapshot';
+  if (snapshot) {  // no Notion: the data is data.json in this page's GitHub repo
+    const gh = location.hostname.match(/^([^.]+)\.github\.io$/), repo = location.pathname.split('/')[1];
+    if (gh && repo) { $('notionLink').href = `https://github.com/${gh[1]}/${repo}/blob/main/data.json`; $('notionLink').textContent = 'Edit data ↗'; }
+    else $('notionLink').style.display = 'none';
+  } else $('notionLink').href = D.notion;
   $('feedCount').textContent = feedRows.length;
   $('libCount').textContent = rows.length;
   const longDate = (iso) => new Date(iso.length === 10 ? iso + 'T00:00:00Z' : iso.replace('Z', ':00Z')).toLocaleDateString(undefined, { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC' });
-  const snapshot = D.source === 'snapshot';
-  $('sub').textContent = `${snapshot ? 'Notion snapshot from ' + longDate(D.asOf) : 'Updated ' + longDate(D.built)} · new additions from the last ${Math.round(D.feedDays / 7)} weeks · ${rows.length} games in the library`;
-  if (snapshot) {
-    $('sourceNote').hidden = false;
-    $('sourceNote').textContent = `This page is currently built from a Notion snapshot taken on ${longDate(D.asOf)}. New scan finds land in Notion first and show up here when the snapshot is refreshed.`;
-  }
+  $('sub').textContent = `${'Updated ' + longDate(D.built)} · new additions from the last ${Math.round(D.feedDays / 7)} weeks · ${rows.length} games in the library`;
 
   // tabs
   const tabs = { feed: $('tab-feed'), library: $('tab-library'), how: $('tab-how') };
@@ -394,8 +391,7 @@ td .tags { margin-top: 6px; }
     );
   };
   const links = (r) => el('span', { class: 'links' },
-    r.steam ? el('a', { href: r.steam, target: '_blank', rel: 'noopener', text: 'Steam ↗' }) : null,
-    r.notion ? el('a', { href: r.notion, target: '_blank', rel: 'noopener', text: 'Notion ↗' }) : null);
+    r.steam ? el('a', { href: r.steam, target: '_blank', rel: 'noopener', text: 'Steam ↗' }) : null);
   const card = (r) => {
     const c = TYPE_COLOR[r.type] || 'var(--accent)';
     let media;
