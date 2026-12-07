@@ -4497,7 +4497,7 @@
     "game": "Monarchs at Play",
     "type": "PvP mechanic",
     "status": "Demo",
-    "release": "2027",
+    "release": "2027-01-25",
     "publisher": [],
     "developer": "MixedMoonGames (self-published)",
     "reference": "A full 4X match compressed into about an hour: place buildings to chain adjacency bonuses, then trade with or conquer rivals for Glory.",
@@ -4982,6 +4982,238 @@
     "scan_lists": [
       "Indie trending new releases",
       "Indie top sellers"
+    ]
+  },
+  {
+    "game": "Unrecord",
+    "type": "To review",
+    "status": "Upcoming",
+    "release": "TBA",
+    "publisher": [
+      "Drama Studios"
+    ],
+    "developer": "Drama Studios",
+    "reference": "Unrecord is a single-player FPS that tells the story of a tactical police officer from the perspective of his body camera. As you work to solve a complex case, you'll need to use your tactical and detective skills to succeed.",
+    "angle": "",
+    "tags": [],
+    "signal": "139,576 followers (7 Dec 2026)",
+    "steam": "https://store.steampowered.com/app/2381520/",
+    "app_id": 2381520,
+    "found_via": "Weekly scan",
+    "followers": 139576,
+    "followers_checked": "2026-12-07",
+    "prev_followers": null,
+    "prev_checked": null,
+    "starred": false,
+    "added": "2026-12-07",
+    "notion": null,
+    "scan_pool": "indie",
+    "scan_lists": [
+      "Indie most wishlisted"
+    ]
+  },
+  {
+    "game": "Chronicles: Medieval",
+    "type": "To review",
+    "status": "Upcoming",
+    "release": "2027",
+    "publisher": [
+      "Raw Power Games"
+    ],
+    "developer": "Raw Power Games",
+    "reference": "Step into a vast, dynamic medieval sandbox set in the age of the Hundred Years' War. Explore a brutal but beautiful, historically grounded Europe, command armies in massive battles, leave a mark the chroniclers can't ignore as you make your name one fight at a time. What story will you write?",
+    "angle": "",
+    "tags": [],
+    "signal": "84,734 followers (7 Dec 2026)",
+    "steam": "https://store.steampowered.com/app/2231020/",
+    "app_id": 2231020,
+    "found_via": "Weekly scan",
+    "followers": 84734,
+    "followers_checked": "2026-12-07",
+    "prev_followers": null,
+    "prev_checked": null,
+    "starred": false,
+    "added": "2026-12-07",
+    "notion": null,
+    "scan_pool": "battle",
+    "scan_lists": [
+      "Most wishlisted: Strategy",
+      "Most wishlisted: Base Building"
+    ]
+  },
+  {
+    "game": "Warhammer 40,000: Dark Heresy",
+    "type": "To review",
+    "status": "Upcoming",
+    "release": "2027-01-28",
+    "publisher": [
+      "Owlcat Games"
+    ],
+    "developer": "Owlcat Games",
+    "reference": "Become an acolyte of the Inquisition in this grim dark, party-based, story-driven cRPG. Lead investigations, uncover grand conspiracies, master tactical combat, and wage a secret war against heresy. Make tough choices as a conduit of the God-Emperor’s will.",
+    "angle": "",
+    "tags": [],
+    "signal": "67,370 followers (7 Dec 2026)",
+    "steam": "https://store.steampowered.com/app/3710600/",
+    "app_id": 3710600,
+    "found_via": "Weekly scan",
+    "followers": 67370,
+    "followers_checked": "2026-12-07",
+    "prev_followers": null,
+    "prev_checked": null,
+    "starred": false,
+    "added": "2026-12-07",
+    "notion": null,
+    "scan_pool": "battle",
+    "scan_lists": [
+      "Most wishlisted: Strategy"
+    ]
+  },
+  {
+    "game": "Dust Front RTS",
+    "type": "To review",
+    "status": "Upcoming",
+    "release": "TBA",
+    "publisher": [
+      "rtsDimon"
+    ],
+    "developer": "rtsDimon",
+    "reference": "Dust Front is a classic RTS with grand strategy elements and a non-linear campaign. Lead strategic maneuvers, overwhelm your enemies with cannon fodder, or stomp them into the stone age with carpet bombing on the lifeless fields of Dust Front.",
+    "angle": "",
+    "tags": [],
+    "signal": "56,937 followers (7 Dec 2026)",
+    "steam": "https://store.steampowered.com/app/2610770/",
+    "app_id": 2610770,
+    "found_via": "Weekly scan",
+    "followers": 56937,
+    "followers_checked": "2026-12-07",
+    "prev_followers": null,
+    "prev_checked": null,
+    "starred": false,
+    "added": "2026-12-07",
+    "notion": null,
+    "scan_pool": "battle",
+    "scan_lists": [
+      "Most wishlisted: Strategy",
+      "Most wishlisted: RTS",
+      "Most wishlisted: Base Building",
+      "Indie most wishlisted"
+    ]
+  },
+  {
+    "game": "Griftlands",
+    "type": "To review",
+    "status": "Released",
+    "release": "2021-06-01",
+    "publisher": [
+      "Klei Entertainment"
+    ],
+    "developer": "Klei Entertainment",
+    "reference": "Griftlands is a deck-building roguelite where you negotiate, fight, steal or otherwise persuade others to get your way. Every decision is important, be it the jobs you take, the friends you make, or the cards you collect.",
+    "angle": "",
+    "tags": [],
+    "signal": "56,457 followers (7 Dec 2026)",
+    "steam": "https://store.steampowered.com/app/601840/",
+    "app_id": 601840,
+    "found_via": "Weekly scan",
+    "followers": 56457,
+    "followers_checked": "2026-12-07",
+    "prev_followers": null,
+    "prev_checked": null,
+    "starred": false,
+    "added": "2026-12-07",
+    "notion": null,
+    "scan_pool": "battle",
+    "scan_lists": [
+      "Publisher watchlist: Klei Entertainment"
+    ]
+  },
+  {
+    "game": "Rotwood",
+    "type": "To review",
+    "status": "Released",
+    "release": "2026-03-03",
+    "publisher": [
+      "Klei Entertainment"
+    ],
+    "developer": "Klei Entertainment",
+    "reference": "The world has been thrown into chaos, and it's up to you and your friends to battle the corrupted beasts of the Rotwood. Upgrade your gear, choose your preferred weapon, and hone your skills to defend your safe haven.",
+    "angle": "",
+    "tags": [],
+    "signal": "46,716 followers (7 Dec 2026)",
+    "steam": "https://store.steampowered.com/app/2015270/",
+    "app_id": 2015270,
+    "found_via": "Weekly scan",
+    "followers": 46716,
+    "followers_checked": "2026-12-07",
+    "prev_followers": null,
+    "prev_checked": null,
+    "starred": false,
+    "added": "2026-12-07",
+    "notion": null,
+    "scan_pool": "battle",
+    "scan_lists": [
+      "Publisher watchlist: Klei Entertainment"
+    ]
+  },
+  {
+    "game": "Stronghold 4",
+    "type": "To review",
+    "status": "Demo",
+    "release": "2027-04-20",
+    "publisher": [
+      "Firefly Studios"
+    ],
+    "developer": "Firefly Studios",
+    "reference": "Wood needed! Return to the green roots of Stronghold in this narrative prequel to the original 'castle sim'. Immerse yourself in a cinematic campaign, hone your siegecraft with new mechanics in skirmish mode and customise your castles with a wide selection of castle pieces and cosmetics.",
+    "angle": "",
+    "tags": [],
+    "signal": "43,517 followers (7 Dec 2026); public demo",
+    "steam": "https://store.steampowered.com/app/2153760/",
+    "app_id": 2153760,
+    "found_via": "Weekly scan",
+    "followers": 43517,
+    "followers_checked": "2026-12-07",
+    "prev_followers": null,
+    "prev_checked": null,
+    "starred": false,
+    "added": "2026-12-07",
+    "notion": null,
+    "scan_pool": "battle",
+    "scan_lists": [
+      "Most wishlisted: Strategy",
+      "Most wishlisted: Tower Defense",
+      "Most wishlisted: RTS",
+      "Most wishlisted: Base Building"
+    ]
+  },
+  {
+    "game": "Streets of Rogue 2",
+    "type": "To review",
+    "status": "Upcoming",
+    "release": "TBA",
+    "publisher": [
+      "tinyBuild"
+    ],
+    "developer": "Matt Dabrowski",
+    "reference": "Streets of Rogue 2 is a crazy, immersive RPG sandbox set in a vast randomly generated open world where freedom and fun are dialed up to 11. Fight, sneak, hack, farm, build, steal, or talk your way to power as you try to topple a corrupt president in countless possible ways – solo or with friends.",
+    "angle": "",
+    "tags": [],
+    "signal": "36,951 followers (7 Dec 2026)",
+    "steam": "https://store.steampowered.com/app/2165810/",
+    "app_id": 2165810,
+    "found_via": "Weekly scan",
+    "followers": 36951,
+    "followers_checked": "2026-12-07",
+    "prev_followers": null,
+    "prev_checked": null,
+    "starred": false,
+    "added": "2026-12-07",
+    "notion": null,
+    "scan_pool": "battle",
+    "scan_lists": [
+      "Most wishlisted: Base Building",
+      "Most wishlisted: Action Roguelike"
     ]
   }
 ]
