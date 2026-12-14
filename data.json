@@ -3207,7 +3207,7 @@
   {
     "game": "Auto Immune",
     "type": "PvP mechanic",
-    "status": "Demo",
+    "status": "Early Access",
     "release": "2026-12-07",
     "publisher": [
       "Distant Signal Games"
@@ -4259,7 +4259,7 @@
     "game": "Lines of Battle",
     "type": "PvP mechanic",
     "status": "Upcoming",
-    "release": "TBA",
+    "release": "2027-03-30",
     "publisher": [
       "GamerSky Games"
     ],
@@ -5214,6 +5214,373 @@
     "scan_lists": [
       "Most wishlisted: Base Building",
       "Most wishlisted: Action Roguelike"
+    ]
+  },
+  {
+    "game": "Palworld",
+    "type": "To review",
+    "status": "Released",
+    "release": "2026-07-09",
+    "publisher": [
+      "Pocketpair"
+    ],
+    "developer": "Pocketpair",
+    "reference": "Fight, farm, build and work alongside mysterious creatures called \"Pals\" in this completely new multiplayer, open world survival and crafting game!",
+    "angle": "",
+    "tags": [],
+    "signal": "676,295 followers (14 Dec 2026)",
+    "steam": "https://store.steampowered.com/app/1623730/",
+    "app_id": 1623730,
+    "found_via": "Weekly scan",
+    "followers": 676295,
+    "followers_checked": "2026-12-14",
+    "prev_followers": null,
+    "prev_checked": null,
+    "starred": false,
+    "added": "2026-12-14",
+    "notion": null,
+    "scan_pool": "indie",
+    "scan_lists": [
+      "Indie trending new releases",
+      "Indie top sellers"
+    ]
+  },
+  {
+    "game": "Oxygen Not Included",
+    "type": "To review",
+    "status": "Released",
+    "release": "2019-07-30",
+    "publisher": [
+      "Klei Entertainment"
+    ],
+    "developer": "Klei Entertainment",
+    "reference": "Oxygen Not Included is a space-colony simulation game. Deep inside an alien space rock your industrious crew will need to master science, overcome strange new lifeforms, and harness incredible space tech to survive, and possibly, thrive.",
+    "angle": "",
+    "tags": [],
+    "signal": "421,464 followers (14 Dec 2026)",
+    "steam": "https://store.steampowered.com/app/457140/",
+    "app_id": 457140,
+    "found_via": "Weekly scan",
+    "followers": 421464,
+    "followers_checked": "2026-12-14",
+    "prev_followers": null,
+    "prev_checked": null,
+    "starred": false,
+    "added": "2026-12-14",
+    "notion": null,
+    "scan_pool": "battle",
+    "scan_lists": [
+      "Publisher watchlist: Klei Entertainment"
+    ]
+  },
+  {
+    "game": "NAKWON: LAST PARADISE",
+    "type": "To review",
+    "status": "Upcoming",
+    "release": "2027",
+    "publisher": [
+      "NEXON"
+    ],
+    "developer": "NEXON",
+    "reference": "NAKWON is a multiplayer zombie survival game set in urban South Korea. Venture into the city in the dead of night, and manage your shelter by day. Scavenge resources in a city crawling with the infected and hostile survivors. Survival is the only rule - trust no one, not even the living.",
+    "angle": "",
+    "tags": [],
+    "signal": "104,468 followers (14 Dec 2026)",
+    "steam": "https://store.steampowered.com/app/2582960/",
+    "app_id": 2582960,
+    "found_via": "Weekly scan",
+    "followers": 104468,
+    "followers_checked": "2026-12-14",
+    "prev_followers": null,
+    "prev_checked": null,
+    "starred": false,
+    "added": "2026-12-14",
+    "notion": null,
+    "scan_pool": "battle",
+    "scan_lists": [
+      "Most wishlisted: Strategy"
+    ]
+  },
+  {
+    "game": "Family Time",
+    "type": "To review",
+    "status": "Upcoming",
+    "release": "Q1 2027",
+    "publisher": [
+      "sgthale"
+    ],
+    "developer": "sgthale",
+    "reference": "Build a family of thousands of wolf children with your own wolf partner!",
+    "angle": "",
+    "tags": [],
+    "signal": "67,247 followers (14 Dec 2026)",
+    "steam": "https://store.steampowered.com/app/5072600/",
+    "app_id": 5072600,
+    "found_via": "Weekly scan",
+    "followers": 67247,
+    "followers_checked": "2026-12-14",
+    "prev_followers": null,
+    "prev_checked": null,
+    "starred": false,
+    "added": "2026-12-14",
+    "notion": null,
+    "scan_pool": "indie",
+    "scan_lists": [
+      "Indie most wishlisted"
+    ]
+  },
+  {
+    "game": "Railborn",
+    "type": "To review",
+    "status": "Upcoming",
+    "release": "2027",
+    "publisher": [
+      "Washbear Studio"
+    ],
+    "developer": "Washbear Studio",
+    "reference": "Railborn is a survival game where you build your train piece by piece. Navigate a world entangled by branching tracks. Find rare plants to cultivate on your farms. Upgrade your train - manage its power systems, direct resource flow, and distribute water. Designed for 1 to 4 players.",
+    "angle": "",
+    "tags": [],
+    "signal": "59,602 followers (14 Dec 2026)",
+    "steam": "https://store.steampowered.com/app/2340970/",
+    "app_id": 2340970,
+    "found_via": "Weekly scan",
+    "followers": 59602,
+    "followers_checked": "2026-12-14",
+    "prev_followers": null,
+    "prev_checked": null,
+    "starred": false,
+    "added": "2026-12-14",
+    "notion": null,
+    "scan_pool": "battle",
+    "scan_lists": [
+      "Most wishlisted: Base Building"
+    ]
+  },
+  {
+    "game": "ENDLESS Legend™ 2",
+    "type": "To review",
+    "status": "Released",
+    "release": "2026-09-17",
+    "publisher": [
+      "Hooded Horse"
+    ],
+    "developer": "AMPLITUDE Studios",
+    "reference": "Lead your people to victory on an ever-evolving world in this strategy game featuring asymmetric factions led by powerful heroes. Build your empire, wield political influence, and raise grand armies to wage war in a race to uncover dark secrets buried within the planet.",
+    "angle": "",
+    "tags": [],
+    "signal": "56,940 followers (14 Dec 2026)",
+    "steam": "https://store.steampowered.com/app/3407390/",
+    "app_id": 3407390,
+    "found_via": "Weekly scan",
+    "followers": 56940,
+    "followers_checked": "2026-12-14",
+    "prev_followers": null,
+    "prev_checked": null,
+    "starred": false,
+    "added": "2026-12-14",
+    "notion": null,
+    "scan_pool": "battle",
+    "scan_lists": [
+      "Publisher watchlist: Hooded Horse"
+    ]
+  },
+  {
+    "game": "Emberville",
+    "type": "To review",
+    "status": "Demo",
+    "release": "2027-01-07",
+    "publisher": [
+      "Cygnus Cross"
+    ],
+    "developer": "Cygnus Cross",
+    "reference": "Awaken with no memories inside the Vitromotus, a vast underground world created as a magical dungeon where death no longer lasts. Explore its depths, battle dangerous creatures, rescue survivors, and rebuild the ruined town of Emberville while uncovering the truth behind this prison.",
+    "angle": "",
+    "tags": [],
+    "signal": "51,860 followers (14 Dec 2026); public demo",
+    "steam": "https://store.steampowered.com/app/2295170/",
+    "app_id": 2295170,
+    "found_via": "Weekly scan",
+    "followers": 51860,
+    "followers_checked": "2026-12-14",
+    "prev_followers": null,
+    "prev_checked": null,
+    "starred": false,
+    "added": "2026-12-14",
+    "notion": null,
+    "scan_pool": "indie",
+    "scan_lists": [
+      "Indie most wishlisted"
+    ]
+  },
+  {
+    "game": "Persona 6",
+    "type": "To review",
+    "status": "Upcoming",
+    "release": "TBA",
+    "publisher": [
+      "SEGA"
+    ],
+    "developer": "ATLUS",
+    "reference": "The iconic RPG series returns! The highly anticipated next chapter delivers a bold, new standalone story blending heartfelt daily life and new characters with pulse-pounding, supernatural adventure. Whether it’s your first Persona game or you’ve been here since the beginning, this one’s for you.",
+    "angle": "",
+    "tags": [],
+    "signal": "40,572 followers (14 Dec 2026)",
+    "steam": "https://store.steampowered.com/app/2649560/",
+    "app_id": 2649560,
+    "found_via": "Weekly scan",
+    "followers": 40572,
+    "followers_checked": "2026-12-14",
+    "prev_followers": null,
+    "prev_checked": null,
+    "starred": false,
+    "added": "2026-12-14",
+    "notion": null,
+    "scan_pool": "battle",
+    "scan_lists": [
+      "Most wishlisted: Turn-Based Tactics"
+    ]
+  },
+  {
+    "game": "Blacksmith Master",
+    "type": "To review",
+    "status": "Released",
+    "release": "2026-11-19",
+    "publisher": [
+      "Hooded Horse"
+    ],
+    "developer": "Untitled Studio",
+    "reference": "Manage your own medieval smithy in Blacksmith Master and supervise the entire process from mining ores and gems to designing and selling finished products. Forge everything from weapons and armor to tools and cooking utensils to fund your craft and become the Blacksmith Master.",
+    "angle": "",
+    "tags": [],
+    "signal": "33,257 followers (14 Dec 2026)",
+    "steam": "https://store.steampowered.com/app/2292800/",
+    "app_id": 2292800,
+    "found_via": "Weekly scan",
+    "followers": 33257,
+    "followers_checked": "2026-12-14",
+    "prev_followers": null,
+    "prev_checked": null,
+    "starred": false,
+    "added": "2026-12-14",
+    "notion": null,
+    "scan_pool": "battle",
+    "scan_lists": [
+      "Publisher watchlist: Hooded Horse"
+    ]
+  },
+  {
+    "game": "Mark of the Ninja: Remastered",
+    "type": "To review",
+    "status": "Released",
+    "release": "2018-10-09",
+    "publisher": [
+      "Klei Entertainment"
+    ],
+    "developer": "Klei Entertainment",
+    "reference": "In Mark of the Ninja, you'll know what it is to truly be a ninja. You must be silent, agile and clever to outwit your opponents in a world of gorgeous scenery and flowing animation.",
+    "angle": "",
+    "tags": [],
+    "signal": "20,560 followers (14 Dec 2026)",
+    "steam": "https://store.steampowered.com/app/860950/",
+    "app_id": 860950,
+    "found_via": "Weekly scan",
+    "followers": 20560,
+    "followers_checked": "2026-12-14",
+    "prev_followers": null,
+    "prev_checked": null,
+    "starred": false,
+    "added": "2026-12-14",
+    "notion": null,
+    "scan_pool": "battle",
+    "scan_lists": [
+      "Publisher watchlist: Klei Entertainment"
+    ]
+  },
+  {
+    "game": "Warhammer 40,000: Boltgun 2",
+    "type": "To review",
+    "status": "Released",
+    "release": "2026-10-14",
+    "publisher": [
+      "Big Fan Games",
+      "Devolver Digital"
+    ],
+    "developer": "Auroch Digital",
+    "reference": "Obliterate heretics in the name of the Emperor in Warhammer 40,000: Boltgun 2! Play as Ultramarine Malum Caedo or Sister of Battle Nyra Veyrath in this sequel to retro FPS Warhammer 40,000: Boltgun with MORE enemies, MORE weapons, and NEW ways to purge!",
+    "angle": "",
+    "tags": [],
+    "signal": "19,490 followers (14 Dec 2026)",
+    "steam": "https://store.steampowered.com/app/3115160/",
+    "app_id": 3115160,
+    "found_via": "Weekly scan",
+    "followers": 19490,
+    "followers_checked": "2026-12-14",
+    "prev_followers": null,
+    "prev_checked": null,
+    "starred": false,
+    "added": "2026-12-14",
+    "notion": null,
+    "scan_pool": "battle",
+    "scan_lists": [
+      "Publisher watchlist: Devolver Digital"
+    ]
+  },
+  {
+    "game": "Ignite the Depths",
+    "type": "To review",
+    "status": "Upcoming",
+    "release": "2027",
+    "publisher": [
+      "Ytopia"
+    ],
+    "developer": "SK Studios",
+    "reference": "Ignite the Depths is an atmospheric dark-fantasy PvE dungeon crawler set within a sprawling, hand-crafted labyrinth. Descend into the darkness alone or unite with up to 4 players in a co-op adventure. Will you conquer the Abyss?",
+    "angle": "",
+    "tags": [],
+    "signal": "17,609 followers (14 Dec 2026)",
+    "steam": "https://store.steampowered.com/app/4910490/",
+    "app_id": 4910490,
+    "found_via": "Weekly scan",
+    "followers": 17609,
+    "followers_checked": "2026-12-14",
+    "prev_followers": null,
+    "prev_checked": null,
+    "starred": false,
+    "added": "2026-12-14",
+    "notion": null,
+    "scan_pool": "battle",
+    "scan_lists": [
+      "Most wishlisted: Action Roguelike"
+    ]
+  },
+  {
+    "game": "We Are So Cooked",
+    "type": "To review",
+    "status": "Upcoming",
+    "release": "Q1 2027",
+    "publisher": [
+      "1312 Interactive"
+    ],
+    "developer": "Dwarven Brothers",
+    "reference": "You and your friends are in trouble. Big trouble. You’ve accidentally killed someone, and now you have to get rid of the evidence. \"We Are So Cooked\" is a 1-4 player co-op physics-stealth game where the objective is simple: Get the body to the exit. The execution? That’s the hard part.",
+    "angle": "",
+    "tags": [],
+    "signal": "13,099 followers (14 Dec 2026)",
+    "steam": "https://store.steampowered.com/app/4258290/",
+    "app_id": 4258290,
+    "found_via": "Weekly scan",
+    "followers": 13099,
+    "followers_checked": "2026-12-14",
+    "prev_followers": null,
+    "prev_checked": null,
+    "starred": false,
+    "added": "2026-12-14",
+    "notion": null,
+    "scan_pool": "battle",
+    "scan_lists": [
+      "Most wishlisted: Party Game",
+      "Indie most wishlisted"
     ]
   }
 ]
