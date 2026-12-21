@@ -1594,7 +1594,7 @@
   {
     "game": "Glory On Pluto",
     "type": "Layout + mechanic",
-    "status": "Upcoming",
+    "status": "Demo",
     "release": "TBA",
     "publisher": [
       "Yogscast Games",
@@ -3515,7 +3515,7 @@
     "game": "Sail On",
     "type": "PvP mechanic",
     "status": "Demo",
-    "release": "2027-03",
+    "release": "2027-02-23",
     "publisher": [
       "Indiego"
     ],
@@ -5305,7 +5305,7 @@
     "game": "Family Time",
     "type": "To review",
     "status": "Upcoming",
-    "release": "Q1 2027",
+    "release": "2027-01-20",
     "publisher": [
       "sgthale"
     ],
@@ -5581,6 +5581,347 @@
     "scan_lists": [
       "Most wishlisted: Party Game",
       "Indie most wishlisted"
+    ]
+  },
+  {
+    "game": "Don't Starve Together",
+    "type": "To review",
+    "status": "Released",
+    "release": "2016-04-21",
+    "publisher": [
+      "Klei Entertainment"
+    ],
+    "developer": "Klei Entertainment",
+    "reference": "Fight, Farm, Build and Explore Together in the standalone multiplayer expansion to the uncompromising wilderness survival game, Don't Starve.",
+    "angle": "",
+    "tags": [],
+    "signal": "778,389 followers (21 Dec 2026)",
+    "steam": "https://store.steampowered.com/app/322330/",
+    "app_id": 322330,
+    "found_via": "Weekly scan",
+    "followers": 778389,
+    "followers_checked": "2026-12-21",
+    "prev_followers": null,
+    "prev_checked": null,
+    "starred": false,
+    "added": "2026-12-21",
+    "notion": null,
+    "scan_pool": "battle",
+    "scan_lists": [
+      "Publisher watchlist: Klei Entertainment"
+    ]
+  },
+  {
+    "game": "Enshrouded",
+    "type": "To review",
+    "status": "Released",
+    "release": "2026-10-15",
+    "publisher": [
+      "Keen Games GmbH"
+    ],
+    "developer": "Keen Games GmbH",
+    "reference": "Enshrouded is a solo and co-op survival action RPG where your freedom and creativity come first. Conquer the Shroud, a corrupting fog devouring the kingdom of Embervale: explore a handcrafted world full of secrets, forge your hero your way, and build anything, anywhere in a fully terraformable land.",
+    "angle": "",
+    "tags": [],
+    "signal": "416,495 followers (21 Dec 2026)",
+    "steam": "https://store.steampowered.com/app/1203620/",
+    "app_id": 1203620,
+    "found_via": "Weekly scan",
+    "followers": 416495,
+    "followers_checked": "2026-12-21",
+    "prev_followers": null,
+    "prev_checked": null,
+    "starred": false,
+    "added": "2026-12-21",
+    "notion": null,
+    "scan_pool": "indie",
+    "scan_lists": [
+      "Indie trending new releases",
+      "Indie top sellers"
+    ]
+  },
+  {
+    "game": "Slay the Spire 2",
+    "type": "To review",
+    "status": "Early Access",
+    "release": "2026-03-05",
+    "publisher": [
+      "Mega Crit"
+    ],
+    "developer": "Mega Crit",
+    "reference": "The iconic roguelike deckbuilder returns. Craft a unique deck, encounter bizarre creatures, and discover relics of immense power in Slay the Spire 2!",
+    "angle": "",
+    "tags": [],
+    "signal": "200,507 followers (21 Dec 2026)",
+    "steam": "https://store.steampowered.com/app/2868840/",
+    "app_id": 2868840,
+    "found_via": "Weekly scan",
+    "followers": 200507,
+    "followers_checked": "2026-12-21",
+    "prev_followers": null,
+    "prev_checked": null,
+    "starred": false,
+    "added": "2026-12-21",
+    "notion": null,
+    "scan_pool": "indie",
+    "scan_lists": [
+      "Indie trending new releases",
+      "Indie top sellers"
+    ]
+  },
+  {
+    "game": "Game of Thrones: War for Westeros",
+    "type": "To review",
+    "status": "Upcoming",
+    "release": "2027",
+    "publisher": [
+      "PlaySide"
+    ],
+    "developer": "PlaySide",
+    "reference": "Classic real-time strategy in the world of Westeros. Conquer the Seven Kingdoms solo, or dominate your enemies to claim the Iron Throne in multiplayer skirmish. Command the Great Houses, rally iconic heroes, and rewrite the fate of the realm.",
+    "angle": "",
+    "tags": [],
+    "signal": "33,212 followers (21 Dec 2026)",
+    "steam": "https://store.steampowered.com/app/2838950/",
+    "app_id": 2838950,
+    "found_via": "Weekly scan",
+    "followers": 33212,
+    "followers_checked": "2026-12-21",
+    "prev_followers": null,
+    "prev_checked": null,
+    "starred": false,
+    "added": "2026-12-21",
+    "notion": null,
+    "scan_pool": "battle",
+    "scan_lists": [
+      "Most wishlisted: Strategy",
+      "Most wishlisted: Tower Defense",
+      "Most wishlisted: RTS",
+      "Most wishlisted: Base Building"
+    ]
+  },
+  {
+    "game": "Hot Lava",
+    "type": "To review",
+    "status": "Released",
+    "release": "2019-09-19",
+    "publisher": [
+      "Klei Entertainment"
+    ],
+    "developer": "Klei Entertainment",
+    "reference": "The Floor is Hot Lava! Run, jump, climb, and surf across nostalgia-packed environments flooded with hot molten lava. Explore alone, or join your friends. And whatever you do, don’t touch the floor.",
+    "angle": "",
+    "tags": [],
+    "signal": "30,967 followers (21 Dec 2026)",
+    "steam": "https://store.steampowered.com/app/382560/",
+    "app_id": 382560,
+    "found_via": "Weekly scan",
+    "followers": 30967,
+    "followers_checked": "2026-12-21",
+    "prev_followers": null,
+    "prev_checked": null,
+    "starred": false,
+    "added": "2026-12-21",
+    "notion": null,
+    "scan_pool": "battle",
+    "scan_lists": [
+      "Publisher watchlist: Klei Entertainment"
+    ]
+  },
+  {
+    "game": "Deep Dish Dungeon",
+    "type": "To review",
+    "status": "Released",
+    "release": "2026-10-13",
+    "publisher": [
+      "Raw Fury"
+    ],
+    "developer": "Behold Studios",
+    "reference": "A survival exploration game where you navigate through a puzzly hand-crafted dungeon, with metroidvania and crafting elements. Unravel the enigmas of the dungeon’s depths solo or online co-op multiplayer.",
+    "angle": "",
+    "tags": [],
+    "signal": "30,477 followers (21 Dec 2026)",
+    "steam": "https://store.steampowered.com/app/2871520/",
+    "app_id": 2871520,
+    "found_via": "Weekly scan",
+    "followers": 30477,
+    "followers_checked": "2026-12-21",
+    "prev_followers": null,
+    "prev_checked": null,
+    "starred": false,
+    "added": "2026-12-21",
+    "notion": null,
+    "scan_pool": "battle",
+    "scan_lists": [
+      "Publisher watchlist: Raw Fury"
+    ]
+  },
+  {
+    "game": "Beyond These Stars",
+    "type": "To review",
+    "status": "Released",
+    "release": "2026-10-16",
+    "publisher": [
+      "Hooded Horse"
+    ],
+    "developer": "Balancing Monkey Games",
+    "reference": "Build a city on the back of a Space Whale and learn to coexist as you journey through the stars. Manage intricate supply chains and the needs of your people as you build outposts, meet aliens, and uncover the mysteries of the universe.",
+    "angle": "",
+    "tags": [],
+    "signal": "25,130 followers (21 Dec 2026)",
+    "steam": "https://store.steampowered.com/app/2295060/",
+    "app_id": 2295060,
+    "found_via": "Weekly scan",
+    "followers": 25130,
+    "followers_checked": "2026-12-21",
+    "prev_followers": null,
+    "prev_checked": null,
+    "starred": false,
+    "added": "2026-12-21",
+    "notion": null,
+    "scan_pool": "battle",
+    "scan_lists": [
+      "Publisher watchlist: Hooded Horse"
+    ]
+  },
+  {
+    "game": "Shroom and Gloom",
+    "type": "To review",
+    "status": "Early Access",
+    "release": "2026-09-10",
+    "publisher": [
+      "Devolver Digital"
+    ],
+    "developer": "Team Lazerbeam",
+    "reference": "Gather and grow cards in Shroom & Gloom, a moody first-person, roguelike double-deckbuilder bursting with fungal foes and mountains of mega-combos!",
+    "angle": "",
+    "tags": [],
+    "signal": "24,344 followers (21 Dec 2026)",
+    "steam": "https://store.steampowered.com/app/3271280/",
+    "app_id": 3271280,
+    "found_via": "Weekly scan",
+    "followers": 24344,
+    "followers_checked": "2026-12-21",
+    "prev_followers": null,
+    "prev_checked": null,
+    "starred": false,
+    "added": "2026-12-21",
+    "notion": null,
+    "scan_pool": "battle",
+    "scan_lists": [
+      "Publisher watchlist: Devolver Digital"
+    ]
+  },
+  {
+    "game": "Mars Tactics",
+    "type": "To review",
+    "status": "Upcoming",
+    "release": "2027",
+    "publisher": [
+      "Hooded Horse"
+    ],
+    "developer": "Takibi Games",
+    "reference": "The Red Planet is at war. Lead either Capital’s corporate army or Labor’s worker revolutionaries and wage war across a vast strategic map, then assume direct control in turn-based tactical battles featuring artillery, vehicles, and fully-destructible environments.",
+    "angle": "",
+    "tags": [],
+    "signal": "21,888 followers (21 Dec 2026)",
+    "steam": "https://store.steampowered.com/app/1727760/",
+    "app_id": 1727760,
+    "found_via": "Weekly scan",
+    "followers": 21888,
+    "followers_checked": "2026-12-21",
+    "prev_followers": null,
+    "prev_checked": null,
+    "starred": false,
+    "added": "2026-12-21",
+    "notion": null,
+    "scan_pool": "battle",
+    "scan_lists": [
+      "Most wishlisted: Turn-Based Tactics"
+    ]
+  },
+  {
+    "game": "KuloNiku: Bowl Up!",
+    "type": "To review",
+    "status": "Released",
+    "release": "2026-04-07",
+    "publisher": [
+      "Raw Fury"
+    ],
+    "developer": "Gambir Studio",
+    "reference": "Prep your stations for a cozy cooking game with attitude! Prepare unique meals for quirky small-town locals, upgrade and customize your shop, compete in thrilling cooking battles to become top chef, and protect your family’s long-running restaurant alongside a cast of curious companions!",
+    "angle": "",
+    "tags": [],
+    "signal": "10,575 followers (21 Dec 2026)",
+    "steam": "https://store.steampowered.com/app/3357960/",
+    "app_id": 3357960,
+    "found_via": "Weekly scan",
+    "followers": 10575,
+    "followers_checked": "2026-12-21",
+    "prev_followers": null,
+    "prev_checked": null,
+    "starred": false,
+    "added": "2026-12-21",
+    "notion": null,
+    "scan_pool": "battle",
+    "scan_lists": [
+      "Publisher watchlist: Raw Fury"
+    ]
+  },
+  {
+    "game": "Golf With Your Friends 2",
+    "type": "To review",
+    "status": "Upcoming",
+    "release": "2027",
+    "publisher": [
+      "Team17"
+    ],
+    "developer": "Radical Forge, Team17",
+    "reference": "Golf With Your Friends is back, and this time it means fore. Up to 12 players, Chaos Mode, a new level editor, and enough questionable shots to end any friendship.",
+    "angle": "",
+    "tags": [],
+    "signal": "9,276 followers (21 Dec 2026)",
+    "steam": "https://store.steampowered.com/app/3209660/",
+    "app_id": 3209660,
+    "found_via": "Weekly scan",
+    "followers": 9276,
+    "followers_checked": "2026-12-21",
+    "prev_followers": null,
+    "prev_checked": null,
+    "starred": false,
+    "added": "2026-12-21",
+    "notion": null,
+    "scan_pool": "battle",
+    "scan_lists": [
+      "Most wishlisted: Party Game"
+    ]
+  },
+  {
+    "game": "Twilight Imperium Digital",
+    "type": "To review",
+    "status": "Upcoming",
+    "release": "TBA",
+    "publisher": [
+      "Red Square Games"
+    ],
+    "developer": "Red Square Games",
+    "reference": "Dominate the galaxy in the legendary strategy board game, now available digitally. Choose your faction and fight to claim the Imperial Throne!",
+    "angle": "",
+    "tags": [],
+    "signal": "8,056 followers (21 Dec 2026)",
+    "steam": "https://store.steampowered.com/app/3669430/",
+    "app_id": 3669430,
+    "found_via": "Weekly scan",
+    "followers": 8056,
+    "followers_checked": "2026-12-21",
+    "prev_followers": null,
+    "prev_checked": null,
+    "starred": false,
+    "added": "2026-12-21",
+    "notion": null,
+    "scan_pool": "battle",
+    "scan_lists": [
+      "Most wishlisted: Board Game"
     ]
   }
 ]
