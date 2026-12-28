@@ -4550,7 +4550,7 @@
     "game": "Castle Away",
     "type": "Layout + mechanic",
     "status": "Demo",
-    "release": "2027",
+    "release": "2027-02-22",
     "publisher": [
       "WhisperGames"
     ],
@@ -5922,6 +5922,315 @@
     "scan_pool": "battle",
     "scan_lists": [
       "Most wishlisted: Board Game"
+    ]
+  },
+  {
+    "game": "Rooted",
+    "type": "To review",
+    "status": "Upcoming",
+    "release": "2027",
+    "publisher": [
+      "Headlight Studio"
+    ],
+    "developer": "Headlight Studio",
+    "reference": "In this solo and multiplayer survival game, explore an ancient overgrown world full of dangers. Salvage, build, craft, hunt,.. and try to survive alone or with your friends in an evolving and fascinating post-apocalyptic environment. Powered by Unreal Engine 5.",
+    "angle": "",
+    "tags": [],
+    "signal": "112,000 followers (28 Dec 2026)",
+    "steam": "https://store.steampowered.com/app/1940080/",
+    "app_id": 1940080,
+    "found_via": "Weekly scan",
+    "followers": 112000,
+    "followers_checked": "2026-12-28",
+    "prev_followers": null,
+    "prev_checked": null,
+    "starred": false,
+    "added": "2026-12-28",
+    "notion": null,
+    "scan_pool": "battle",
+    "scan_lists": [
+      "Most wishlisted: Base Building"
+    ]
+  },
+  {
+    "game": "Falling Frontier",
+    "type": "To review",
+    "status": "Upcoming",
+    "release": "TBA",
+    "publisher": [
+      "Hooded Horse"
+    ],
+    "developer": "Stutter Fox Studios",
+    "reference": "Conquer a vast procedurally generated star system in Falling Frontier, a sci-fi RTS where intel and logistics are decisive factors. Design ships and raid enemy supply lines, lay minefields and construct recon stations, and ambush enemy forces within asteroid fields and nebulae.",
+    "angle": "",
+    "tags": [],
+    "signal": "102,090 followers (28 Dec 2026)",
+    "steam": "https://store.steampowered.com/app/1280190/",
+    "app_id": 1280190,
+    "found_via": "Weekly scan",
+    "followers": 102090,
+    "followers_checked": "2026-12-28",
+    "prev_followers": null,
+    "prev_checked": null,
+    "starred": false,
+    "added": "2026-12-28",
+    "notion": null,
+    "scan_pool": "battle",
+    "scan_lists": [
+      "Most wishlisted: Strategy"
+    ]
+  },
+  {
+    "game": "Corsair Cove",
+    "type": "To review",
+    "status": "Released",
+    "release": "2026-07-31",
+    "publisher": [
+      "Hooded Horse"
+    ],
+    "developer": "Limbic Entertainment",
+    "reference": "Build a sprawling pirate haven, raise a fleet to explore the high seas, and take on the Crown to keep the Age of Piracy alive! From ale to flintlock pistols, and from scallywags to swashbucklers, you’ll need to manage complex production chains and govern a rowdy crew to reign supreme over the seas!",
+    "angle": "",
+    "tags": [],
+    "signal": "61,929 followers (28 Dec 2026)",
+    "steam": "https://store.steampowered.com/app/1368140/",
+    "app_id": 1368140,
+    "found_via": "Weekly scan",
+    "followers": 61929,
+    "followers_checked": "2026-12-28",
+    "prev_followers": null,
+    "prev_checked": null,
+    "starred": false,
+    "added": "2026-12-28",
+    "notion": null,
+    "scan_pool": "battle",
+    "scan_lists": [
+      "Publisher watchlist: Hooded Horse"
+    ]
+  },
+  {
+    "game": "Grave Seasons",
+    "type": "To review",
+    "status": "Upcoming",
+    "release": "2027-03-09",
+    "publisher": [
+      "Blumhouse Games",
+      "Solo Game"
+    ],
+    "developer": "Perfect Garbage",
+    "reference": "Grave Seasons is a narrative farming sim with a terrifying twist – someone in the town is a supernatural serial killer. Farm, romance, and investigate your way through the unsettling town of Ashenridge.",
+    "angle": "",
+    "tags": [],
+    "signal": "41,891 followers (28 Dec 2026)",
+    "steam": "https://store.steampowered.com/app/3255110/",
+    "app_id": 3255110,
+    "found_via": "Weekly scan",
+    "followers": 41891,
+    "followers_checked": "2026-12-28",
+    "prev_followers": null,
+    "prev_checked": null,
+    "starred": false,
+    "added": "2026-12-28",
+    "notion": null,
+    "scan_pool": "indie",
+    "scan_lists": [
+      "Indie most wishlisted"
+    ]
+  },
+  {
+    "game": "Resilient",
+    "type": "To review",
+    "status": "Demo",
+    "release": "2027",
+    "publisher": [
+      "CNRDEV"
+    ],
+    "developer": "CNRDEV",
+    "reference": "Begin with a handful of survivors after a 17th-century zombie apocalypse and build a growing colony. Shape its organic layout, establish production chains, define ideologies, and pass laws. Thrive by day, defend by night, and test your colony’s resilience against the undead.",
+    "angle": "",
+    "tags": [],
+    "signal": "13,898 followers (28 Dec 2026); public demo",
+    "steam": "https://store.steampowered.com/app/4112270/",
+    "app_id": 4112270,
+    "found_via": "Weekly scan",
+    "followers": 13898,
+    "followers_checked": "2026-12-28",
+    "prev_followers": null,
+    "prev_checked": null,
+    "starred": false,
+    "added": "2026-12-28",
+    "notion": null,
+    "scan_pool": "battle",
+    "scan_lists": [
+      "Most wishlisted: Tower Defense"
+    ]
+  },
+  {
+    "game": "Enter the Gungeon 2",
+    "type": "To review",
+    "status": "Upcoming",
+    "release": "TBA",
+    "publisher": [
+      "Devolver Digital"
+    ],
+    "developer": "Dodge Roll",
+    "reference": "Enter the Gungeon 2 is a reloaded, high-caliber sequel to the iconic bullet hell dungeon crawler, reinforced with a new 3D art style, new weapons and enemies, and new gameplay tricks.",
+    "angle": "",
+    "tags": [],
+    "signal": "13,222 followers (28 Dec 2026)",
+    "steam": "https://store.steampowered.com/app/2339840/",
+    "app_id": 2339840,
+    "found_via": "Weekly scan",
+    "followers": 13222,
+    "followers_checked": "2026-12-28",
+    "prev_followers": null,
+    "prev_checked": null,
+    "starred": false,
+    "added": "2026-12-28",
+    "notion": null,
+    "scan_pool": "battle",
+    "scan_lists": [
+      "Most wishlisted: Action Roguelike"
+    ]
+  },
+  {
+    "game": "Warhammer 40,000: Chaos Gate – Deathwatch ",
+    "type": "To review",
+    "status": "Upcoming",
+    "release": "TBA",
+    "publisher": [
+      "Frontier Developments"
+    ],
+    "developer": "Complex Games",
+    "reference": "Command the Imperium’s most elite alien-hunters in a brutal, turn-based tactical RPG. As an Inquisitor of the Deathwatch, every squad you build and every decision you make shapes the fate of a sector under siege from Genestealer Hivecults, Orks, T’au, and the forces of Chaos.",
+    "angle": "",
+    "tags": [],
+    "signal": "10,341 followers (28 Dec 2026)",
+    "steam": "https://store.steampowered.com/app/3010270/",
+    "app_id": 3010270,
+    "found_via": "Weekly scan",
+    "followers": 10341,
+    "followers_checked": "2026-12-28",
+    "prev_followers": null,
+    "prev_checked": null,
+    "starred": false,
+    "added": "2026-12-28",
+    "notion": null,
+    "scan_pool": "battle",
+    "scan_lists": [
+      "Most wishlisted: Turn-Based Tactics"
+    ]
+  },
+  {
+    "game": "Roco Kingdom",
+    "type": "To review",
+    "status": "Upcoming",
+    "release": "TBA",
+    "publisher": [
+      "Morefun Studios"
+    ],
+    "developer": "Morefun Studios",
+    "reference": "Roco Kingdom is a new evolution of open-world creature collecting games, where players become Rocos and set out to meet Jinies in the continent of Carosia. Discover 400+ unique Jinies in this living open world. Form bonds with them as you grow together.",
+    "angle": "",
+    "tags": [],
+    "signal": "9,837 followers (28 Dec 2026)",
+    "steam": "https://store.steampowered.com/app/4821880/",
+    "app_id": 4821880,
+    "found_via": "Weekly scan",
+    "followers": 9837,
+    "followers_checked": "2026-12-28",
+    "prev_followers": null,
+    "prev_checked": null,
+    "starred": false,
+    "added": "2026-12-28",
+    "notion": null,
+    "scan_pool": "battle",
+    "scan_lists": [
+      "Most wishlisted: Turn-Based Tactics"
+    ]
+  },
+  {
+    "game": "HELLCARD II",
+    "type": "To review",
+    "status": "Demo",
+    "release": "2027-01-21",
+    "publisher": [
+      "Skystone Games"
+    ],
+    "developer": "Thing Trunk",
+    "reference": "Hellcard II is a unique co-op deck-builder roguelike game. Descend into the paper dungeons on your own or invite friends to fast-paced tactical card battles against hordes of evil and dragons. Lots of dragons!",
+    "angle": "",
+    "tags": [],
+    "signal": "6,012 followers (28 Dec 2026); public demo",
+    "steam": "https://store.steampowered.com/app/3106270/",
+    "app_id": 3106270,
+    "found_via": "Weekly scan",
+    "followers": 6012,
+    "followers_checked": "2026-12-28",
+    "prev_followers": null,
+    "prev_checked": null,
+    "starred": false,
+    "added": "2026-12-28",
+    "notion": null,
+    "scan_pool": "battle",
+    "scan_lists": [
+      "Most wishlisted: Card Battler"
+    ]
+  },
+  {
+    "game": "Princess Hunter",
+    "type": "To review",
+    "status": "Upcoming",
+    "release": "TBA",
+    "publisher": [
+      "Cavemen programmerz"
+    ],
+    "developer": "Cavemen programmerz",
+    "reference": "Lead a party of monstergirl princesses on an exciting journey across a variety of worlds. Explore hand-drawn locations, fight numerous enemies in turn-based card battles and find keys to the hearts of your companions!",
+    "angle": "",
+    "tags": [],
+    "signal": "5,384 followers (28 Dec 2026)",
+    "steam": "https://store.steampowered.com/app/2085080/",
+    "app_id": 2085080,
+    "found_via": "Weekly scan",
+    "followers": 5384,
+    "followers_checked": "2026-12-28",
+    "prev_followers": null,
+    "prev_checked": null,
+    "starred": false,
+    "added": "2026-12-28",
+    "notion": null,
+    "scan_pool": "battle",
+    "scan_lists": [
+      "Most wishlisted: Card Battler"
+    ]
+  },
+  {
+    "game": "Hero's Hour 2",
+    "type": "To review",
+    "status": "Upcoming",
+    "release": "TBA",
+    "publisher": [
+      "Hooded Horse"
+    ],
+    "developer": "Benjamin \"ThingOnItsOwn\" Hauer, Unleash The Giraffe, LautaroArino",
+    "reference": "Build grand cities, raise mighty armies, and fight massive battles to vanquish your foes in this turn-based strategy RPG auto battler. Powerful heroes at the head of unique factions bring endless possibilities as they lead armies of the dead, the living, and everything in between.",
+    "angle": "",
+    "tags": [],
+    "signal": "4,941 followers (28 Dec 2026)",
+    "steam": "https://store.steampowered.com/app/4043740/",
+    "app_id": 4043740,
+    "found_via": "Weekly scan",
+    "followers": 4941,
+    "followers_checked": "2026-12-28",
+    "prev_followers": null,
+    "prev_checked": null,
+    "starred": false,
+    "added": "2026-12-28",
+    "notion": null,
+    "scan_pool": "battle",
+    "scan_lists": [
+      "Most wishlisted: Auto Battler"
     ]
   }
 ]
